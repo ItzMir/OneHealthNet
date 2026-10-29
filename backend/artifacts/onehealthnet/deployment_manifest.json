@@ -1,0 +1,18 @@
+{
+  "deployment": "OneHealth-Net v3 multi-seed mean ensemble",
+  "seeds": [
+    42,
+    123,
+    456,
+    789
+  ],
+  "feature_count": 104,
+  "model_files": {
+    "42": "onehealth_net_v3_leakfix.pt",
+    "123": "onehealth_v3_seed123.pt",
+    "456": "onehealth_v3_seed456.pt",
+    "789": "onehealth_v3_seed789.pt"
+  },
+  "source_project": "OneHealth-ML - Copy",
+  "ui_source": "onehealth-ml(1)"
+}
