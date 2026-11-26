@@ -41,7 +41,16 @@
 </template>
 
 <script setup>
-import { Compass, FlaskConical, House, Lightbulb, Stethoscope, TrendingUp } from "lucide-vue-next";
+import {
+  Compass,
+  FileText,
+  FlaskConical,
+  House,
+  Lightbulb,
+  Sparkles,
+  Stethoscope,
+  TrendingUp,
+} from "lucide-vue-next";
 import { nextTick, onMounted, onUnmounted, reactive, ref, watch } from "vue";
 import { useRoute } from "vue-router";
 
@@ -55,6 +64,8 @@ const items = [
   { to: "/progress", label: "Progress", icon: TrendingUp },
   { to: "/recommendations", label: "Recommendations", icon: Lightbulb },
   { to: "/research", label: "Research", icon: FlaskConical },
+  { to: "/docs", label: "Docs", icon: FileText },
+  { to: "/assistant", label: "Assistant", icon: Sparkles },
   { to: "/vision", label: "Vision", icon: Compass },
 ];
 

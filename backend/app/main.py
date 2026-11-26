@@ -5,6 +5,7 @@ from .diseases_meta import DISEASES, DISEASE_ORDER
 from .document_extraction import extract_from_upload
 from .ml_service import get_ml_service
 from .schemas import DocumentExtractionResponse, HealthInput, PredictResponse
+from .research_assistant import router as research_assistant_router
 
 app = FastAPI(
     title="OneHealth-ML API",
@@ -20,6 +21,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(research_assistant_router)
 
 @app.get("/api/health")
 def health_check():

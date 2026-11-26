@@ -1,3 +1,4 @@
+
 import { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
@@ -41,6 +42,16 @@ const routes = [
     path: "/progress",
     name: "progress",
     component: () => import("../views/ProgressPage.vue"),
+  },
+  {
+    path: "/docs",
+    name: "docs",
+    component: () => import("../views/DocsPage.vue"),
+  },
+  {
+    path: "/assistant",
+    name: "research-assistant",
+    component: () => import("../views/ResearchAssistantPage.vue"),
   },
 ];
 

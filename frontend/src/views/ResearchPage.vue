@@ -5,13 +5,15 @@
         <span class="eyebrow">Research</span>
         <h1>Methodology and model <span class="gradient-text-animated">performance</span></h1>
         <p class="section-sub">
-          Built from curated NHANES 2013-2018 training data and externally validated on NHANES
-          2021-2023 using the deployed OneHealth-Net v3 four-seed ensemble.
+          Built using NHANES 2013–2018 training data and evaluated
+          retrospectively on the NHANES 2021–2023 cohort.
+          The later cohort was consulted during model development
+          and is not an untouched independent test set.
         </p>
       </div>
 
       <div class="chart-panel glass-panel">
-        <h2>External AUROC by disease</h2>
+        <h2>AUROC by disease — NHANES 2021–2023</h2>
         <div class="bar-chart">
           <div v-for="row in metricRows" :key="row.disease" class="bar-row">
             <span class="bar-label">{{ row.name }}</span>

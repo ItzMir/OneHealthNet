@@ -1,14 +1,20 @@
+
 <template>
   <footer class="footer">
     <div class="container footer-grid">
+      <!-- Brand -->
       <div class="footer-brand">
         <div class="brand-row">
           <span class="brand-mark" aria-hidden="true"></span>
           <span class="brand-text">OneHealth-ML</span>
         </div>
-        <p class="tagline">Explainable multi-disease screening, built on routine health data.</p>
+
+        <p class="tagline">
+          Multi-disease risk screening, built on routine health data.
+        </p>
       </div>
 
+      <!-- Product Navigation -->
       <div class="footer-col">
         <h4>Product</h4>
         <router-link to="/assessment">Assessment</router-link>
@@ -16,31 +22,56 @@
         <router-link to="/recommendations">Recommendations</router-link>
         <router-link to="/research">Research</router-link>
         <router-link to="/vision">Vision</router-link>
+        <router-link to="/docs">Technical Documentation</router-link>
       </div>
 
+      <!-- Disease Navigation -->
       <div class="footer-col">
         <h4>Diseases</h4>
         <router-link to="/disease/diabetes">Diabetes</router-link>
         <router-link to="/disease/hypertension">Hypertension</router-link>
+        <router-link to="/disease/ckd">Chronic Kidney Disease</router-link>
+        <router-link to="/disease/dyslipidemia">Dyslipidemia</router-link>
         <router-link to="/disease/cvd">Cardiovascular Disease</router-link>
         <router-link to="/disease/metabolic_syndrome">Metabolic Syndrome</router-link>
+        <router-link to="/disease/liver_disease">Liver Disease</router-link>
       </div>
 
+      <!-- External Links -->
       <div class="footer-col">
         <h4>Connect</h4>
+
         <div class="socials">
-          <a href="#" aria-label="GitHub">GitHub</a>
-          <a href="#" aria-label="LinkedIn">LinkedIn</a>
-          <a href="#" aria-label="Twitter">Twitter</a>
+          <a
+            href="https://github.com/ItzMir/OneHealthNet"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Web Application
+          </a>
+
+          <a
+            href="https://github.com/ItzMir/OneHealth-ML"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ML Research Repository
+          </a>
         </div>
       </div>
     </div>
 
+    <!-- Footer Bottom -->
     <div class="container footer-bottom">
-      <span>&copy; {{ year }} OneHealth-ML. Screening tool for research and education, not a medical diagnosis.</span>
+      <span>
+        &copy; {{ year }} OneHealth-ML.
+        Research-stage screening tool for education and early risk awareness,
+        not a medical diagnosis.
+      </span>
+
       <div class="legal-links">
-        <a href="#">Terms</a>
-        <a href="#">Privacy</a>
+        <router-link to="/docs">Technical Documentation</router-link>
+        <router-link to="/research">Research & Evaluation</router-link>
       </div>
     </div>
   </footer>
@@ -59,7 +90,7 @@ const year = new Date().getFullYear();
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  grid-template-columns: 1.6fr 1fr 1.2fr 1fr;
   gap: 32px;
 }
 
@@ -73,7 +104,13 @@ const year = new Date().getFullYear();
   width: 22px;
   height: 22px;
   border-radius: 7px;
-  background: conic-gradient(from 140deg, var(--teal), var(--blue), var(--violet), var(--teal));
+  background: conic-gradient(
+    from 140deg,
+    var(--teal),
+    var(--blue),
+    var(--violet),
+    var(--teal)
+  );
 }
 
 .brand-text {
@@ -86,6 +123,8 @@ const year = new Date().getFullYear();
   margin-top: 12px;
   font-size: 0.88rem;
   max-width: 260px;
+  line-height: 1.6;
+  color: var(--text-secondary);
 }
 
 .footer-col h4 {
@@ -101,6 +140,7 @@ const year = new Date().getFullYear();
   font-size: 0.9rem;
   padding: 5px 0;
   transition: color 0.2s ease;
+  text-decoration: none;
 }
 
 .footer-col a:hover {
@@ -118,20 +158,62 @@ const year = new Date().getFullYear();
   border-top: 1px solid var(--border-glass);
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 14px;
   font-size: 0.8rem;
   color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.footer-bottom > span {
+  max-width: 600px;
 }
 
 .legal-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
 }
 
-@media (max-width: 780px) {
+.legal-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.legal-links a:hover {
+  color: var(--teal-soft);
+}
+
+@media (max-width: 1000px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 520px) {
+  .footer {
+    padding: 40px 0 24px;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+    gap: 26px 18px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    margin-top: 30px;
+  }
+
+  .legal-links {
+    gap: 14px;
   }
 }
 </style>

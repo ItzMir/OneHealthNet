@@ -82,4 +82,14 @@ export async function extractDocument(file) {
   return data;
 }
 
+export async function askResearchAssistant(question) {
+  const { data } = await http.post(
+    "/research-assistant/ask",
+    { question },
+    { timeout: 45000 }
+  );
+
+  return data;
+}
+
 export default http;

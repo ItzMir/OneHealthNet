@@ -10,7 +10,7 @@
         <p class="hero-sub">
           OneHealth-ML screens for diabetes, hypertension, kidney disease, dyslipidemia,
           cardiovascular disease, metabolic syndrome, and liver disease from a single
-          assessment — then explains exactly which factors are driving each risk score.
+          assessment — then provides model-sensitivity indicators to help interpret each risk score.
         </p>
         <div class="hero-actions">
           <router-link to="/assessment" class="btn btn-primary">Start your assessment</router-link>
@@ -32,7 +32,7 @@
       <div class="container stats-grid">
         <StatCounter :target="7" label="Chronic diseases screened" />
         <StatCounter :target="22" label="NHANES data components used" />
-        <StatCounter :target="89" suffix="%" label="Average model AUROC" />
+        <StatCounter :target="83" suffix="%" label="Mean AUROC on NHANES 2021–2023" />
         <StatCounter :target="6" label="Model families compared per disease" />
       </div>
     </section>
