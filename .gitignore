@@ -1,0 +1,61 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw health survey datasets
+*.dta
+*.sav
+*.sas7bdat
+*.por
+*.csv
+*.parquet
+*.feather
+*.zip
+
+# Dataset directories
+DHS-Data/raw/
+DHS-Data/original/
+DHS-Data/downloads/
+NHANES/raw/
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+cache/
+
+# Generated outputs
+outputs/
+reports/generated/

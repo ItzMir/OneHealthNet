@@ -1,0 +1,108 @@
+                                                   BDFW81FL                                                   
+                                                BDFW81FL_DICT                                                 
+
+                  BDFW81FL.DCF                                                                                
+                                    Last Modified:  11/13/2023  5:59:10 PM                                    
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+LEVEL_1                       Level 1                                                                         
+  FWRECORD                      Fieldworker record                                               Yes    1   35
+Level: Level 1                                         Record: Fieldworker record
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+FW101             (id) Fieldworker code|Codigo de trabajador de campo     1    4    N    I    1    0   No   No
+                         (record type)                                    0    0   AN    I    1    0   No   No
+FW000                  Country code and phase|Codigo de pais y fase       5    3   AN    I    1    0   No   No
+FW102                  Fieldworker region of residence|Region de resid    8    2    N    I    1    0   No   No
+                               1  Barisal|Provincia/region/estado
+                               2  Chittagong|Provincia/region/estado
+                               3  Dhaka|Provincia/region/estado
+                               4  Khulna
+                               5  Mymensingh
+                               6  Rajshahi
+                               7  Rangpur
+                               8  Sylhet
+FW103                  Fieldworker type of place of residence            10    1    N    I    1    0   No   No
+                               1  City|Ciudad
+                               2  Town|Pueblo
+                               3  Rural|Rural
+FW104                  Fieldworker age|Edad del trabajador de campo      11    2    N    I    1    0   No   No
+                               15:65  
+FW105                  Fieldworker sex|Sexo del trabajador de campo      13    1    N    I    1    0   No   No
+                               1  Male|Hombre
+                               2  Female|Mujer
+FW106                  Fieldworker marital status|Estado civil del tra   14    1    N    I    1    0   No   No
+                               1  Currently married|Casada(o)
+                               3  Widowed|Viuda(o)
+                               4  Divorced|Divorciada(o)
+                               5  Separated|Separada(o)
+                               6  Never married|Nunca casada(o)/unida(o)
+FW107                  Fieldworker number of living children|Numero de   15    2    N    I    1    0   No   No
+                               0:24  
+FW108                  Fieldworker ever had a child who died|Trabajado   17    1    N    I    1    0   No   No
+                               1  Yes|Si
+                               2  No|No
+FW109                  Highest level of school attended by fieldworker   18    1    N    I    1    0   No   No
+                               1  Primary|Primaria
+                               2  Secondary|Secundaria
+                               3  Higher|Superior
+FW110                  Highest class completed in that level by fieldw   19    2    N    I    1    0   No   No
+                               0     Less than one class|Menos de un año a ese nivel
+                               1:18  
+FW110A                 Ever received clinical/medical/lab training or    21    1    N    I    1    0   No   No
+                               1  Yes|Menos de un año a ese nivel
+                               2  No
+FW110B                 Occupational category or qualification|Grado/añ   22    2    N    I    1    0   No   No
+                               1   Medical doctor|Menos de un año a ese nivel
+                               2   Asst. medical officer
+                               3   Clinical officer
+                               4   Asst. clinical officer
+                               5   Registered nurse/midwife
+                               6   Enrolled nurse/midwife
+                               7   Nurse assistant/attendant
+                               8   Lab scientist
+                               9   Lab technologist
+                               10  Lab technician
+                               11  Lab assistant
+                               12  No technical qualification
+                               96  Other
+FW111                  Fieldworker religion|Religion del trabajador de   24    2    N    I    1    0   No   No
+                               1   Islam|Religion
+                               2   Hinduism|Religion
+                               3   Buddhism|Religion
+                               4   Christianity|Religion
+                               96  Other|Otra
+FW113A                 Language A - Bangla|Idioma A                      26    1   AN    I    1    0   No   No
+                               A  Bangla|Idioma A
+FW113X                 Other language - other|Otro idioma                27    1   AN    I    1    0   No   No
+                               X  Other language|Otro idioma
+FW114                  Fieldworker's mother tongue/native language|Len   28    2    N    I    1    0   No   No
+                               1   Bangla|Idioma A
+                               96  Other|Otro
+FW115A                 Has fieldworker ever worked on a DHS prior to t   30    1    N    I    1    0   No   No
+                               1  Yes|Si
+                               2  No|No
+FW115B                 Has fieldworker ever worked on an MIS prior to    31    1    N    I    1    0   No   No
+                               1  Yes|Si
+                               2  No|No
+FW115C                 Has fieldworker ever worked on any other survey   32    1    N    I    1    0   No   No
+                               1  Yes|Si
+                               2  No|No
+FW116                  Was fieldworker working for implementing agency   33    1    N    I    1    0   No   No
+                               1  Yes, Mitra and Associates|Si, institucion implementadora 1
+                               2  Yes, NIPORT|Si, institucion implementadora 2
+                               3  No|No
+FW117                  Is fieldworker a permanent or temporary employe   34    1    N    I    1    0   No   No
+                               1  Permanent|Permanente
+                               2  Temporary|Temporal
+FW118                  Does fieldworker has any comments|Tiene el trab   35    1    N    I    1    0   No   No
+                               1  Yes|Si
+                               2  No|No
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

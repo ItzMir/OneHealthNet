@@ -1,0 +1,17 @@
+BDHS 2022 candidate-preparation v3
+
+Input: BDPR81FL.DTA
+Adult selected biomarker sample: 15,274
+
+IMPORTANT CORRECTIONS / DEFINITIONS
+- Fasting status is linked by matching the actual glucose test date (sb266*/sb366*) to the corresponding appointment date (sb258*/sb358*). An arbitrary 'any appointment >=8h' rule is NOT used. Unmatched fasting status remains unknown.
+- Anthropometry is kept only when ha13/hb13 == 0 ('Measured'). Weight/height tenths and BMI hundredths are converted to kg/cm/kg m^-2, respectively. Check predictor profile ranges before training.
+- BP uses mean of valid second/third readings, falling back to first if neither second nor third exists.
+- Common hypertension proxy: SBP >=130 or DBP >=80 or prior diagnosis.
+- BDHS report hypertension label: SBP >=140 or DBP >=90 or currently taking BP medication. Uses wbp18/mbp18 (prescribed) and wbp19/mbp19 (taking) to resolve conditional skip patterns; negative requires measured BP and known no current medication.
+- Common diabetes proxy: fasting glucose >=7.0 mmol/L or prior diagnosis; label can be known from either fasting glucose or diagnosis history.
+- BDHS report diabetes label: fasting glucose >=7.0 mmol/L or current diabetes medication. Uses sb239/sb339 (prescribed) and sb240/sb340 (taking) to resolve conditional skip patterns; negative requires fasting glucose <7.0 and known no current medication.
+- These are survey-derived operational targets, not clinician-confirmed diagnoses.
+- Only use predictors with compatible definitions. Blood pressure is excluded from hypertension predictors; glucose/history/medication are excluded from diabetes predictors.
+- hv005 is a household weight. It is retained for audit only; it is NOT assumed to be the correct biomarker-sub-sample weight.
+- Keep participant-level CSV private and local. Do not put it in Git or upload it to a cloud notebook without permission.

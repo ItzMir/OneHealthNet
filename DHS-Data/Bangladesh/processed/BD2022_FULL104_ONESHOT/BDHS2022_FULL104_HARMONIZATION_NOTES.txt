@@ -1,0 +1,38 @@
+OneHealthNet Stage 2 harmonisation completed.
+
+BDHS source files:
+- PR: BDPR81FL.DTA (person-level selected adult BP/glucose subsample base)
+- HR: BDHR81FL.DTA (selected household context merged by hhid)
+- IR: BDIR81FL.DTA (selected women's individual context left-joined by cluster/household/line)
+- BR/KR/GR/NR/VA/FW were not joined into the one-person adult screening table:
+  they contain repeated births/children/pregnancies, verbal-autopsy records or fieldworker metadata.
+  They must be separately aggregated only with a specific clinical feature and a documented rule.
+
+Canonical schema:
+- Exactly 104 features; original deployed order preserved.
+- Current verified/applied BDHS mappings are those marked mapped in FINAL_CROSSWALK.
+- LBXGLU is populated only for >=8-hour fasting confirmed by matching the actual test date to the appointment date.
+- DMDMARTL is populated only if the BDHS runtime value labels permit a complete category crosswalk.
+- BMXARMC is not inserted because the arm-circumference anatomical site/protocol is not verified.
+- Unavailable/noncomparable canonical features remain missing with observed__ flags set to 0.
+- Additional Bangladesh-only covariates remain outside the 104-feature model input.
+
+Targets:
+- NHANES and BDHS targets remain in cohort-specific columns.
+- BDHS common diabetes proxy: fasting-confirmed plasma glucose >=7 mmol/L OR prior reported high glucose/diabetes.
+- BDHS report diabetes definition: fasting-confirmed glucose >=7 mmol/L OR currently taking prescribed diabetes medication.
+- BDHS common hypertension proxy: mean valid BP readings 2/3 (fallback 1) >=130/80 OR prior reported diagnosis.
+- BDHS report hypertension definition: mean valid BP readings 2/3 (fallback 1) >=140/90 OR currently taking prescribed BP medication.
+- All are survey-derived operational definitions, not clinician-confirmed diagnoses.
+
+Survey weights:
+- hv005, hv028 and IR v005 are retained only as unverified weight candidates.
+- No BDHS biomarker-sub-sample weight is selected automatically.
+- Do not use survey weights for model fitting until the correct sample-specific weights are confirmed from official documentation.
+
+Important:
+- This file is a harmonised research dataset, not a clinically validated diagnostic model.
+- Do not train all seven heads on BDHS: only target definitions with valid labels exist here.
+- The 104-feature model must be made availability-mask aware before this dataset is used for training.
+- Never treat absent feature values as normal or zero.
+- Keep participant data local/private; do not upload to Kaggle/cloud without permission explicitly allowing commercial use and third-party processing.

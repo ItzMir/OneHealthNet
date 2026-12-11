@@ -1,0 +1,2815 @@
+﻿                                                   BDVA81FL
+                                                BDVA81FL_DICT
+
+                  C:\Users\21429\ICF\Data Archive - Documents\Export Menu\BD81\BDVA81FL.DCF
+                                    Last Modified:  11/28/2023  1:33:36 PM
+
+--------------------------------------------------------------------------------------------------------------
+Level Name                    Level Label                                                  Type            Rec
+  Record Name                   Record Label                                              Value  Req  Max  Len
+--------------------------------------------------------------------------------------------------------------
+VA_LEVEL                      Verbal Autopsy Questionnaire
+  RECORD1                       RECORD1                                                          Yes    1 1059
+Level: Verbal Autopsy Questionnaire                    Record: RECORD1
+--------------------------------------------------------------------------------------------------------------
+                                                                                 Data Item            Dec Zero
+Item Name              Item Label                                     Start  Len Type Type  Occ  Dec Char Fill
+--------------------------------------------------------------------------------------------------------------
+                         (record type)                                    0    0   AN    I    1    0   No   No
+QNCLUSTER         (id) Cluster Number                                     1    4    N    I    1    0   No   No
+                               1:675  
+QNHNUMBER         (id) Household Number                                   5    3    N    I    1    0   No   No
+QNMOTHER          (id) Line number of the mother                          8    2    N    I    1    0   No   No
+                               1:50  
+QNLINE            (id) Line number of child                              10    2    N    I    1    0   No   No
+                               1:24  
+SRNO                   Serial number of VA questionnaire                 12    3    N    I    1    0   No   No
+QFORM                  Form type                                         15    1    N    I    1    0   No   No
+                               1  Form 1 (0-28 days)
+                               2  Form 2 (29 days - <5 years)
+QNDIVISION             Division                                          16    1    N    I    1    0   No   No
+                               1  Barisal
+                               2  Chittagong
+                               3  Dhaka
+                               4  Khulna
+                               5  Mymensingh
+                               6  Rajshahi
+                               7  Rangpur
+                               8  Sylhet
+QNDISTRICT             District                                          17    2    N    I    1    0   No   No
+                               1:96  
+QNRESIDENCE            Place of residence                                19    1    N    I    1    0   No   No
+                               1  Rural
+                               2  City Corporation
+                               3  Other Urban
+QNINTD                 Day of interview                                  20    2    N    I    1    0   No  Yes
+                               1:31  
+QNINTM                 Month of interview                                22    2    N    I    1    0   No  Yes
+                               1:12  
+QNINTY                 Year of interview                                 24    4    N    I    1    0   No  Yes
+                               2022  
+QNINTNUM               Interviewer number                                28    4    N    I    1    0   No   No
+                               101:2005  
+QNRESULT               Result of household interview                     32    1    N    I    1    0   No   No
+                               1  Completed
+                               2  No household member at home
+                               3  Mother/Knowledgable respondent not present
+                               4  Mother or Knowledgable respondent postponed
+                               5  Mother or Knowledgable respondent refused
+                               6  Dwelling vacant/destroyed/not found
+                               7  Other
+QNVISITS               Number of household visits                        33    1    N    I    1    0   No   No
+                               1:3  
+QNSUPERV               Supervisor number                                 34    4    N    I    1    0   No   No
+                               100   
+                               200   
+                               300   
+                               400   
+                               500   
+                               600   
+                               700   
+                               800   
+                               900   
+                               1000  
+                               1100  
+                               1200  
+                               1300  
+                               1400  
+                               1500  
+                               1600  
+                               1700  
+                               1800  
+                               1900  
+                               2000  
+QNFEDIT                Field editor number                               38    4    N    I    1    0   No   No
+QNEDIT                 Office editor number                              42    4    N    I    1    0   No   No
+QNKEYER                Data entry clerk                                  46    4    N    I    1    0   No   No
+QNRESP                 Line number of respondent to verbal autopsy       50    2    N    I    1    0   No   No
+                               1:50  
+QFINICD                NA - Final cause of death                         52    4   AN    I    1    0   No   No
+QN201H                 Start time for interview (Hour)                   56    2    N    I    1    0   No  Yes
+                               6:22  
+                               97    Inconsistent
+                           (m) 99    Missing
+QN201M                 Start time for interview (Minutes)                58    2    N    I    1    0   No  Yes
+                               0:59  
+                               97    Inconsistent
+                           (m) 99    Missing
+QN203                  Relationship to the deceased                      60    1    N    I    1    0   No   No
+                               1  Father
+                               2  Mother
+                               3  Sibling
+                               4  No relation
+                               6  Other relative
+                               0  Not applicable
+                           (m) 9  Missing
+QN204                  Lived with the deceased                           61    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               0  Not Applicable
+                           (m) 9  Missing
+QN302                  Sex of deceased                                   62    1    N    I    1    0   No   No
+                               1  Female
+                               2  Male
+                               3  Ambiguous/intersex
+QN303D                 Date of Birth (Day)                               63    2    N    I    1    0   No  Yes
+                               1:31  
+                               98    DK
+                           (m) 99    Missing
+QN303M                 Date of Birth (Month)                             65    2    N    I    1    0   No  Yes
+                               1:12  
+                               97    Inconsistent
+                               98    DK
+                           (m) 99    Missing
+QN303Y                 Date of Birth (Year)                              67    4    N    I    1    0   No  Yes
+                               2012:2022  
+                               9997       Inconsistent
+                               9998       DK
+                               0          Not applicable
+                           (m) 9999       Missing
+QN303A                 Season when died                                  71    1    N    I    1    0   No   No
+                               1  Summer
+                               2  Monsoon
+                               3  Autumn
+                               4  Late autumn
+                               5  Winter
+                               6  Spring
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN303BD                District where die                                72    2    N    I    1    0   No   No
+                               1:96  
+                               98    Don't know
+                           (m) 99    Missing
+QN304                  Age of deceased when died                         74    2    N    I    1    0   No   No
+                               0:28  
+QN305D                 Date deceased die (Day)                           76    2    N    I    1    0   No  Yes
+                               1:31  
+                               98    DK
+                           (m) 99    Missing
+QN305M                 Date deceased die (Month)                         78    2    N    I    1    0   No  Yes
+                               1:12  
+                               97    Inconsistent
+                               98    DK
+                           (m) 99    Missing
+QN305Y                 Date deceased die (Year)                          80    4    N    I    1    0   No  Yes
+                               2017:2022  
+                               9997       Inconsistent
+                               9998       DK
+                               0          Not applicable
+                           (m) 9999       Missing
+QN307                  Place deceased died                               84    1    N    I    1    0   No   No
+                               1  Hospital
+                               2  Other Health Facility
+                               3  On the way to a health facility or provider
+                               4  Home
+                               6  Other
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN307A                 live/care with someone who had COVID-19           85    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN401                  NA - Illness that lead to death                   86    4    N    I    1    0   No   No
+QN402                  NA - Cause of death 1                             90    4    N    I    1    0   No   No
+QN403                  NA - Cause of death 2                             94    4    N    I    1    0   No   No
+QN403A                 Illness that led to death mentioned               98    6   AN    I    1    0   No   No
+                               A       Asphyxia
+                               B       Incubator
+                               C       Lung problem
+                               D       Pneumonia
+                               E       Preterm delivery
+                               F       None of the above
+                               ?       Missing
+                                       Not applicable
+QN502                  Number of births before this baby                104    2    N    I    1    0   No   No
+                               0:20  
+                               98    Don't know
+                           (m) 99    Missing
+QN502SB                Number of stillbirths before this baby           106    2    N    I    1    0   No   No
+                               0:20  
+                               98    Don't know
+                           (m) 99    Missing
+QN503U                 Length of pregnancy unit                         108    1    N    I    1    0   No  Yes
+                               1  Months
+                               2  Weeks
+                               9  Special answers
+                               0  Not applicable
+QN503N                 Length of pregnancy number                       109    2    N    I    1    0   No  Yes
+                               0:42  
+                               98    Don't know
+                               99    Missing
+QN504                  Pregnancy ended earlier than expected            111    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN505                  Number of weeks premature                        112    2    N    I    1    0   No   No
+                               0:42  
+                               98    Don't know
+                           (m) 99    Missing
+QN506A                 Mother suffered from High Blood pressure         114    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN506B                 Mother suffered from Heart Disease               115    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN506C                 Mother suffered from Diabetes                    116    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN506D                 Mother suffered from Epilepsy/Convulsion         117    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN506E                 Mother suffered from Other medically diagnosed   118    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507A                 Mother suffered from Vaginal Bleeding            119    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507B                 Mother suffered from Smelly vaginal discharge    120    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507C                 Mother suffered from Puffy face                  121    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507D                 Mother suffered from Headache                    122    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507E                 Mother suffered from Blurred Vision              123    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507F                 Mother suffered from Convulsion                  124    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507G                 Mother suffered from Febrile illness             125    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507H                 Mother suffered from abdominal pain              126    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507I                 Mother suffered from Pallor and shortness of br  127    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN507J                 Mother suffered from any other illness           128    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN508                  Child is single or multiple birth                129    1    N    I    1    0   No   No
+                               1  Single
+                               2  Twin
+                               3  Triplet or more
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN509                  Birth Order of child                             130    1    N    I    1    0   No   No
+                               1  First
+                               2  Second
+                               3  Third or Higher
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN601                  Place the child was born                         131    1    N    I    1    0   No   No
+                               1  Hospital
+                               2  Other Health facility
+                               3  Home
+                               6  Other
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN602                  Assisted the delivery                            132   15   AN    I    1    0   No   No
+                               A                Qualified Doctor
+                               B                Nurse, midwife, paramedic
+                               C                Family Welfare Visitor
+                               D                Skilled Birth Attendant
+                               E                SACMO
+                               F                Community health care provider
+                               G                Health Assistant
+                               H                Family Welfare Assistant
+                               I                NGO Worker
+                               J                Trained TBA
+                               K                Untrained TBA
+                               L                Unqualified Doctor
+                               M                Relatives
+                               N                Neighbors/Friends
+                               X                Other
+                               Y                No one assisted
+                               ?                Missing
+QN603                  Water break                                      147    1    N    I    1    0   No   No
+                               1  Before labor start
+                               2  During labor
+                               3  Water did not break
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN604                  Hours after water break                          148    1    N    I    1    0   No   No
+                               1  Less than 24 hours
+                               2  24 hours or more
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN605                  Water foul smelling                              149    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN606                  Baby stopped moving in the womb                  150    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN607                  When did the baby stop moving in the womb        151    1    N    I    1    0   No   No
+                               1  Before labor start
+                               2  During labor
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN608                  Birth attendant listen fetal heart sounds durin  152    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN609                  Fetal heart sounds                               153    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN610                  Excess bleeding during labor                     154    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN611                  Mother had fever on the day labor started        155    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN612                  Duration of labor pain                           156    1    N    I    1    0   No   No
+                               1  Less than 12 hours
+                               2  12 - 23 hours
+                               3  24 hours or more
+                               4  Labor pain did not start
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN613                  Normal vaginal delivery                          157    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN614                  Type of delivery                                 158    1    N    I    1    0   No   No
+                               1  Forceps/Vacuum
+                               2  Caesarean section
+                               6  Other
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN615                  Which part of baby came first                    159    1    N    I    1    0   No   No
+                               1  Head
+                               2  Bottom
+                               3  Feet
+                               4  Arm/Head
+                               6  Other
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN616                  Umblical cord came out before the baby was born  160    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QN701                  Size of the baby at birth                        161    1    N    I    1    0   No   No
+                               1  Smaller than normal
+                               2  Normal
+                               3  Larger than normal
+                               8  Don't know
+                               9  Missing
+                               0  Not Applicable
+QN701A                 Baby born more than four weeks early             162    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN702                  Baby is premature                                163    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN703U                 Duration of pregnancy (units)                    164    1    N    I    1    0   No  Yes
+                               1  Months
+                               2  Weeks
+                               9  Special answers
+                               0  Not Applicable
+QN703N                 Duration of pregnancy (Number)                   165    2    N    I    1    0   No  Yes
+                               0:42  
+                               98    Don't know
+                           (m) 99    Missing
+QN704                  Weight in Kgs                                    167    3    N    I    1    1  Yes   No
+                               0.5:7.5  
+                               9.8      Don't know
+                               0.0      Not Applicable
+                           (m) 9.9      Missing
+QN704A                 Umbical cord wrapped more than once around the   170    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN705                  Anything applied to the umblical cord            171    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN706                  What was applied in the umblical cord            172   10   AN    I    1    0   No   No
+                               A           Antibiotics (powder/ointment)
+                               B           Antiseptic (Detol/Savlon Hexisol))
+                               C           Spirit/Alchol
+                               D           Mustard oil with garlic
+                               E           Chewed Rice
+                               F           Tumeric Juice/Powder
+                               G           Ginger Juice
+                               H           Shidur
+                               I           Boric Powder
+                               J           Gentian Violet (Blue Ink)
+                               K           Talcom Powder
+                               X           Other
+                               Z           Don't know
+                               ?           Missing
+QN707                  Signs of injury or broken bone                   182    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN708                  Location of signs of injury                      183    4    N    I    1    0   No   No
+QN709                  Signs of paralysis                               187    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN710                  Baby had malformations                           188    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN711                  Kind of malformation                             189    6   AN    I    1    0   No   No
+                               A       Swelling/Defect on the back
+                               B       Very large head
+                               C       Very small head
+                               D       Defect of lip and/or palm
+                               X       Other malformation
+                               Z       Don't know
+                               ?       Missing
+QN712                  Color of baby at birth                           195    1    N    I    1    0   No   No
+                               1  Normal
+                               2  Pale
+                               3  Blue
+                               8  Don't know
+                               0  Not applicableicable
+                           (m) 9  Missing
+QN713                  Baby breathed after birth                        196    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN714                  Baby given assistance to breathe                 197    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN715                  Baby ever cry after birth                        198    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN716                  Baby ever moved                                  199    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN718                  Baby was born dead                               200    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN719                  Baby was macerated                               201    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN801                  Baby suffered from an injury or accident         202    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN802                  Kind of injury or accident                       203    2    N    I    1    0   No   No
+                               1   Road traffic accident
+                               2   Fall
+                               3   Drowning
+                               4   Poisoning
+                               5   Burns
+                               6   Violence/Assault
+                               7   Fall from height
+                               8   Injured by firearms
+                               9   Stab injury
+                               10  Hanging/strangulation
+                               11  Blunt force injury
+                               12  Natural calamities
+                               13  Electrocution
+                               96  Other
+                               98  Don't know
+                           (m) 99  Missing
+QN802A                 Location of accident                             205    1    N    I    1    0   No   No
+                               1  Pedestrian
+                               2  In a car/small vehicle
+                               3  In a bus/large vhicle
+                               4  On a motorised cycle
+                               5  On a non-motorised cycle
+                               6  Other
+                               0  Not Applicable
+                           (m) 9  Missing
+QN802B                 What object was the accident with                206    1    N    I    1    0   No   No
+                               1  Pedestrian
+                               2  In a car/small vehicle
+                               3  In a bus/large vhicle
+                               4  On a motorised cycle
+                               5  On a non-motorised cycle
+                               6  Other
+                               0  Not Applicable
+                           (m) 9  Missing
+QN802C                 Was it a non-road traffic accident               207    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN803                  Injury was intentional                           208    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN804                  Baby suffered from animal/insect bite            209    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN805                  Type of animal/insect                            210    1    N    I    1    0   No   No
+                               1  Dog
+                               2  Snake
+                               3  Insect
+                               6  Other
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN901A                 Age when illness started                         211    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN901B                 Was baby growing normally before illness         213    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN901C                 Number of days baby was ill before death         214    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN901                  Baby able to suckle or bottle-feed               216    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN902U                 Time after birth baby suckled or bottle-fed (Un  217    1    N    I    1    0   No  Yes
+                               1  Hours
+                               2  Days
+                               9  Special answers
+                               0  Not Applicable
+QN902N                 Time after birth baby suckled or bottle-fed (Nu  218    2    N    I    1    0   No  Yes
+                               0:36  
+                               98    Don't know
+                           (m) 99    Missing
+QN903                  Baby stopped suckling or bottle feeding          220    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN904                  Days after birth baby stopped suckling or bottl  221    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN905                  Breastfeeding was exclusive                      223    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN906                  Baby had convulsions                             224    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN907                  Days after birth convulsions started             225    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN908                  Baby become stiff and arched backwards           227    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN909                  Baby had bulging of the fontanelle               228    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN910                  Days after birth baby had bulging                229    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN910A                 Baby's head fontanelle was sunken                231    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN910B                 Days after birth head have the sunken part       232    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN911                  Baby became unresponsive or unconscious          234    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN912                  Days after birth baby became unresponsive or un  235    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN912A                 Baby become unresponsive                         237    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN912B                 Baby became unresponsive 24 hours before death   238    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN913                  Baby had fever                                   239    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN914                  Days after birth baby had fever                  240    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN914A                 Fever continued until death                      242    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN915                  Baby became cold to touch                        243    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN916                  Days after birth baby became cold to touch       244    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN917                  Baby had a cough                                 246    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN918                  Days after birth baby start to cough             247    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN919                  Baby had fast breathing                          249    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN920                  Days after birth baby started breathing fast     250    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN921                  Baby had difficulty of breathing                 252    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN922                  Days after birth baby started to have difficult  253    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN922A                 Length of difficulty breathing                   255    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN922B                 Baby became lethargic after normal activity      257    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN923                  Baby had chest indrawing                         258    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN924                  Baby had grunting                                259    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN925                  Baby had flaring of the nostrils                 260    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN926                  Baby had diarrhea                                261    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN927                  Days after birth baby had diarrhea               262    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN927A                 Length of diarrhea                               264    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN928                  Times baby passed stools in a day                266    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN929                  Blood in the stools                              268    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN930                  Baby had vomiting                                269    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN931                  Days after birth baby started vomiting           270    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN932                  Times baby vomited in a day                      272    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN932A                 Vomited in the week preceding death              274    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN933                  Baby had abdominal distension                    275    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN934                  Days after birth baby had abdominal distension   276    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN935                  Baby had redness or discharge from umblical cor  278    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN936                  Baby had pustular skin rash                      279    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN936A                 Baby had skin turned black                       280    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN936B                 Baby had skin with redness or swelling           281    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN936C                 Baby had bleed anywhere                          282    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN937                  Baby had yellow palms or soles                   283    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN938                  Days after birth baby had yellow palms or soles  284    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN939                  Days the baby had yellow palms or soles          286    2    N    I    1    0   No   No
+                               0:28  
+                               98    Don't know
+                           (m) 99    Missing
+QN939A                 Baby appeared healthy then died suddenly         288    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN939B                 Diagnose COVID-19                                289    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN939C                 Recent test of COVID-19                          290    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN939D                 Result of COVID-19 test                          291    1    N    I    1    0   No   No
+                               1  Positive
+                               2  Negative
+                               3  Unclear
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1001                 Age of mother when the baby died                 292    2    N    I    1    0   No   No
+                               15:49  
+                               98     Don't know
+                           (m) 99     Missing
+QN1001A                Mother still alive - NA                          294    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1001B                Mother received antenatal care - NA              295    1    N    I    1    0   No   No
+                               1  During Delivery
+                               2  After Delivery
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1001CU               Days/months after delivery did mother die (unit  296    1    N    I    1    0   No  Yes
+                               1  Months
+                               2  Weeks
+                               9  Special answers
+                               0  Not Applicable
+QN1001CN               Days/months after delivery did mother die (Numb  297    2    N    I    1    0   No  Yes
+                               0:42  
+                               98    Don't know
+                           (m) 99    Missing
+QN1002                 Mother received antenatal care                   299    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002A                Pregnancy complications in the last 3 months of  300    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002AA               Any complications during labour or delivery      301    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002B                Color of water when it broke                     302    1    N    I    1    0   No   No
+                               1  Green or brown
+                               2  Clear
+                               3  Water did not break
+                               6  Other
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002C                Mother received vaccines during pregnancy        303    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002D                Mother had fever during labor                    304    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002E                Mother had high BP during last three months of   305    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002F                Mother had diabetes mellitus                     306    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002G                Mother had foul smelling vaginal discharge       307    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002H                Mother had convulsions in last three months of   308    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002I                Mother had blurred vision during the last three  309    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002J                Mother had severe anemia                         310    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1002K                Mother had vaginal bleeding during the last thr  311    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1003                 Mother received TT vaccine                       312    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1004                 Number of doses of TT vaccine                    313    2    N    I    1    0   No   No
+                               0:19  
+                               98    Don't know
+                           (m) 99    Missing
+QN1005                 Current health status of the mother              315    1    N    I    1    0   No   No
+                               1  Healthy
+                               2  Ill
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1005A                Mother been tested for HIV                       316    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1005B                Mother told she had HIV/AIDS                     317    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101                 Baby received any treatment for the illness      318    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101A                Baby received ORS                                319    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101B                Baby needed ORS                                  320    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101C                Baby received IV fluids                          321    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101D                Baby needed IV fluids                            322    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101E                Baby received blood transfusions                 323    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101F                Baby needed blood transfusion                    324    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101G                Baby received food from tube in nose             325    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101H                Baby needed food from tube in nose               326    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101I                Baby received injectable antibiotics             327    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101J                Baby needed injectable antibiotics               328    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101K                Baby received ART                                329    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101L                Baby needed ART                                  330    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101M                Baby had operation for illness                   331    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1101N                Baby needed operation for illness                332    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1102                 Treatment for the baby                           333    4    N    I    1    0   No   No
+QN1103                 Place of treatment for the baby                  337   10   AN    I    1    0   No   No
+                               A           Respondent's home
+                               B           Other home
+                               C           Medical college hospital
+                               D           Specialized Medical college
+                               E           Disttrict Hospital
+                               F           MCWC
+                               G           Upazilla Health Complex
+                               H           UH & Family welfare center
+                               I           Community clinic
+                               J           Sat. clinic/epi outreach
+                               K           Other public sector
+                               L           NGO Static Clinic
+                               M           NGO Satelite clinic
+                               N           Private medical college hospital
+                               O           Private hospital/clinic
+                               P           Qualified Doctor
+                               Q           Unqualified docotor
+                               R           Pharmacy
+                               S           Other private medical
+                               X           Other
+                               ?           Missing
+QN1104                 Number of formal contacts with health services   347    2    N    I    1    0   No   No
+                               0:29  
+                               98    Don't know
+                           (m) 99    Missing
+QN1104A                Name of hospital where help was sought           349    1    N    I    1    0   No   No
+QN1104B                Used motorized transport to get to hospital      350    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104C                Problems at hospital admission                   351    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104D                Problems with medical treatment                  352    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104E                Problems getting medication or medical tests     353    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104F                Took more than two hours to get to hospital      354    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104G                Doubts medical care was needed in baby's final   355    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104H                Traditional medicine used in final days before   356    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104I                Called for help in final days before death       357    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1104J                Medical costs prohibited other household paymen  358    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1105                 Health care worker told cause of death           359    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1106                 Health care worker comments                      360    4    N    I    1    0   No   No
+QN1201                 Birth registered                                 364    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1202                 Birth registration number                        365   17   AN    I    1    0   No   No
+QN1203D                Date of birth registration(day)                  382    2    N    I    1    0   No  Yes
+                               1:31  
+                           (m) 99    Missing
+QN1203M                Date of birth registration(month)                384    2    N    I    1    0   No  Yes
+                               1:12  
+                           (m) 99    Missing
+QN1203Y                Date of birth registration (year)                386    4    N    I    1    0   No  Yes
+                               2016:2022  
+                               0          Not Applicable
+                           (m) 9999       Missing
+QN1204                 Was death registered                             390    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1205                 Death registration number                        391    9    N    I    1    0   No   No
+                               1:999999990  
+                               999999998    Don't know
+                               999999997    Don't have card
+                               0            Not Applicable
+                           (m) 999999999    Don't know
+QN1206D                Date of death registration(day)                  400    2    N    I    1    0   No  Yes
+                               1:31  
+                           (m) 99    Missing
+QN1206M                Date of death registration (month)               402    2    N    I    1    0   No  Yes
+                               1:12  
+                           (m) 99    Missing
+QN1206Y                Date of death registration (year)                404    4    N    I    1    0   No  Yes
+                               2017:2022  
+                               0          Not Applicable
+                           (m) 9999       Missing
+QN1207                 Cause of death from first top of Birth Certific  408    4    N    I    1    0   No   No
+QN1208                 Cause of death from second line from Brth Certi  412    4    N    I    1    0   No   No
+QN1209                 Cause of death from third line of Birth Certifi  416    4    N    I    1    0   No   No
+QN1210                 Cause of death from fourth line of Birth Certif  420    4    N    I    1    0   No   No
+QN1211                 Contributory cause of death from death certific  424    4    N    I    1    0   No   No
+QN1301                 Other health records available                   428    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               0  Not Applicable
+                           (m) 9  Missing
+QN1303                 Burial permit (Cause of Death)                   429    4    N    I    1    0   No   No
+QN1304                 Post mortem results (Cause of Death)             433    4    N    I    1    0   No   No
+QN1305                 Vaccination card                                 437    4    N    I    1    0   No   No
+QN1306                 Hospital prescription                            441    4    N    I    1    0   No   No
+QN1307                 Treatment cards                                  445    4    N    I    1    0   No   No
+QN1308                 Hospital discharge                               449    4    N    I    1    0   No   No
+QN1309                 Laboratory results                               453    4    N    I    1    0   No   No
+QN1310                 Other hospital documents                         457    4    N    I    1    0   No   No
+QN1311H                End of interview (Hour)                          461    2    N    I    1    0   No  Yes
+                               6:22  
+                               97    Inconsistent
+                           (m) 99    Missing
+QN1311M                End of interview (Minutes)                       463    2    N    I    1    0   No  Yes
+                               1:59  
+                               97    Inconsistent
+                           (m) 99    Missing
+QC201H                 Start of interview (Hour)                        465    2    N    I    1    0   No  Yes
+                               6:22  
+                               97    Inconsistent
+                           (m) 99    Missing
+QC201M                 Start of interview (Minutes)                     467    2    N    I    1    0   No  Yes
+                               0:59  
+                               97    Inconsistent
+                           (m) 99    Missing
+QC203                  Relationship to deceased                         469    1    N    I    1    0   No   No
+                               1  Father
+                               2  Mother
+                               3  Sibling
+                               4  No relation
+                               6  Other Relative
+                               0  Not applicable
+                           (m) 9  Missing
+QC204                  Lived with the deceased                          470    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               0  Not Applicable
+                           (m) 9  Missing
+QC302                  Sex of Deceased                                  471    1    N    I    1    0   No   No
+                               2  Male
+                               1  Female
+QC303D                 Date of Birth (Day)                              472    2    N    I    1    0   No  Yes
+                               1:31  
+                               98    DK
+                           (m) 99    Missing
+QC303M                 Date of Birth (Month)                            474    2    N    I    1    0   No  Yes
+                               1:12  
+                               97    Inconsistent
+                               98    DK
+                           (m) 99    Missing
+QC303Y                 Date of Birth (year)                             476    4    N    I    1    0   No  Yes
+                               2012:2022  
+                               9997       Inconsistent
+                               9998       DK
+                               0          Not applicable
+                           (m) 9999       Missing
+QC303A                 Season when died                                 480    1    N    I    1    0   No   No
+                               1  Summer
+                               2  Monsoon
+                               3  Autumn
+                               4  Late autumn
+                               5  Winter
+                               6  Spring
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QC303BD                District where die                               481    2    N    I    1    0   No   No
+                               1:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC304U                 Age of deceased (Units)                          483    1    N    I    1    0   No  Yes
+                               1  Age in days
+                               2  Age in months
+                               9  Special answers
+                               0  Not Applicable
+QC304N                 Age of deceased (Number)                         484    2    N    I    1    0   No  Yes
+                               1:96  
+                           (m) 99    Missing
+QC305D                 Date deceased die (Day)                          486    2    N    I    1    0   No  Yes
+                               1:31  
+                               98    Don't know
+                           (m) 99    Missing
+QC305M                 Date deceased die (Month)                        488    2    N    I    1    0   No  Yes
+                               1:12  
+                               97    Inconsistent
+                               98    DK
+                           (m) 99    Missing
+QC305Y                 Date deceased die (Year)                         490    4    N    I    1    0   No  Yes
+                               2016:2022  
+                               9997       Inconsistent
+                               9998       DK
+                               0          Not applicable
+                           (m) 9999       Missing
+QC307                  Place deceased died                              494    1    N    I    1    0   No   No
+                               1  Hospital
+                               2  Other health facility
+                               3  On the way to health facility or provider
+                               4  Home
+                               6  Other
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC307A                 live/care with someone who had COVID-19          495    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QC307B                 Travel to COVID-19 risk areas in last 2 weeks    496    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not applicable
+                           (m) 9  Missing
+QC401                  NA  - Events that lead to death                  497    4    N    I    1    0   No   No
+QC402                  NA  - Cause of death 1                           501    4    N    I    1    0   No   No
+QC403                  NA - Cause of death 2                            505    4    N    I    1    0   No   No
+QC403A                 Illness that led to death mentioned              509   11   AN    I    1    0   No   No
+                               A            Abdomen
+                               B            Cancer
+                               C            Dehydration
+                               D            Dengue fever
+                               E            Diarrhea
+                               F            Fever
+                               G            Heart problems
+                               H            Jaundice
+                               I            Pneumonia
+                               J            Rash
+                               K            None of the above
+                               ?            Missing
+                                            Not applicable
+QC502                  Heart disease                                    520    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC503                  Diabetes                                         521    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC504                  Asthma                                           522    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC505                  Epilepsy                                         523    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC506                  Malnutrition                                     524    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC507                  Cancer                                           525    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC508                  Specify type of cancer                           526    4    N    I    1    0   No   No
+QC509                  Tuberclosis                                      530    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510                  HIV/AIDS                                         531    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510A                 Positive test for malaria                        532    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510B                 Negative test for malaria                        533    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510C                 Dengue fever                                     534    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510D                 Measles                                          535    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510E                 Sickle cell                                      536    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510F                 Kidney disease                                   537    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510G                 Liver disease                                    538    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510H                 Diagnose COVID-19                                539    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510I                 Tested COVID-19                                  540    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC510J                 Result of COVID-19                               541    1    N    I    1    0   No   No
+                               1  Positive
+                               2  Negative
+                               3  Unclear
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC511                  Suffered from any other medically diagnosed ill  542    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC512                  Specify illness                                  543    4    N    I    1    0   No   No
+QC601                  Suffered from any injury or accident             547    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC602                  Kind of injury or accident                       548    2    N    I    1    0   No   No
+                               1   Road traffic accident
+                               2   Fall
+                               3   Drowning
+                               4   Poisoning
+                               5   Burns
+                               6   Violence/assault
+                               7   Fall from height
+                               8   Injured by firearms
+                               9   Stab injury
+                               10  Hanging strngulation
+                               11  Blunt force injury
+                               12  Natural calamities
+                               13  Electrocution
+                               96  Other
+                           (m) 99  Missing
+QC602A                 Location of accident                             550    1    N    I    1    0   No   No
+                               1  Pedestrian
+                               2  In a car/small vehicle
+                               3  In a bus/large vhicle
+                               4  On a motorised cycle
+                               5  On a non-motorised cycle
+                               6  Other
+                               0  Not Applicable
+                           (m) 9  Missing
+QC602B                 What object was the accident with                551    1    N    I    1    0   No   No
+                               1  Pedestrian
+                               2  In a car/small vehicle
+                               3  In a bus/large vhicle
+                               4  On a motorised cycle
+                               5  On a non-motorised cycle
+                               6  Other
+                               0  Not Applicable
+                           (m) 9  Missing
+QC602C                 Was it a non-road traffic accident               552    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC603                  Injury/accident was intentional by someone else  553    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC606                  Suffered from animal/insects bite                554    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC607                  Type of animal/insect                            555    1    N    I    1    0   No   No
+                               1  Dog
+                               2  Snake
+                               3  Insect
+                               6  Other
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC701                  Child was small at birth                         556    1    N    I    1    0   No   No
+                               1  Smaller than normal
+                               2  Normal
+                               3  Larger than normal
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC702                  Child born prematurely                           557    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC703U                 Duration of pregnancy (Units)                    558    1    N    I    1    0   No  Yes
+                               1  Weeks
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC703N                 Duration pregnancy (Number)                      559    2    N    I    1    0   No  Yes
+                               1:42  
+                               98    Don't know
+                           (m) 99    Missing
+QC704                  Child grown normally                             561    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC704A                 Birth weight                                     562    3    N    I    1    1  Yes   No
+                               0.5:7.5  
+                               9.8      Don't know
+                               0.0      Not Applicable
+                           (m) 9.9      Missing
+QC704B                 Body part was too big/small at birth             565    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC704C                 Swelling or defect on back at birth              566    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC704D                 Large head at birth                              567    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC704E                 Small head at birth                              568    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC705                  Child had bulging of the fontanelle              569    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC706                  Days before death had bulging                    570    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC707                  Able to suckle or bottle-feed within 24 hours    572    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC708                  Ever suckle in a normal way                      573    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC709                  Baby stop suckling                               574    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC710                  Days stop suckling after birth                   575    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC711                  Baby have convulsion in first 24 hours           577    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC712                  Baby have convulsions starting more than 24 hou  578    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC713                  Baby's body become stiff, with the head arched   579    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC714                  Baby have a sunken fontanelle                    580    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC715                  Baby become unresponsive or unconscious          581    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC716                  Baby become unresponsive or unconscious soon af  582    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC717                  Baby become unresponsive or unconscious more th  583    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC718                  Age of child when the fatal illness started in   584    2    N    I    1    0   No   No
+                               0:59  
+                               98    Don't know
+                           (m) 99    Missing
+QC719                  Child was part of a multiple birth               586    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC720                  Birth order                                      587    1    N    I    1    0   No   No
+                               1  First
+                               2  Second or later
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC721                  No. of months long was the pregnancy before bir  588    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC722                  Any complications in the late part of the pregn  590    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC723                  Any complications during labour or delivery      591    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC724                  No. of births, including stillbirths, did the b  592    2    N    I    1    0   No   No
+                               0:20  
+                               98    Don't know
+                           (m) 99    Missing
+QC724A                 No. of birth stillbirths                         594    2    N    I    1    0   No   No
+QC801                  Mother's health now                              596    1    N    I    1    0   No   No
+                               1  Healthy
+                               2  Ill
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC801A                 Mother die during or after delivery - NA         597    1    N    I    1    0   No   No
+                               1  During Delivery
+                               2  After Delivery
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC801BU                Days/months after delivery did mother die (unit  598    1    N    I    1    0   No  Yes
+                               1  Months
+                               2  Weeks
+                               9  Special answers
+                               0  Not Applicable
+QC801BN                Days/months after delivery did mother die (Numb  599    2    N    I    1    0   No  Yes
+                               0:42  
+                               98    Don't know
+                           (m) 99    Missing
+QC801C                 Mother receive professional asst during deliver  601    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC801D                 Mother was tested for HIV                        602    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC801E                 Mother told she has HIV/AIDS                     603    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC802U                 Duration of illness (Units)                      604    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC802N                 Duration of illness (Numbers)                    605    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC802A                 Appeared healthy then died                       607    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC803                  Had fever                                        608    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC804U                 Duration of fever (Units)                        609    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC804N                 Duration of fever (Numbers)                      610    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC805                  Severity of fever                                612    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC806                  Fever was continuous                             613    1    N    I    1    0   No   No
+                               1  Continuous
+                               2  On and off
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC806A                 Fever continued until dealth                     614    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC807                  Had chills/rigor                                 615    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC807A                 Had night sweats                                 616    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC808                  Had cough                                        617    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC809U                 Duration of cough (Units)                        618    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC809N                 Duration of cough (Number)                       619    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC809A                 Cough productive with sputum                     621    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC809B                 Cough contained blood                            622    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC809C                 Cough with whooping sound                        623    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC810                  Severity of cough                                624    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC811                  Child vomited after cough                        625    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC812                  Child had fast breathing                         626    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC813                  Duration of fast breathing (days)                627    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC814                  Difficulty in breathing                          629    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC815                  Duration of difficulty in breathing (days)       630    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC816                  Had chest indrawing                              632    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC817                  Duration of chest indrawing (days)               633    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC818                  Had noisy breathing                              635    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC819                  Had flaring of nostrils                          636    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC820                  Had diarrhea                                     637    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC821                  Duration of diarrhea (days)                      638    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC822                  Number of times passed stool in a day            640    2    N    I    1    0   No   No
+                               1:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC823                  Blood in stool during the final illness          642    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC824                  Had vomiting                                     643    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC825                  Duration of vomiting (days)                      644    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC826                  Number of vomits in a day                        646    2    N    I    1    0   No   No
+                               1:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC826A                 Vomit blood                                      648    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC826B                 Vomit colored black                              649    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC827                  Had abdominal pain                               650    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC828U                 Duration of abdominal pain (units)               651    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC828N                 Duration of abdominal pain                       652    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC829                  Abdominal pain was severe                        654    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC830                  Had abdominal distension                         655    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC831U                 Duration of abdominal distension (Units)         656    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC831N                 Duration of abdominal distension (Number)        657    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC832                  Development of distension                        659    1    N    I    1    0   No   No
+                               1  Rapidly within days
+                               2  Gradually over months
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC833                  Not passed any stool for a day or longer         660    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC833A                 Portruding abdomen                               661    1    N    I    1    0   No   No
+QC833BU                Protruding abdomen unit                          662    1    N    I    1    0   No   No
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC833BN                Protruding abdomen number                        663    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC834                  Had a mass in the abdomen                        665    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC835U                 Duration of mass in the abdomen (Units)          666    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC835N                 Duration of mass in the abdomen (Number)         667    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC836                  Had headache                                     669    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC837U                 Duration of headache (Units)                     670    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC837N                 Duration of headache (Number)                    671    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC838                  Severity of headache                             673    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC839                  Had stiff or painful neck                        674    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC840                  Duration of stiff or painful neck                675    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC841                  Became unconscious                               677    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC842                  Duration of unconsciousness (days)               678    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC843                  Development of unconsciousness                   680    1    N    I    1    0   No   No
+                               1  Suddenly
+                               2  Fast (in a day)
+                               3  Slowly (many days)
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC844                  Had convulsions                                  681    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC844A                 Convulsions occured in whole body                682    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC845U                 Duration of convulsions (units)                  683    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC845N                 Duration of convulsions (numbers)                684    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC845A                 Was anyway paralysed                             686    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC845B                 Paralysed only one side of the body              687    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC845C                 Part of the paralysed lims/body                  688    2    N    I    1    0   No   No
+                               1   Right side
+                               2   Left side
+                               3   Lower part of the body
+                               4   Upper part of the body
+                               5   Onle leg only
+                               6   Onle arm only
+                               7   Whole body
+                               8   Other
+                               9   Don't know
+                           (m) 99  Missing
+QC847U                 Duration of paralysis of lower limbs (units)     690    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC847N                 Duration of paralysis of lower limbs (number)    691    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC848                  Development of paralysis                         693    1    N    I    1    0   No   No
+                               1  Suddenly
+                               2  Fast (in a day)
+                               3  Slowly (many days)
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC849                  Change in amount of urine passed daily           694    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC850U                 Durations change in amount of urine passed dail  695    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC850N                 Durations change in amount of urine passed dail  696    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC851                  Amount of urine passed                           698    1    N    I    1    0   No   No
+                               1  Too much
+                               2  Too little
+                               3  No urine at all
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC851A                 Blood in urine                                   699    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC852                  Had skin rash                                    700    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC853                  Duration of skin rash                            701    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC854A                 Rash on face                                     703    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC854B                 Rash on trunk                                    704    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC854C                 Rash on arms and legs                            705    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC854D                 Rash on other places                             706    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC855                  Appearance of the rash                           707    1    N    I    1    0   No   No
+                               1  Measles rash
+                               2  Rash with clear fluid
+                               3  Rash with pus
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC856                  Had red eyes                                     708    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC857                  Had bleeding from nose, mouth and anus           709    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC858                  Had weight loss                                  710    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC859U                 Duration of weight loss before death (Units)     711    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC859N                 Duration of weight loss before death (Number)    712    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC860                  Looked very thin and wasted                      714    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC860A                 Sores or ulcers                                  715    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC860B                 Sores had clear fluid or pus                     716    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC860C                 Ulcer was on the foot                            717    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC860D                 Ulcer foot ooze pus                              718    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC860E                 Days foot oozed pus                              719    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC861                  Had mouth sores or white patches in the mouth    721    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC862                  Duration of mouth sores (days)                   722    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC863                  Had swelling                                     724    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC864U                 Duration of swelling (Units)                     725    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC864N                 Duration of swelling (Number)                    726    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC864A                 Swollen legs                                     728    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC864B                 Areas of skin that was black                     729    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC864C                 Difficulty swallowing                            730    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC864D                 Amount of days of difficulty swallowing          731    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC864E                 Difficulty swallowing solid liquids or both      733    1    N    I    1    0   No   No
+                               1  Solid
+                               2  Liquid
+                               3  Both
+                               0  Not Applicable
+                           (m) 9  Missing
+QC865A                 Swelling on the face                             734    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC865B                 Swelling on the joints                           735    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC865C                 Swelling on the ankles                           736    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC865D                 Swelling on the whole body                       737    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC865E                 Swelling on other places                         738    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC866                  Had any lumps                                    739    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC867U                 Duration of lumps (Units)                        740    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC867N                 Duration of lumps (Number)                       741    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC868A                 Lumps on neck                                    743    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC868B                 Lumps on armpit                                  744    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC868C                 Lumps on groin                                   745    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC868D                 Lumps on other places                            746    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC869                  Had yellow discoloration of the eye              747    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC870U                 Duration of yellow discoloration of the eye (Un  748    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC870N                 Duration of yellow discoloration of the eye (Nu  749    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC871                  Hair changed to reddish/yellowish                751    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC872U                 Duration of hair changed to reddish/yellowish (  752    1    N    I    1    0   No  Yes
+                               1  Days
+                               2  Months
+                               9  Special answers
+                               0  Not Applicable
+QC872N                 Duration of hair changed to reddish/yellowish (  753    2    N    I    1    0   No  Yes
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC873                  Look pale or had pale palms                      755    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC874                  Duration of looking pale (days)                  756    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC875                  Had sunken eyes                                  758    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC876                  Duration of having sunken eyes                   759    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC876A                 Child drink a lot more water than usual          761    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC901                  Vaccinated for measles                           762    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC901A                 Has vaccination card                             763    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC901B                 Vaccine card received                            764    1    N    I    1    0   No   No
+QC902                  Recieved treatment for illness that led to deat  765    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC903                  Drugs given for illness                          766    4    N    I    1    0   No   No
+QC904AA                ORS or IV fluids (drip)                          770    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904AB                Blood transfusion                                771    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904AC                Treatment/food through the nose                  772    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904AD                Other treatment                                  773    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904A                 Child received injectable antibiotics            774    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904B                 Child needed injectable antibiotics              775    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904C                 Child received ART                               776    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904D                 Child needed ART                                 777    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC904E                 Received treatment at health facility            778    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905                  Place of treatment                               779   10   AN    I    1    0   No   No
+                               A           Medical college hospital
+                               B           Specialized government hospital
+                               C           District Hospital
+                               D           MCWC
+                               E           Upazilla Health Complex
+                               F           UH & Family welfare
+                               G           Comm. Clinic
+                               H           Satellite Clinic/ EPI outreach
+                               I           Health assistant
+                               J           Family welfare assistant
+                               K           Other
+                               l           NGO Static Clinic
+                               M           NGO Satellite Clinic
+                               N           NGO depo holder
+                               O           NGO field worker
+                               P           Other NGO Sector
+                               Q           Private medical college hospital
+                               R           Private Hospital
+                               S           Private Clinic
+                               T           Qualified Doctor
+                               U           Nonqualified doctor
+                               V           Pharmacy
+                               W           Other private medical sector
+                               X           Other
+                               ?           Missing
+QC905A                 Travel to hospital before death                  789    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905B                 Used motorized transport to get to hospital      790    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905C                 Problems at hospital admission                   791    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905D                 Problems with medical treatment                  792    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905E                 Problems getting medication or medical tests     793    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905F                 Took more than two hours to get to hospital      794    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905G                 Discharged from hospital very ill                795    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905H                 Doubts medical care was needed                   796    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905I                 Traditional medicine used in final days before   797    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905J                 Phone used to call for help                      798    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC905K                 Total cost of care prohibited other household p  799    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC906                  Number of contacts with formal health services   800    2    N    I    1    0   No   No
+                               1:90  
+                               98    Don't know
+                           (m) 99    Missing
+QC907                  Told by health care worker about cause of death  802    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC908                  Health care worker comments                      803    4    N    I    1    0   No   No
+QC909                  Had operation for the illness                    807    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC910                  Days operation before death                      808    2    N    I    1    0   No   No
+                               0:96  
+                               98    Don't know
+                           (m) 99    Missing
+QC911                  Part of the body operated on                     810    1    N    I    1    0   No   No
+                               1  Abdomen
+                               2  Chest
+                               3  Head
+                               6  Other
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC1001                 Birth registered                                 811    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC1002                 Birth registration number                        812   17   AN    I    1    0   No   No
+QC1003D                Date of birth certificate (day)                  829    2    N    I    1    0   No  Yes
+                               1:31  
+                           (m) 99    Missing
+QC1003M                Date of birth certificate (month)                831    2    N    I    1    0   No  Yes
+                               1:12  
+                           (m) 99    Missing
+QC1003Y                Date of birth certificate (year)                 833    4    N    I    1    0   No  Yes
+                               2016:2022  
+                               0          Not Applicable
+                           (m) 9999       Missing
+QC1004                 Was death registered                             837    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               8  Don't know
+                               0  Not Applicable
+                           (m) 9  Missing
+QC1005                 Death registration number                        838    9    N    I    1    0   No   No
+                               999999997  Do not have card
+                               999999998  Don't know
+                               0          Not Applicable
+                           (m) 999999999  Missing
+QC1006D                Date of death certificate (day)                  847    2    N    I    1    0   No  Yes
+                               1:31  
+                           (m) 99    Missing
+QC1006M                Date of death certificate (month)                849    2    N    I    1    0   No  Yes
+                               1:12  
+                           (m) 99    Missing
+QC1006Y                Date of death certificate (year)                 851    4    N    I    1    0   No  Yes
+                               2016:2022  
+                               0          Not Applicable
+                           (m) 9999       Missing
+QC1007                 NA  - Cause of death from first top of Birth Ce  855    4    N    I    1    0   No   No
+QC1008                 NA - Cause of death from second line from Brth   859    4    N    I    1    0   No   No
+QC1009                 NA - Cause of death from third line of birth ce  863    4    N    I    1    0   No   No
+QC1010                 NA - Cause of death from fourth line of birth c  867    4    N    I    1    0   No   No
+QC1101                 Other health records available                   871    1    N    I    1    0   No   No
+                               1  Yes
+                               2  No
+                               0  Not Applicable
+                           (m) 9  Missing
+QC1103                 Burial permit (Cause of Death)                   872    4    N    I    1    0   No   No
+QC1104                 Post mortem results                              876    4    N    I    1    0   No   No
+QC1105                 Vaccination card                                 880    4    N    I    1    0   No   No
+QC1106                 Hospital prescription                            884    4    N    I    1    0   No   No
+QC1107                 Treatment cards                                  888    4    N    I    1    0   No   No
+QC1108                 Hospital discharge                               892    4    N    I    1    0   No   No
+QC1109                 Laboratory results                               896    4    N    I    1    0   No   No
+QC1110                 Other hospital documents                         900    4    N    I    1    0   No   No
+QC1111H                End of Interview (Hour)                          904    2    N    I    1    0   No  Yes
+                               6:22  
+                               97    Inconsistent
+                           (m) 99    Missing
+QC1111M                End of Interview (Minutes)                       906    2    N    I    1    0   No  Yes
+                               1:59  
+                               97    Inconsistent
+                           (m) 99    Missing
+VAREA                  Area                                             908   20   AN    I    1    0   No   No
+VDTYPE                 Death type                                       928    2    N    I    1    0   No   No
+                               1  Neonatal(0-28d)
+                               2  Postneonatal(29d-11m)
+                               3   Age12-59m
+VAGEUNIT               Age : unit                                       930    2    N    I    1    0   No   No
+                               1    Day
+                               2   Month
+                               3   Year
+VAGENUM                Age: Number                                      932    3    N    I    1    0   No   No
+                               0:132  
+VUCAUSEICD             Underlying cause of death : icd-10   code        935   12   AN    I    1    0   No   No
+VUCAUSEDES             Underlying cause of death :  description         947  101   AN    I    1    0   No   No
+VUCAUSEFIN             Underlying cause of deatrh: final               1048    2    N    I    1    0   No   No
+                               1    Pneumonia
+                               2    Pre-term birth
+                               3   Birth asphyxia
+                               4   Congenital abnormality
+                               5    Drowning
+                               6   Possible serious infection
+                               7    Diarrhoea
+                               8    Birth injury
+                               9   Other causes
+                               88  Undetermined
+                               99   Unspecified
+VASSET                 Wealth quintile                                 1050    2    N    I    1    0   No   No
+                               1  Lowest
+                               2  Second
+                               3  Middle
+                               4  Fourth
+                               5  Highest
+VSEX                   Sex of child                                    1052    2    N    I    1    0   No   No
+                               1  Male
+                               2  Female
+VRESID                 Residence                                       1054    2    N    I    1    0   No   No
+                               1  Rural
+                               2  Urban
+VEDUC                  Education of mother                             1056    2    N    I    1    0   No   No
+                               1  No education
+                               2  Primary incomplete and completed primary
+                               3  Incomplete secondary, completed secondary  or higher
+VDIVISION              Region                                          1058    2    N    I    1    0   No   No
+                               1  Barisal
+                               2  Chattogram
+                               3  Dhaka
+                               4  Khulna
+                               5  Mymensingh
+                               6  Rajshahi
+                               7  Rangpur
+                               8  Sylhet
+--------------------------------------------------------------------------------------------------------------
+Relation Name         Primary               Linked by             Secondary             Linked by
+--------------------------------------------------------------------------------------------------------------

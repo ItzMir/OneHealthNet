@@ -1,0 +1,11 @@
+{
+  "canonical_features": 104,
+  "bdhs_adult_selected_rows": 15274,
+  "nhanes_adult_rows": 18425,
+  "hr_matches": 15274,
+  "ir_matches": 5214,
+  "bdhs_features_populated": 13,
+  "dmdmartl_mapping": "not_applied_label_crosswalk_incomplete:",
+  "stack_path": "C:\\Mir\\OneHealthNet\\DHS-Data\\Bangladesh\\processed\\BD2022_FULL104_ONESHOT\\NHANES_BDHS2022_FULL104_HARMONIZED_LOCAL.csv",
+  "warning": "Not clinical validation; not authorization for commercial/cloud use."
+}

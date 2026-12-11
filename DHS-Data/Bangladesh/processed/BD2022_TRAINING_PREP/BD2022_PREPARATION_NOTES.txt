@@ -1,0 +1,23 @@
+BANGLADESH DHS 2022 - ADULT BIOMARKER CANDIDATE PREPARATION
+
+Input: BDPR81FL.DTA
+Subset: adult household members (age >=18) in households selected for BP/glucose (shbpbg=1).
+
+IMPORTANT:
+- Individual-level CSV is confidential survey microdata. Keep it on your computer; do not upload or redistribute it.
+- hv005 is retained as the household weight, but no biomarker-sub-sample weight has been validated here.
+  Do not use the provisional weight field for population estimates until survey documentation/weighting is verified.
+- BP labels follow the BDHS 2022 report definition (average readings 2/3, fallback as documented;
+  SBP >=140 or DBP >=90 or currently taking antihypertensive medication). This is a cross-sectional
+  survey classification, not a clinical diagnosis.
+- The v3-comparable BP proxy uses >=130/80 or self-reported hypertension. Verify common definitions
+  against the NHANES training labels before fine-tuning.
+- Diabetes BDHS report label uses fasting glucose >=7.0 mmol/L or current diabetes medication.
+  Fasting must be >=8 hours according to appointment flag. This differs from the existing NHANES
+  label, which also uses HbA1c and self-reported diagnosis. The v3-comparable proxy uses fasting
+  glucose >=7.0 mmol/L or self-reported diagnosis but is still not exact (DHS has no HbA1c here).
+- Do not use any label-defining feature as a predictor for that disease. For hypertension exclude
+  BP readings, hypertension history and current BP medication. For diabetes exclude fasting glucose,
+  diabetes history and diabetes medication.
+- Do not fine-tune the production four-seed ensemble until feature order, preprocessing, label
+  definitions, survey weights, and train/validation/test split are reconciled.

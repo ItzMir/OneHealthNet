@@ -1,0 +1,105 @@
+﻿canonical_feature,bdhs_source_file,bdhs_source_variable,unit,mapping_status,mapping_rationale
+ALQ111,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+ALQ121,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+ALQ130,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+ALQ142,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+ALQ151,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+BMXARMC,BDPR81FL.DTA,wbp7/mbp7,cm,candidate_requires_protocol_confirmation,Candidate only: DHS arm circumference may be cuff-sizing circumference; exact anatomical site/protocol needs source documentation. Not inserted into the 104-feature model input.
+BMXARML,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BMXBMI,BDPR81FL.DTA,ha40/hb40,kg/m^2,mapped_subject_to_runtime_range_checks,Measured BMI; source stores hundredths; require ha13/hb13 == 0.
+BMXHIP,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BMXHT,BDPR81FL.DTA,ha3/hb3,cm,mapped_subject_to_runtime_range_checks,Measured height; source stores tenths of cm; require ha13/hb13 == 0.
+BMXLEG,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BMXWAIST,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BMXWT,BDPR81FL.DTA,ha2/hb2,kg,mapped_subject_to_runtime_range_checks,Measured weight; source stores tenths of kg; require ha13/hb13 == 0.
+BPXDI1,BDPR81FL.DTA,wbp10/mbp10,mmHg,mapped_subject_to_runtime_range_checks,First measured diastolic BP reading.
+BPXDI2,BDPR81FL.DTA,wbp14/mbp14,mmHg,mapped_subject_to_runtime_range_checks,Second measured diastolic BP reading.
+BPXDI3,BDPR81FL.DTA,wbp23/mbp23,mmHg,mapped_subject_to_runtime_range_checks,Third measured diastolic BP reading.
+BPXDI4,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BPXPLS,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BPXPULS,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+BPXSY1,BDPR81FL.DTA,wbp9/mbp9,mmHg,mapped_subject_to_runtime_range_checks,First measured systolic BP reading.
+BPXSY2,BDPR81FL.DTA,wbp13/mbp13,mmHg,mapped_subject_to_runtime_range_checks,Second measured systolic BP reading.
+BPXSY3,BDPR81FL.DTA,wbp22/mbp22,mmHg,mapped_subject_to_runtime_range_checks,Third measured systolic BP reading.
+BPXSY4,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+DBD895,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+DBD900,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+DBD905,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+DBD910,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+DBQ197,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+DBQ700,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+DID040,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+DIQ080,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+DIQ160,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+DMDBORN4,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+DMDEDUC2,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+DMDHHSIZ,BDPR81FL.DTA,hv009,persons,mapped_subject_to_runtime_range_checks,Household member count.
+DMDMARTL,BDPR81FL.DTA,hv115,NHANES categories 1-6,mapped_subject_to_runtime_range_checks,Apply only after reading BDHS value labels and mapping every category by meaning; otherwise leave missing.
+DMDYRSUS,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+HSD010,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+INDFMPIR,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+INDHHIN2,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+KIQ022,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+KIQ025,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+KIQ026,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+LBDHDD,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+LBXGH,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXGLU,BDPR81FL.DTA,sb267/sb367; sb267g/sb367g,mg/dL,mapped_subject_to_runtime_range_checks,Populate only when the fasting response is matched to the actual glucose-test date and confirms >=8 hours; mmol/L converted if needed.
+LBXHGB,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXHSCRP,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXIN,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXLYPCT,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXNEPCT,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXPLTSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXRDW,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSAL,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSAPSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSASSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSATSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSBU,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSC3SI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSCA,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSCK,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSCLSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSCR,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSGB,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSGTSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSIR,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSKSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSLDSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSNASI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSOSSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSPH,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSTB,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSTP,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXSUA,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXTC,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXTR,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+LBXWBCSI,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
+MCQ160B,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ160C,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ160D,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ160E,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ160F,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ160L,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ300A,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+MCQ300C,,,,not_available_or_not_comparable,No validated equivalent predictor found; some diabetes/hypertension diagnosis or medication items are retained separately as label/audit information to avoid target leakage.
+PAD680,,,,not_available_or_not_comparable,No verified semantically equivalent BDHS variable identified; leave missing rather than guessing.
+PAQ605,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+PAQ620,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+PAQ635,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+PAQ650,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+PAQ665,,,,not_available_or_not_comparable,"No directly equivalent adult alcohol, physical-activity or NHANES diet questionnaire measure identified in the Bangladesh 2022 recode metadata."
+RIAGENDR,BDPR81FL.DTA,hv104,NHANES codes 1/2,mapped_subject_to_runtime_range_checks,"Sex code aligned to NHANES: 1 male, 2 female."
+RIDAGEYR,BDPR81FL.DTA,ha1/hb1; fallback hv105,years,mapped_subject_to_runtime_range_checks,"Age in years; sex-specific interview age preferred, roster age fallback."
+RIDEXMON,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+RIDRETH3,,,,not_available_or_not_comparable,"Related demographic/context variables exist, but their meaning/category definitions are not equivalent to this NHANES field; retained separately where available."
+SMD030,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMD057,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMD650,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMQ020,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMQ040,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMQ890,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMQ900,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+SMQ910,,,,not_available_or_not_comparable,DHS smoking items found are not equivalent to NHANES lifetime/current smoking definitions; retained as separate auxiliary fields.
+URDACT,,,,not_available_or_not_comparable,"No equivalent lab analyte/urine measurement identified in the Bangladesh 2022 PR/HR/IR metadata (e.g. HbA1c, creatinine, lipids, liver enzymes, urine albumin)."
