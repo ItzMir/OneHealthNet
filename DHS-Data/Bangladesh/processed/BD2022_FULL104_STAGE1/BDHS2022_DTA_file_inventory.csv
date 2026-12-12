@@ -1,0 +1,10 @@
+﻿file,relative_path,record_type,rows_metadata,columns,join_hint,has_hhid,has_hvidx,has_caseid,has_pidx,has_v001,has_v002,has_v003
+BDBR81FL.DTA,BDBR81DT\BDBR81FL.DTA,BR,64722,1238,Birth-history recode: repeated births per woman; do NOT merge raw rows directly into one-person-per-row model data.,False,False,True,False,True,True,True
+BDFW81FL.DTA,BDFW81DT\BDFW81FL.DTA,FW,181,23,"Fieldworker records: interviewer-level metadata, not participant predictors.",False,False,False,False,False,False,False
+BDGR81FL.DTA,BDGR81DT\BDGR81FL.DTA,GR,73239,886,Pregnancy-history recode: repeated pregnancy records; do NOT merge raw rows directly into one-person-per-row model data.,False,False,True,True,True,True,True
+BDHR81FL.DTA,BDHR81DT\BDHR81FL.DTA,HR,30018,3751,Household recode: hhid; many PR people can match one HR household row.,True,False,False,False,False,False,False
+BDIR81FL.DTA,BDIR81DT\BDIR81FL.DTA,IR,30078,5425,Women recode: caseid or v001 + v002 + v003; match to PR hv001 + hv002 + hvidx after verifying IDs/cardinality.,False,False,True,False,True,True,True
+BDKR81FL.DTA,BDKR81DT\BDKR81FL.DTA,KR,8784,1238,Child recode: child-level records; not direct adult-person predictors without a defined aggregation.,False,False,True,False,True,True,True
+BDNR81FL.DTA,BDNR81DT\BDNR81FL.DTA,NR,6315,886,Nutrition recode: inspect pidx/cardinality and the 2022 recode documentation before joining to a person row.,False,False,True,True,True,True,True
+BDPR81FL.DTA,BDPR81DT\BDPR81FL.DTA,PR,132463,549,Person/household-member base: hhid + hvidx (also hv001 + hv002 + hvidx).,True,True,False,False,False,False,False
+BDVA81FL.DTA,BDVA81DT\BDVA81FL.DTA,VA,503,531,Verbal-autopsy records: separate deceased-person/household process; not a routine adult-screening merge.,False,False,False,False,False,False,False

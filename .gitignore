@@ -1,61 +1,104 @@
-
-# Environment and secrets
+@'
+# ======================================
+# ENVIRONMENT FILES AND SECRETS
+# ======================================
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
 *.pem
 *.key
 credentials.json
 secrets.json
 
-# Python
-__pycache__/
+# ======================================
+# NESTED GIT METADATA
+# ======================================
+**/.git
+
+# ======================================
+# PYTHON ENVIRONMENTS
+# ======================================
+**/.venv/
+**/.venv*/
+**/venv/
+**/env/
+**/__pycache__/
+
 *.py[cod]
 *.pyo
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
 
-# Virtual environments
-.venv/
-venv/
-env/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/htmlcov/
+**/.coverage*
 
-# Jupyter
-.ipynb_checkpoints/
+# ======================================
+# NODE DEPENDENCIES AND BUILD OUTPUTS
+# ======================================
+**/node_modules/
+**/dist/
+**/.vite/
 
-# IDE
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ======================================
+# IDE AND OPERATING SYSTEM FILES
+# ======================================
 .vscode/
+**/.vscode/
 .idea/
 
-# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Raw health survey datasets
+# ======================================
+# RAW OR DOWNLOADED SURVEY DATA
+# ======================================
+DHS-Data/**/raw/
+DHS-Data/**/original/
+DHS-Data/**/downloads/
+
+OneHealth-ML/data/
+OneHealth-ML/notebooks/data/
+OneHealth-ML/src/data/raw/
+
 *.dta
+*.DTA
 *.sav
+*.SAV
 *.sas7bdat
+*.SAS7BDAT
 *.por
-*.csv
+*.POR
+
 *.parquet
 *.feather
+*.rds
+*.RData
+
+# Exclude participant-level local exports.
+# Keep useful crosswalks, feature mappings and aggregate reports.
+DHS-Data/**/*_LOCAL.csv
+DHS-Data/**/*_local.csv
+
+# ======================================
+# GENERATED ARCHIVES AND TEMPORARY FILES
+# ======================================
 *.zip
-
-# Dataset directories
-DHS-Data/raw/
-DHS-Data/original/
-DHS-Data/downloads/
-NHANES/raw/
-
-# Temporary files
+*.bak
 *.tmp
 *.log
-temp/
-tmp/
-cache/
 
-# Generated outputs
-outputs/
-reports/generated/
+OneHealth-ML/runs/
+OneHealth-ML/catboost_info/
+OneHealth-ML/notebooks/catboost_info/
+
+'@ | Set-Content -Path .gitignore -Encoding utf8

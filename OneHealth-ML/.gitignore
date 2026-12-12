@@ -1,0 +1,79 @@
+﻿# ============================================================
+# Python / Environment — never commit
+# ============================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.Python
+
+# ============================================================
+# Node / Frontend (if applicable)
+# ============================================================
+node_modules/
+dist/
+.next/
+.vuepress/
+
+# ============================================================
+# Interim data — regeneratable from raw via pipeline
+# ============================================================
+data/interim/
+
+# ============================================================
+# Large processed arrays — regeneratable from raw + pipeline
+# Keep CSVs, JSONs, and PKLs
+# ============================================================
+data/processed/*.npy
+
+# ============================================================
+# Backups
+# ============================================================
+data/backup/
+
+# ============================================================
+# Training artifacts
+# ============================================================
+catboost_info/
+artifacts/
+*.log
+
+# ============================================================
+# OS / IDE
+# ============================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ============================================================
+# Temp
+# ============================================================
+*.tmp
+*.bak
+VIDEO_DEMO/
+runs/
+research/mask_parity.csv
+research/skip_pattern_audit.csv
+# Additional local environments and bundled exports
+**/.venv*/
+**/venv*/
+**/env*/
+*.zip
+# Generated patient-level graph tensors and identifiers
+data/graph/_kaggle_upload/
+data/graph/phase2/*.npy
+data/graph/phase2/patient_ids.csv
+data/graph/phase2_external/*.npy
+data/graph/phase2_external/patient_ids.csv
+# Temporary graph training checkpoints
+data/graph/phase3_runs/
+
+# Local row-level split indices
+data/graph/phase2/split_index.json

@@ -1,0 +1,3 @@
+﻿sex,adult_selected_subsample_n,valid_measured_anthropometry_n,bp_any_valid_n,htn_common_known_n,htn_common_positive_n,htn_report_known_n,htn_report_positive_n,glucose_test_date_matched_n,fasting_8h_confirmed_n,fasting_under_8h_n,fasting_status_unmatched_or_unknown_n,diabetes_common_known_n,diabetes_common_positive_n,diabetes_report_known_n,diabetes_report_positive_n
+women,8309,7836,7897,7897,3665,7897,1875,7636,7634,2,673,7909,1379,7638,1300
+men,6965,6377,6397,6397,2556,6397,1091,6179,6179,0,786,6408,1014,6171,978

@@ -1,0 +1,13 @@
+feature,n_nonmissing,missing_pct,min,median,max
+age_years,15274,0.0,18.0,38.0,95.0
+sex_code,15274,0.0,1.0,2.0,2.0
+household_size,15274,0.0,1.0,5.0,19.0
+weight_kg,14213,6.95,21.7,55.0,140.4
+height_cm,14213,6.95,116.7,155.7,189.1
+bmi_kg_m2,14212,6.95,12.12,22.43,56.44
+sbp_reading1_mmhg,14294,6.42,65.0,117.0,249.0
+dbp_reading1_mmhg,14294,6.42,41.0,78.0,166.0
+sbp_reading2_mmhg,13991,8.4,60.0,115.0,243.0
+dbp_reading2_mmhg,13991,8.4,37.0,77.0,173.0
+sbp_reading3_mmhg,13758,9.93,68.0,115.0,238.0
+dbp_reading3_mmhg,13758,9.93,36.0,76.0,144.0

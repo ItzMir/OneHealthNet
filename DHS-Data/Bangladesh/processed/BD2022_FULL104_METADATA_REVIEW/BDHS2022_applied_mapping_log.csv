@@ -1,0 +1,13 @@
+﻿feature,prepared_column,status
+BMXBMI,bmi_kg_m2,existing_v4_provisional
+BMXHT,height_cm,existing_v4_provisional
+BMXWT,weight_kg,existing_v4_provisional
+BPXDI1,dbp_reading1_mmhg,existing_v4_provisional
+BPXDI2,dbp_reading2_mmhg,existing_v4_provisional
+BPXDI3,dbp_reading3_mmhg,existing_v4_provisional
+BPXSY1,sbp_reading1_mmhg,existing_v4_provisional
+BPXSY2,sbp_reading2_mmhg,existing_v4_provisional
+BPXSY3,sbp_reading3_mmhg,existing_v4_provisional
+DMDHHSIZ,household_size,existing_v4_provisional
+RIAGENDR,sex_code,existing_v4_provisional
+RIDAGEYR,age_years,existing_v4_provisional

@@ -1,0 +1,7 @@
+﻿nhanes_feature_candidate,bdhs_variable_candidate,concept,decision_or_limitation
+BMXARMC,wbp7/mbp7,Arm circumference (cm),Protocol/site confirmation needed; kept auxiliary.
+DMDEDUC2,hv106/hv107; ha66/hb66,Education,Category boundaries differ; keep raw and evaluate as new engineered feature.
+SMQ020/SMQ040,ha35/hb35; wbp5/mbp5,Smoking,DHS items refer to last 24h/last 30 minutes and are not equivalent to NHANES smoking status.
+DMDMARTL,hv115,Marital status,not_applied_label_crosswalk_incomplete:
+INDFMPIR/INDHHIN2,hv270/hv271,Socioeconomic context,Wealth index is not household income or poverty-income ratio.
+ALQ*,IR metadata v485a/v485b (marked not applicable),Alcohol,No directly equivalent Bangladesh measure identified.

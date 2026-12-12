@@ -1,0 +1,6 @@
+feature,n_nonmissing,missing_pct,min,median,max
+age_years,15274,0.0,18.0,38.0,95.0
+sex_code,15274,0.0,1.0,2.0,2.0
+weight_kg,14213,6.95,21.7,55.0,140.4
+height_cm,14213,6.95,116.7,155.7,189.1
+bmi_kg_m2,14212,6.95,12.12,22.43,56.44

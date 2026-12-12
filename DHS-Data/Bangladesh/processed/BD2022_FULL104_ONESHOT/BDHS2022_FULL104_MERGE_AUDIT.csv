@@ -1,0 +1,13 @@
+﻿check,value,status
+BDPR rows read,132463,info
+BDHS adult selected BP/glucose PR records,15274,info
+HR household matches,15274,info
+HR match rate pct,100.0,info
+IR female respondent matches,5214,info
+IR match rate pct among selected adults,34.136,info
+NHANES adult rows,18425,info
+BDHS canonical features with at least one value,13,info
+Canonical feature count,104,pass
+PR one-person key unique,yes,pass
+HR household key unique,yes,pass
+IR respondent-person key unique,yes,pass

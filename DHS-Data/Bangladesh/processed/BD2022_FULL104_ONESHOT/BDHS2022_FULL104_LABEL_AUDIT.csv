@@ -1,0 +1,5 @@
+bdhs_target,known_n,positive_n,negative_n,positive_pct_among_known,definition_status
+diabetes_common_proxy,14317,2393,11924,16.714,survey-derived proxy; not clinician-confirmed diagnosis
+diabetes_report_definition,13809,2278,11531,16.496,survey-derived proxy; not clinician-confirmed diagnosis
+hypertension_common_proxy,14294,6221,8073,43.522,survey-derived proxy; not clinician-confirmed diagnosis
+hypertension_report_definition,14294,2966,11328,20.75,survey-derived proxy; not clinician-confirmed diagnosis
