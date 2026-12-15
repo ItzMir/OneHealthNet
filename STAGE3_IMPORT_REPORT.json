@@ -1,0 +1,148 @@
+{
+  "status": "staging_import_completed",
+  "sources": [
+    {
+      "source_code": "PDF-B18DB280F7DC",
+      "source_id": "4b361369-4425-413c-836a-4d4280e2a535",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 1872,
+      "new_excerpts": 1867,
+      "reused_excerpts": 5,
+      "new_references": 1872,
+      "file_sha256": "b18db280f7dc889a1a99447b779c0312cd536f939a5180b38894a5d68e4410c0"
+    },
+    {
+      "source_code": "PDF-A9A229035FC2",
+      "source_id": "35c8331e-7611-436e-850b-e50beba377af",
+      "title": "Bangladesh Type 2 Diabetes Management Protocol at Primary Health Care Level",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 13,
+      "new_excerpts": 13,
+      "reused_excerpts": 0,
+      "new_references": 13,
+      "file_sha256": "a9a229035fc244371fe208b0d49d3b58c3482d7a024c75cdb70f50d36c1cb74e"
+    },
+    {
+      "source_code": "PDF-5140968000DD",
+      "source_id": "fc4501f2-a7d8-4bd2-bffa-5e3a1bdee706",
+      "title": "Bangladesh Hypertension Management Protocol for Primary Health Care Setting",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 4,
+      "new_excerpts": 4,
+      "reused_excerpts": 0,
+      "new_references": 4,
+      "file_sha256": "5140968000dd19a924eadc01e62539876fde7763fa2697c7627bdd9fb1b64093"
+    },
+    {
+      "source_code": "PDF-51B4F1E11211",
+      "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+      "title": "National Guideline on Diabetes Mellitus",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 299,
+      "new_excerpts": 299,
+      "reused_excerpts": 0,
+      "new_references": 299,
+      "file_sha256": "51b4f1e112116aaa48f276d7fd81c2cde1d8ccdf211d3d2cfc9c917687e3d636"
+    },
+    {
+      "source_code": "PDF-1F836448BC5F",
+      "source_id": "26c8a111-aa65-4090-9d4e-2e54e79c987a",
+      "title": "HEARTS: Technical package for cardiovascular disease management in primary health care: Risk-based CVD management",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 536,
+      "new_excerpts": 535,
+      "reused_excerpts": 1,
+      "new_references": 536,
+      "file_sha256": "1f836448bc5f0455b717d9c1d6fc4cb057a286b8303fa940bf14c356785e2510"
+    },
+    {
+      "source_code": "PDF-71B216B19A22",
+      "source_id": "f4669858-ace5-4941-a349-dfedcc296cad",
+      "title": "HEARTS D: Diagnosis and management of type 2 diabetes",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 128,
+      "new_excerpts": 128,
+      "reused_excerpts": 0,
+      "new_references": 128,
+      "file_sha256": "71b216b19a227e73e0e624274974571a3530e30a0db37a3d10b6d179eefac008"
+    },
+    {
+      "source_code": "PDF-4AD1E429AF05",
+      "source_id": "d727d41a-8dc4-4f07-94e3-84d262d13e75",
+      "title": "National Guideline on Hypertension, Bangladesh",
+      "review_status": "pending_review",
+      "reuse_permission_status": "authorized",
+      "manifest_entries": 446,
+      "new_excerpts": 446,
+      "reused_excerpts": 0,
+      "new_references": 446,
+      "file_sha256": "4ad1e429af054c994d954c72c5746318433a6b886c09c778249d0363603fd896"
+    }
+  ],
+  "source_count": 7,
+  "new_sources": 7,
+  "new_excerpts": 3292,
+  "reused_excerpts": 6,
+  "new_provenance_references": 3298,
+  "existing_provenance_references": 0,
+  "rule_drafts": [
+    {
+      "code": "OHN_DM_SCREENING_DGHS_2024",
+      "status": "created_draft",
+      "source_code": "PDF-51B4F1E11211",
+      "evidence_excerpt_ids": [
+        "c9993080-f7fa-4a19-ae6c-53af93bfa363",
+        "10d3fc43-deb8-46c5-9036-414f589daa19",
+        "9185fc4c-18fa-45d5-abfd-6d5283b9222c"
+      ]
+    },
+    {
+      "code": "OHN_DM_KIDNEY_SCREEN_DGHS_2024",
+      "status": "created_draft",
+      "source_code": "PDF-51B4F1E11211",
+      "evidence_excerpt_ids": [
+        "24b15efd-e37c-4b24-80a8-43caa07e315c",
+        "588e77b9-2d20-469f-828b-b8f6ff380d5e",
+        "58649398-d78e-4043-9fd5-9432b9a4cfc3"
+      ]
+    },
+    {
+      "code": "OHN_CKD_SCREEN_HTN_CVD_KDIGO_2024",
+      "status": "created_draft",
+      "source_code": "PDF-B18DB280F7DC",
+      "evidence_excerpt_ids": [
+        "8e6bbc27-1f5c-4f37-ab0b-937b874dc8ab",
+        "98d02a2e-afdb-4dff-bbeb-7196964990df"
+      ]
+    },
+    {
+      "code": "OHN_HTN_BASELINE_INVESTIGATIONS_NATIONAL_2023",
+      "status": "created_draft",
+      "source_code": "PDF-4AD1E429AF05",
+      "evidence_excerpt_ids": [
+        "8aba3886-376e-4515-b1bd-e7e9e419ff0f",
+        "40dfb1ad-ae63-4a07-8e2b-f51d6b84058c"
+      ]
+    },
+    {
+      "code": "OHN_DM_ANNUAL_LIPID_PROTOCOL_DRAFT",
+      "status": "created_draft",
+      "source_code": "PDF-A9A229035FC2",
+      "evidence_excerpt_ids": [
+        "5f239496-5ab6-4fd5-ab12-ffa981fc48d6"
+      ]
+    }
+  ],
+  "rule_draft_count_created": 5,
+  "database_approvals_performed": false,
+  "embeddings_created": false,
+  "patient_visible_content_enabled": false,
+  "note": "No approvals were performed. Source reuse_permission_status is copied from the owner's B2G permission attestation, but the exact source-specific written permission reference is not included in this package. All source records remain pending_review; all new excerpts remain pending_review; all recommendation rules remain draft. Attach and review the actual permission record before source approval. No embeddings were created and no patient-visible guidance was enabled."
+}
