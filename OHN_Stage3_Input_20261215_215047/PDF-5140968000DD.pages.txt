@@ -1,0 +1,51 @@
+
+
+======================== PAGE 1 [text_layer] ========================
+Bangladesh
+HypertensionManagement
+for Primary Health Care Setting* Protocol
+Measure blood pressure of all adults ≥18 years**
+If SBP is 140-159 mmHg or DBP 90-99 mmHg a Advice for lifestyle modification
+Review BP after 2 weeks. If SBP is still 140-159 mmHg or DBP 90-99 mmHg, start drug treatment as below.***
+b Step Start amlodipine 5 mg once Treatment Target Based on
+1 Levels of Blood Pressure daily.
+Most Patients ≤140/90 mmHg
+Step Review after 1 month. If treatment target not met, c Having Comorbidity ≤130/80 mmHg (diabetes, ischemic 2 heart disease, stroke, amlodipine 5 mg +
+losartan d 50 mg once daily. chronic kidney disease)
+High CVD Risk > 30% ≤130/80 mmHg
+(as per CVD risk
+prediction chart)
+c Step Review after 1 month. If treatment target not met,
+For Women of Childbearing Age 3 amlodipine 5 mg + Who May Become Pregnant
+losartan d 50 mg + Step 1: Start amlodipine 5 mg b once daily.
+1 month. If treatment target hydrochlorothiazide 12.5 mg Step 2: Review afterc
+once daily e. Step 3: notReviewmet,afteramlodipine1 month. 10If treatmentmg once daily.target
+not met, c refer to specialist.
+Step Review after 1 month. If treatment target not met, c DO NOT PRESCRIBE losartan or any ACE
+inhibitor or ARB to women who may 4 refer to a specialist. become pregnant.
+a. For patients with SBP ≥160 mmHg or DBP ≥100 mmHg, start Advice for lifestyle modification
+immediate treatment at step 2 (amlodipine 5 mg + losartan 50 mg).
+b. Consider amlodipine 2.5 mg as a starting dose for the elderly or
+patients with low body weight.
+c. Check that the patient has been taking drugs regularly and correctly.
+d. Before initiating and several weeks after starting losartan, check
+serum creatinine and serum potassium. Avoid losartan for women of Avoid alcohol and Exercise Eat a low salt diet Eat a heartchildbearing age who may become pregnant. tobacco, including 2.5 hr/week (under 1 tsp/day) healthy diet
+secondhand smoke e. Consider the option of increasing losartan to 100 mg before
+proceeding to step 3, and continuing the dose of losartan 100 mg for
+step 3. If overweight, lose weight. Limit red meat to once or twice
+per week at most.
+Eat at least 5 servings of
+* Adapted from National Protocol for Management of Diabetes and vegetables/fruit per day. Eat fish or other food rich in
+Hypertension, NCDC programme, DGHS MOHFW 2018-19. Use healthy oils, such as sesame omegaper week.3 fatty acids at least twice
+** For patients aged ≥40 years, decision to treat high blood pressure (til), olive, safflower, sunflower.
+may be taken based on total cardiovascular disease (CVD) risk Avoid added sugar from cakes,
+estimation. Eat nuts, peas, whole grains and cookies, sweets, fizzy drinks. foods rich in potassium like
+*** This protocol should not be used for pregnant patients. If patient is spinach, watermelon, yogurt and
+pregnant, refer to a specialist. banana.
+https://resolvetosavelives.org/wp-content/uploads/2023/05/bangladesh-hypertensionprotocol-11-1.pdf
+[TABLE 1]
+TreatmentTargetBasedon LevelsofBloodPressure MostPatients ≤140/90mmHg
+HavingComorbidity ≤130/80mmHg (diabetes,ischemic heartdisease,stroke, chronickidneydisease)
+HighCVDRisk>30% ≤130/80mmHg (asperCVDrisk predictionchart)
+ForWomenofChildbearingAge WhoMayBecomePregnant Step1: Startamlodipine5mgboncedaily. Step2: Reviewafter1month.Iftreatmenttarget notmet,camlodipine10mgoncedaily. Step3: Reviewafter1month.Iftreatmenttarget notmet,crefertospecialist. DONOTPRESCRIBElosartanoranyACE inhibitororARBtowomenwhomay becomepregnant.
+[/TABLE]
