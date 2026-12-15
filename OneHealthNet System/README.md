@@ -1,132 +1,168 @@
-# OneHealth-ML Web System — OneHealth-Net Integration
+# OneHealthNet System — product foundation update
 
-This package keeps the original OneHealth-ML Vue 3 interface and FastAPI API, but replaces the old seven-model sklearn backend with the **current deployed OneHealth-Net v3 four-seed ensemble** from the latest project version.
+This update keeps the existing Vue 3 + FastAPI application and adds the first persistent product foundation: a relational patient/account database, email-verified patient accounts, rotating login sessions, password reset/change, profile and settings APIs, audit events, and a database schema for the wider care workflow.
 
-## What changed
+## What is included
 
-The old web app expected seven independent `.pkl` classifiers. The current project instead deploys one shared multi-task transformer architecture (`OneHealthNetV3`) trained with four seeds:
+### Backend
 
-- seed 42: `onehealth_net_v3_leakfix.pt`
-- seed 123: `onehealth_v3_seed123.pt`
-- seed 456: `onehealth_v3_seed456.pt`
-- seed 789: `onehealth_v3_seed789.pt`
+- SQLAlchemy 2.x relational models and Alembic migrations.
+- PostgreSQL-ready database configuration; SQLite is used only for local development.
+- 36 application tables covering accounts, roles, profiles, patient records, consent, organisations, care-team assignments, assessments, structured answers, measurements, predictions, uploaded-document metadata, extracted fields, diagnoses, medications, allergies, clinician reviews, guideline sources/excerpts, recommendation definitions and outputs, encounters, referrals, follow-ups, notifications, sessions and audit logs.
+- Patient self-registration only. The public registration form cannot grant CHW, clinician or administrator roles.
+- Email verification and password-reset email delivery through configurable SMTP.
+- Development-only verification/reset links when `DEV_SHOW_AUTH_LINKS=true` and SMTP is not configured. This must be false in production.
+- Argon2id password hashing, short-lived access tokens, rotating opaque refresh tokens stored as hashes, HttpOnly refresh cookies, CSRF double-submit checks and session revocation.
+- Profile, settings and password-change endpoints.
+- The existing OneHealth-Net v3 inference service and model artifacts are left unchanged.
 
-At prediction time, each seed uses its own saved median imputer and StandardScaler. The four **probability vectors are averaged**, matching the final deployment decision in the current model notebook.
+### Frontend
 
-## Project layout
+- OneHealthNet product branding replaces the previous OneHealth-ML presentation in the shell, navigation and landing page.
+- Register, sign-in, email verification, forgot-password and reset-password screens.
+- Profile and account-settings screens.
+- Outdated research, research-assistant, technical-documentation and vision pages are removed from the patient-facing navigation. Their legacy URLs redirect to the product information page.
+- The original progress-history page and appointment-preparation route are retained behind authentication. Progress snapshots are temporarily browser-only and account-partitioned; they are not server-backed or suitable for shared/public devices.
+- The existing assessment/result UI and model workflow are retained behind authentication. They are **not yet a database-backed patient assessment workflow**; that is the next implementation phase.
+- Legacy generic test/medicine recommendation strings remain in the backend model metadata for compatibility, but the updated patient-facing API strips those fields and the frontend uses appointment-preparation prompts instead. No tests or medicines are prescribed.
 
-```text
-onehealth-ml-onehealthnet/
-├── backend/
-│   ├── app/
-│   │   ├── main.py
-│   │   ├── ml_service.py          # OneHealth-Net inference bridge
-│   │   ├── onehealthnet.py        # exact v3 model architecture
-│   │   ├── nhanes_crosswalk.py    # old form → 104 raw NHANES features
-│   │   └── ...                    # original metadata/document extraction
-│   ├── artifacts/onehealthnet/
-│   │   ├── models/
-│   │   ├── scalers/
-│   │   └── leakage_map.json
-│   ├── requirements.txt
-│   └── test_onehealthnet.py
-└── frontend/                      # original Vue 3 interface
-```
+## Database tables
 
-## Current model input
+The ORM schema is in `backend/app/db/models.py`. Initial schema migration is in `backend/migrations/versions/`. See `backend/DB_SCHEMA.md` for the table purposes, relationships and seeding policy.
 
-OneHealth-Net uses the project's canonical **104-feature union** in `backend/artifacts/onehealthnet/models/kg_feature_order.json`.
+| Domain | Tables |
+|---|---|
+| Accounts and access | `users`, `roles`, `user_roles`, `user_profiles`, `user_settings`, `auth_sessions`, `email_verification_tokens`, `password_reset_tokens` |
+| Organisations and care team | `organizations`, `organization_memberships`, `patient_profiles`, `patient_care_team` |
+| Consent and audit | `consent_records`, `audit_logs` |
+| Assessment and model outputs | `assessments`, `assessment_answers`, `patient_measurements`, `predictions`, `disease_definitions`, `measurement_definitions`, `symptom_definitions` |
+| Patient record | `patient_diagnoses`, `patient_medications`, `patient_allergies`, `patient_documents`, `document_extraction_fields` |
+| Clinician and follow-up | `clinician_reviews`, `care_encounters`, `referrals`, `follow_ups` |
+| Clinical knowledge and recommendations | `guideline_sources`, `guideline_excerpts`, `recommendation_definitions`, `recommendation_sets`, `recommendation_items` |
+| Notifications | `notifications` |
 
-The old UI still collects friendly fields such as `age`, `bmi`, `systolic_bp`, `hba1c`, and `creatinine`. `nhanes_crosswalk.py` maps the representable fields to the raw NHANES codes expected by the neural model. Missing raw features are left as `NaN` and are filled by the **seed-specific training-time median imputers** before scaling.
+The disease catalogue is seeded from the existing seven disease labels. Measurement definitions, symptom catalogues and recommendation content intentionally remain unseeded until their Bangladesh-specific units, thresholds, wording, clinical source and approval are reviewed. The schema is not a populated clinical dataset and does not contain fake patients or invented clinical observations.
 
-That means you do **not** need to redesign the old assessment pages just to use OneHealth-Net.
+## Local setup (Windows PowerShell)
 
-## Important leakage behavior
+Use Python 3.11 or newer and Node.js compatible with the existing Vite project.
 
-The current model has a disease-specific leakage mask. A feature may be entered by the user but still be hidden from the corresponding disease head when that feature would define or directly reveal the target label. This is intentional and preserves the leakage-audited research design.
+### 1. Backend environment
 
-## Run the backend
+From the `OneHealthNet System` directory:
 
-Use Python 3.11 or another version compatible with the installed PyTorch build.
-
-```bash
+```powershell
 cd backend
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-# source .venv/bin/activate
-
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 pip install -r requirements.txt
-python test_onehealthnet.py
-uvicorn app.main:app --reload --port 8000
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
-The API will be available at `http://localhost:8000` and Swagger docs at `http://localhost:8000/docs`.
+The `.env.example` uses a local SQLite database for development and sets `FRONTEND_BASE_URL=http://127.0.0.1:5173`, matching the supplied frontend launcher. If a `.env` already exists, do not overwrite it; update that `FRONTEND_BASE_URL` value manually if needed. Keep `.env` private and never commit it.
 
-## Run the frontend
+### 2. Create the database schema
 
-```bash
-cd frontend
-npm install
-npm run dev
+Still inside `backend`:
+
+```powershell
+alembic upgrade head
 ```
 
-For Windows PowerShell, the project also includes `start-backend.ps1` and `start-frontend.ps1`. Run them from the extracted `onehealth-ml-onehealthnet` folder in separate terminals.
+The API startup checks database connectivity and seeds the application roles and the seven-disease reference catalogue. It does not verify the Alembic revision itself and does not call `create_all()` automatically; run `alembic upgrade head` before starting the API.
 
-The assessment request intentionally does **not** fall back to mock predictions. If FastAPI is unavailable, the analysis popup reports the backend error instead of presenting sample model results as real output.
+For local development only, `python -m app.init_database` is available as a one-time bootstrap. Do not use `create_all()` as a production migration strategy.
 
-The Vite dev server proxies `/api/*` to `http://localhost:8000`, so start the backend first.
+### 3. Create the first platform administrator
 
-## API contract retained
+Still inside `backend`:
 
-The original UI can continue calling:
+```powershell
+python -m app.bootstrap_admin
+```
 
-- `GET /api/health`
-- `GET /api/diseases`
-- `GET /api/diseases/{id}`
-- `GET /api/research/metrics`
-- `POST /api/predict`
-- `POST /api/extract-document`
+This command prompts for an administrator name, email and password. It creates a `platform_admin` account from the local console. Do not create administrator accounts through public registration.
 
-The response format of `/api/predict` is unchanged from the old frontend's expectations: `results` contains one result per disease with `risk`, `level`, `top_factors`, and `recommendations`, plus an `imputed_fields` list.
+### 4. Configure email
 
-## Model metrics shown in the Research page
+For local development, `DEV_SHOW_AUTH_LINKS=true` allows the API to return email verification and password-reset links in the response when SMTP is not configured. Use these links only on your local machine.
 
-The integrated app uses the final four-seed ensemble's **external NHANES 2021–2023 validation** metrics:
+For staging/production, configure `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD` and `SMTP_FROM_EMAIL`; set `APP_ENV=production`, use a strong random `JWT_SECRET_KEY`, set `COOKIE_SECURE=true`, set `DEV_SHOW_AUTH_LINKS=false`, and use exact `CORS_ORIGINS` values. Configure the same-site frontend/API domain arrangement before launch. `COOKIE_SAMESITE=none` requires secure cookies.
 
-| Disease | AUROC | AUPRC |
-|---|---:|---:|
-| Diabetes | 0.8691 | 0.6361 |
-| Hypertension | 0.7986 | 0.8202 |
-| CKD | 0.8832 | 0.5880 |
-| Dyslipidemia | 0.7113 | 0.7669 |
-| CVD | 0.8473 | 0.4469 |
-| Metabolic Syndrome | 0.8507 | 0.7006 |
-| Liver Disease | 0.8252 | 0.4492 |
+### 5. Start the backend
 
-These are external-validation model metrics, not a claim that the model is clinically validated or approved for diagnosis.
+From `OneHealthNet System` in a new PowerShell terminal:
 
-## Explanations in the web UI
+```powershell
+.\start-backend.ps1
+```
 
-The old UI expects `top_factors`. OneHealth-Net does not have the old sklearn feature-importance JSON, so the integrated backend uses a **gradient × standardized-input sensitivity signal** from the seed-42 model to provide a lightweight per-assessment factor list. It is explicitly not treated as a causal explanation or a SHAP value.
+Backend health: `http://127.0.0.1:8000/api/health`
 
-## Document upload
+### 6. Start the frontend
 
-The original prescription/lab-report upload feature is preserved. It still extracts fields into the same friendly form field names before the user reviews them. The current model then consumes those values through the crosswalk and its training-time imputers.
+From `OneHealthNet System` in another terminal:
 
-## OneHealthNet live workflow popup
+```powershell
+.\start-frontend.ps1
+```
 
-When the user clicks **Analyze my risk** on the final assessment step, the app opens a modal overlay instead of navigating immediately to the results page.
+Frontend: `http://127.0.0.1:5173`
 
-Each stage has an **Extend** button:
+The Vite development proxy forwards `/api` requests to the local backend. Keep the frontend API base as `/api` for this setup.
 
-1. **Input Vector** — shows the actual friendly-form values mapped into the canonical 104-feature vector.
-2. **Disease-Specific Leakage Control** — shows the real per-disease leakage-mask counts and masking rule.
-3. **Median Imputation** — shows actual saved per-seed training medians and the imputed values for sample canonical features.
-4. **Standard Scaling** — shows the real per-seed mean, scale, and computed z-score for those features.
-5. **OneHealthNet Transformer** — shows the real architecture dimensions, attention equations, tensor shapes, and actual logits/probabilities produced by all four checkpoints for the current request.
-6. **4-Seed Ensemble** — shows the exact probability arithmetic used to calculate each final disease probability.
-7. **Sigmoid + Risk Output** — shows the probability-to-risk mapping and the seven final outputs.
+## Authentication API
 
-The popup is therefore a visualization layer over the real inference request rather than a prerecorded animation. A small progress animation is used only to make the live processing sequence readable while the backend request is running.
+| Method | Endpoint | Purpose |
+|---|---|---|
+| POST | `/api/auth/register` | Create a patient account and send verification |
+| POST | `/api/auth/verify-email` | Verify an email token |
+| POST | `/api/auth/resend-verification` | Resend verification instructions |
+| POST | `/api/auth/login` | Sign in and issue an access token + refresh cookie |
+| POST | `/api/auth/refresh` | Rotate the refresh token and renew the session |
+| POST | `/api/auth/logout` | Revoke the refresh session and clear cookies |
+| POST | `/api/auth/forgot-password` | Request a password-reset email |
+| POST | `/api/auth/reset-password` | Set a new password using a reset token |
+| GET | `/api/auth/me` | Current account |
+| GET / PUT | `/api/account/profile` | View/update profile |
+| GET / PUT | `/api/account/settings` | View/update preferences |
+| POST | `/api/account/change-password` | Change password and revoke active sessions |
+
+## Verification status of this package
+
+- Backend Python modules passed compilation checks.
+- The initial Alembic migration was applied successfully to a fresh local SQLite test database; PostgreSQL deployment still needs a separate staging migration test.
+- Authentication workflows were exercised through local FastAPI integration tests using a test database.
+- The Vue single-file components have not yet been built in this environment; run `npm ci` and `npm run build` locally before merging.
+
+## Important limitations before any external pilot
+
+This is the first implementation batch, not a declaration that the entire platform is production-ready.
+
+1. The legacy assessment form still sends predictions to the existing model endpoint. The next phase must persist assessments, structured answers, measurements, predictions and model-version metadata against the logged-in patient.
+2. Document extraction is still a temporary in-memory compatibility endpoint. It is authenticated and size-limited, but private object storage, malware scanning, ownership checks, extraction review and retention workflows must be completed before real patient documents are accepted.
+3. Progress history is currently stored in browser `localStorage`, partitioned by account ID. It is not encrypted, synced, or server-backed. Avoid shared/public devices. A user may explicitly import older global assessment snapshots only after confirming they belong to that account; old autogenerated medical tasks are not imported.
+4. The clinical knowledge, symptom, measurement and recommendation catalogues are deliberately not filled with unreviewed rules. A clinician-approved Bangladesh-specific source set and deterministic decision rules are required before patient-specific test suggestions are exposed.
+5. A production deployment still needs a managed PostgreSQL service, HTTPS, secure secrets, rate limiting/WAF, backups and restore tests, monitoring, structured logs, vulnerability review, access-control tests and incident-response processes.
+6. Publish and review Terms of Service, Privacy Notice, data-retention and consent wording before real users create accounts. Clinical screening consent is separate from account registration.
+7. Your previously obtained DHS/NHANES permissions should be retained with their exact scope and conditions. Keep raw survey microdata and any restricted derivatives out of public repositories.
+
+Do not place real patient data into this development build. Do not expose the local Vite development server or temporary tunnel publicly. Use synthetic test records until the security, privacy, clinical and operational controls have been reviewed.
+
+
+## Patient-facing routes retained in the account foundation
+
+The update keeps the original assessment, results, disease overview, progress history (`/progress`), and appointment-preparation (`/recommendations`) routes behind login. Research/technical routes (`/research`, `/assistant`, `/docs`, and `/vision`) are redirected out of the patient-facing navigation.
+
+The progress history is still a temporary browser-only feature, not a server-backed patient record. In this update it is partitioned by authenticated account in local browser storage, reset from memory on logout/account switch, and clearly labelled as not encrypted or synced. Older global browser history is never assigned to an account automatically: the user may explicitly import its assessment snapshots only. Older autogenerated test/medication tasks are not imported.
+
+Disease-specific content in the results experience is now limited to appointment-preparation prompts and questions. It does not prescribe tests, medicines, doses, or treatment. The previous generic disease metadata remains in the backend for compatibility with the existing model API, but the patient-facing detail and preparation pages no longer render those old static recommendation strings.
+
+## Local URLs
+
+The supplied PowerShell launcher starts Vite at `http://127.0.0.1:5173`. The backend `FRONTEND_BASE_URL` default and `.env.example` use that exact origin so development verification and password-reset links return to the running frontend. If you use a different host or port, update `backend/.env` accordingly and ensure it appears in `CORS_ORIGINS`.
+
+## Current limitations
+
+Assessment predictions and progress snapshots are not yet persisted to the application database. The uploaded document extraction endpoint is still in-memory and has no private file storage, malware scanning, or clinician verification workflow. Do not use real patient records, real patient uploads, or the public tunnel script for a pilot. A production deployment still requires database-backed assessment endpoints, secure document handling, rate limiting, PostgreSQL staging tests, SMTP verification, clinical governance, and independent security review.

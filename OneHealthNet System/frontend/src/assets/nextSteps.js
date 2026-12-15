@@ -1,57 +1,96 @@
-// Structured "what to actually do next" content per disease. This feeds
-// both the Assessment/Results side panel and the Progress roadmap page.
-// Intent: let a person walk into a doctor's visit having already done the
-// basic groundwork (tests done, symptoms noted), instead of a first visit
-// that's entirely spent ordering tests to be repeated at a second visit.
-
+// These are appointment-preparation prompts, not clinical recommendations.
+// They intentionally do not prescribe tests, medicines, doses, or lifestyle targets.
 export const NEXT_STEPS = {
   diabetes: {
-    doctor: { type: "Endocrinologist or your primary care physician", note: "Bring your HbA1c and fasting glucose results if you have them — it saves a visit." },
-    tests: ["Fasting plasma glucose", "HbA1c", "Fasting insulin (if available)", "Lipid panel"],
-    medications: ["If already diagnosed, take metformin or other prescribed medication exactly as directed — don't skip doses.", "Track any new symptoms (excess thirst, frequent urination, fatigue) to report at your visit."],
-    lifestyle: ["Cut refined carbs and added sugar", "Walk 30 minutes daily, 5x/week", "Recheck fasting glucose in 3 months"],
+    preparation: [
+      "Bring any blood-sugar or laboratory reports you already have, including their dates.",
+      "Write down symptoms or changes you have noticed and when they began.",
+      "Prepare a current list of medicines, supplements, and known allergies.",
+    ],
+    questions: [
+      "Considering my age, history, symptoms, and existing results, what follow-up is appropriate?",
+      "Would any blood-sugar test be useful, and how would an abnormal result be confirmed?",
+      "When should I return or seek help sooner?",
+    ],
   },
   hypertension: {
-    doctor: { type: "Primary care physician or Cardiologist", note: "Bring a week of home blood-pressure readings if you can — one office reading isn't enough to diagnose." },
-    tests: ["Home blood pressure log (morning + evening, 7 days)", "Basic metabolic panel", "ECG if BP is very high or you have symptoms"],
-    medications: ["If already prescribed antihypertensives, take them at the same time daily — don't stop even if you feel fine.", "Note any dizziness, headaches, or vision changes."],
-    lifestyle: ["Reduce sodium intake (aim under 2,300mg/day)", "Limit alcohol", "30 minutes of aerobic activity most days"],
+    preparation: [
+      "Bring any blood-pressure readings you have already recorded, with dates and measurement context.",
+      "Note symptoms, their timing, and any factors that may have affected a reading.",
+      "Prepare a current list of medicines, supplements, and known allergies.",
+    ],
+    questions: [
+      "Do these readings need to be repeated or confirmed using a particular method?",
+      "How should I measure and record blood pressure correctly at home, if home monitoring is appropriate?",
+      "Which symptoms should prompt urgent medical attention?",
+    ],
   },
   ckd: {
-    doctor: { type: "Nephrologist or primary care physician", note: "Ask specifically for an eGFR and urine albumin-to-creatinine ratio — not always ordered by default." },
-    tests: ["Serum creatinine + eGFR", "Urine albumin-to-creatinine ratio (ACR)", "Blood urea nitrogen (BUN)"],
-    medications: ["Avoid NSAIDs (ibuprofen, naproxen) unless cleared by your doctor — they stress the kidneys.", "If you have diabetes or hypertension, keep both tightly controlled — they're the leading causes of CKD progression."],
-    lifestyle: ["Moderate protein and sodium intake", "Stay well hydrated", "Recheck kidney function every 6-12 months"],
+    preparation: [
+      "Bring any kidney-related blood or urine reports you already have, with dates.",
+      "Prepare a list of current medicines, pain relievers, supplements, and allergies.",
+      "Write down relevant symptoms and any known history of diabetes or high blood pressure.",
+    ],
+    questions: [
+      "Do my existing results indicate that kidney function needs further assessment?",
+      "Would repeat blood or urine testing be appropriate in my circumstances?",
+      "Are any of my current medicines or supplements relevant to the interpretation of these results?",
+    ],
   },
   dyslipidemia: {
-    doctor: { type: "Primary care physician or Cardiologist", note: "A 9-12 hour fasting lipid panel gives the most accurate triglyceride reading." },
-    tests: ["Fasting lipid panel (Total Cholesterol, LDL, HDL, Triglycerides)", "Thyroid function (TSH) — thyroid issues can affect lipids"],
-    medications: ["If prescribed a statin, take it consistently, usually in the evening — don't stop without talking to your doctor even if labs improve."],
-    lifestyle: ["Reduce saturated/trans fat, increase soluble fiber", "Add omega-3 sources (fish, flaxseed)", "Recheck lipid panel in 3 months"],
+    preparation: [
+      "Bring previous cholesterol or lipid reports, including dates and whether you were fasting.",
+      "Prepare a list of current medicines, supplements, and known allergies.",
+      "Note relevant personal and family health history to discuss.",
+    ],
+    questions: [
+      "Do I need a lipid test, and should it be fasting in my case?",
+      "How should these results be interpreted alongside my other health information?",
+      "When, if at all, should the results be reviewed again?",
+    ],
   },
   cvd: {
-    doctor: { type: "Cardiologist", note: "Mention any chest discomfort, shortness of breath, or unusual fatigue right away — don't wait for a scheduled visit." },
-    tests: ["ECG (EKG)", "Lipid panel", "Blood pressure check", "Stress test if recommended by your doctor"],
-    medications: ["Take any prescribed heart medications (aspirin, statins, beta-blockers) exactly as directed.", "Keep a list of all current medications to bring to appointments."],
-    lifestyle: ["No tobacco use, including secondhand smoke exposure", "Mediterranean-style diet", "Moderate aerobic exercise as cleared by your doctor"],
+    preparation: [
+      "Write down any chest discomfort, breathlessness, palpitations, or unusual fatigue, including when they occur.",
+      "Bring existing heart, blood-pressure, or cholesterol reports if available.",
+      "Prepare a current list of medicines, supplements, and known allergies.",
+    ],
+    questions: [
+      "Do my symptoms or history require prompt or urgent assessment?",
+      "What further evaluation, if any, is appropriate based on my history and examination?",
+      "Which warning symptoms mean I should seek emergency care rather than wait for an appointment?",
+    ],
   },
   metabolic_syndrome: {
-    doctor: { type: "Primary care physician or Endocrinologist", note: "Ask for all five components checked together: waist, blood pressure, glucose, triglycerides, and HDL." },
-    tests: ["Waist circumference measurement", "Fasting glucose", "Fasting lipid panel", "Blood pressure check"],
-    medications: ["Take any medications for blood pressure, glucose, or cholesterol consistently — treating one component often improves the others."],
-    lifestyle: ["Focus on waist circumference reduction first", "Combine cardio + resistance training", "Recheck all five components in 3-6 months"],
+    preparation: [
+      "Bring available blood-pressure, blood-sugar, and lipid results, including dates.",
+      "Note any recent measurements you already have, such as weight or waist circumference.",
+      "Prepare a current list of medicines, supplements, and known allergies.",
+    ],
+    questions: [
+      "Which measurements or results are relevant to assess my overall metabolic health?",
+      "Do any of my results need confirmation or follow-up?",
+      "Which changes or monitoring priorities are appropriate for my personal circumstances?",
+    ],
   },
   liver_disease: {
-    doctor: { type: "Hepatologist or Gastroenterologist", note: "A liver ultrasound (FibroScan if available) alongside blood work gives a much clearer picture than labs alone." },
-    tests: ["Liver function panel (ALT, AST, GGT, ALP, bilirubin)", "Liver ultrasound", "Fasting glucose and lipid panel (NAFLD is closely tied to metabolic health)"],
-    medications: ["Avoid unnecessary acetaminophen/paracetamol and limit alcohol completely.", "Review all supplements and medications with your doctor — several common ones stress the liver."],
-    lifestyle: ["Gradual weight loss (7-10% of body weight)", "Cut added sugars and sugary drinks", "Recheck liver enzymes in 3-6 months"],
+    preparation: [
+      "Bring any liver-related blood tests or imaging reports you already have, including dates.",
+      "Prepare a complete list of medicines, supplements, and any relevant exposures to discuss confidentially.",
+      "Write down symptoms and when they began.",
+    ],
+    questions: [
+      "Do my existing results need repeat testing or further assessment?",
+      "Could any current medicine or supplement affect interpretation of my results?",
+      "What follow-up is appropriate based on my history and examination?",
+    ],
   },
 };
 
 export const AWARENESS_NOTES = [
-  "This is a screening tool for early awareness, not a diagnosis — a real diagnosis always requires a clinician and lab-confirmed results.",
-  "Don't stop or change any prescribed medication based on these results alone. Talk to your doctor first.",
-  "A single 'High' score isn't a certainty — retest after making changes, and bring trends (not just one number) to your doctor.",
-  "If you have chest pain, severe shortness of breath, one-sided weakness, or sudden vision changes, seek emergency care immediately rather than waiting on any of this.",
+  "OneHealthNet produces research-stage screening estimates. They are not diagnoses and cannot confirm or exclude a condition.",
+  "These estimates are based on a cross-sectional model. A difference between sessions does not prove that a disease has improved or worsened.",
+  "Bring the original report and its date to a qualified healthcare professional. Do not start, stop, or change medicines based on this application.",
+  "Severe chest pain, severe breathing difficulty, fainting, or possible stroke symptoms require urgent emergency assessment. Do not wait for an app result or routine appointment.",
+  "This progress history is stored in this browser only, is not encrypted or synced to the server, and should not be used on a shared or public device.",
 ];

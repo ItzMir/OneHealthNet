@@ -1,15 +1,30 @@
 import axios from "axios";
 import { reactive } from "vue";
-
 import { MOCK_DISEASES, MOCK_METRICS } from "./mockData";
 
 const baseURL = import.meta.env.VITE_API_BASE_URL || "/api";
+const http = axios.create({ baseURL, timeout: 20000, withCredentials: true });
 
-const http = axios.create({ baseURL, timeout: 8000 });
+let accessToken = null;
+export function setAccessToken(value) { accessToken = value || null; }
+export function clearAccessToken() { accessToken = null; }
+export function getAccessToken() { return accessToken; }
 
-// Reactive so components (e.g. a "demo mode" banner) can react to it directly.
-// usingMock stays `false` until the first request either succeeds or fails,
-// so we never flash a "demo" banner before we've actually checked.
+function getCookie(name) {
+  const prefix = `${name}=`;
+  const item = document.cookie.split(";").map((v) => v.trim()).find((v) => v.startsWith(prefix));
+  return item ? decodeURIComponent(item.slice(prefix.length)) : "";
+}
+
+http.interceptors.request.use((config) => {
+  if (accessToken) config.headers.Authorization = `Bearer ${accessToken}`;
+  const csrf = getCookie("ohn_csrf");
+  if (csrf && ["post", "put", "patch", "delete"].includes((config.method || "get").toLowerCase())) {
+    config.headers["X-CSRF-Token"] = csrf;
+  }
+  return config;
+});
+
 export const apiStatus = reactive({ checked: false, usingMock: false });
 
 async function withFallback(fn, fallback) {
@@ -18,78 +33,103 @@ async function withFallback(fn, fallback) {
     apiStatus.checked = true;
     apiStatus.usingMock = false;
     return result;
-  } catch (err) {
+  } catch (error) {
     apiStatus.checked = true;
     apiStatus.usingMock = true;
-    console.warn("[api] backend unreachable, showing demo data:", err.message);
+    console.warn("[OneHealthNet API] Read-only public information is using fallback data:", error.message);
     return fallback();
   }
 }
 
-// Kept for any non-reactive call sites (e.g. plain JS checks).
-export function isUsingMockData() {
-  return apiStatus.usingMock;
-}
-
 export async function fetchDiseases() {
-  return withFallback(
-    async () => (await http.get("/diseases")).data.diseases,
-    () => MOCK_DISEASES
-  );
+  return withFallback(async () => (await http.get("/diseases")).data.diseases, () => MOCK_DISEASES);
 }
 
 export async function fetchDisease(id) {
-  return withFallback(
-    async () => (await http.get(`/diseases/${id}`)).data,
-    () => MOCK_DISEASES.find((d) => d.id === id) || null
-  );
+  return withFallback(async () => (await http.get(`/diseases/${id}`)).data, () => MOCK_DISEASES.find((d) => d.id === id) || null);
 }
 
 export async function fetchResearchMetrics() {
-  return withFallback(
-    async () => (await http.get("/research/metrics")).data.metrics,
-    () => MOCK_METRICS
-  );
+  return withFallback(async () => (await http.get("/research/metrics")).data.metrics, () => MOCK_METRICS);
 }
 
+export async function registerAccount(payload) {
+  return (await http.post("/auth/register", payload)).data;
+}
+export async function verifyEmail(payload) {
+  return (await http.post("/auth/verify-email", payload)).data;
+}
+export async function resendVerification(payload) {
+  return (await http.post("/auth/resend-verification", payload)).data;
+}
+export async function loginAccount(payload) {
+  return (await http.post("/auth/login", payload)).data;
+}
+export async function refreshSession() {
+  return (await http.post("/auth/refresh")).data;
+}
+export async function logoutAccount() {
+  return (await http.post("/auth/logout")).data;
+}
+export async function requestPasswordReset(payload) {
+  return (await http.post("/auth/forgot-password", payload)).data;
+}
+export async function resetPassword(payload) {
+  return (await http.post("/auth/reset-password", payload)).data;
+}
+export async function fetchProfile() {
+  return (await http.get("/account/profile")).data;
+}
+export async function updateProfile(payload) {
+  return (await http.put("/account/profile", payload)).data;
+}
+export async function fetchSettings() {
+  return (await http.get("/account/settings")).data;
+}
+export async function updateSettings(payload) {
+  return (await http.put("/account/settings", payload)).data;
+}
+export async function changePassword(payload) {
+  return (await http.post("/account/change-password", payload)).data;
+}
+
+
+export async function fetchClinicalKnowledgeStatus() {
+  return (await http.get("/clinical-knowledge/status")).data;
+}
+
+export async function createAssessment(payload) {
+  return (await http.post("/assessments", payload, { timeout: 120000 })).data;
+}
+
+export async function fetchAssessmentHistory(limit = 20) {
+  return (await http.get("/assessments", { params: { limit }, timeout: 30000 })).data;
+}
+
+export async function fetchAssessment(assessmentId) {
+  return (await http.get(`/assessments/${encodeURIComponent(assessmentId)}`, { timeout: 30000 })).data;
+}
+
+// Legacy prediction endpoint retained for controlled internal checks only.
 export async function predictRisks(payload) {
-  try {
-    const result = await http.post("/predict", payload, { timeout: 30000 });
-    apiStatus.checked = true;
-    apiStatus.usingMock = false;
-    return result.data;
-  } catch (err) {
-    apiStatus.checked = true;
-    apiStatus.usingMock = false;
-    throw new Error(
-      err?.response?.data?.detail ||
-      err?.message ||
-      "OneHealthNet backend is unavailable. Start FastAPI and try again."
-    );
-  }
+  const result = await http.post("/predict", payload, { timeout: 60000 });
+  apiStatus.checked = true;
+  apiStatus.usingMock = false;
+  return result.data;
 }
 
 export async function extractDocument(file) {
   const form = new FormData();
   form.append("file", file);
-  // No mock fallback here on purpose: if the backend is down, document
-  // extraction simply isn't available (there's no meaningful offline demo
-  // for OCR), so the caller shows an explicit error instead.
-  const { data } = await http.post("/extract-document", form, {
-    headers: { "Content-Type": "multipart/form-data" },
-    timeout: 30000,
-  });
-  return data;
+  return (await http.post("/extract-document", form, {
+    headers: { "Content-Type": "multipart/form-data" }, timeout: 60000,
+  })).data;
 }
 
+// Kept only because the legacy research component remains in the source tree;
+// it is no longer routed or presented in the patient-facing application.
 export async function askResearchAssistant(question) {
-  const { data } = await http.post(
-    "/research-assistant/ask",
-    { question },
-    { timeout: 45000 }
-  );
-
-  return data;
+  return (await http.post("/research-assistant/ask", { question }, { timeout: 45000 })).data;
 }
 
 export default http;

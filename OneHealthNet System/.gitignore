@@ -1,6 +1,25 @@
-__pycache__/
-*.py[cod]
-frontend/dist/
+# Backend
+backend/.venv/
+backend/venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/.env
+
+# Local patient uploads must never be committed
+backend/private_uploads/
+backend/storage/
+
+# Frontend
 frontend/node_modules/
-.env
-.venv/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+
+# Logs and test outputs
+*.log
+.coverage
+htmlcov/

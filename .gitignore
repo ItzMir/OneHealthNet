@@ -1,75 +1,54 @@
-@'
-# ======================================
-# ENVIRONMENT FILES AND SECRETS
-# ======================================
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 **/.env
 **/.env.*
 !**/.env.example
-
 *.pem
 *.key
 credentials.json
 secrets.json
 
-# ======================================
-# NESTED GIT METADATA
-# ======================================
+# Nested Git metadata
 **/.git
 
-# ======================================
-# PYTHON ENVIRONMENTS
-# ======================================
+# Python environments and generated files
 **/.venv/
 **/.venv*/
 **/venv/
-**/env/
 **/__pycache__/
-
 *.py[cod]
 *.pyo
-
 **/.pytest_cache/
 **/.mypy_cache/
 **/.ruff_cache/
 **/htmlcov/
 **/.coverage*
 
-# ======================================
-# NODE DEPENDENCIES AND BUILD OUTPUTS
-# ======================================
+# Node dependencies and build outputs
 **/node_modules/
 **/dist/
 **/.vite/
-
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
-# ======================================
-# IDE AND OPERATING SYSTEM FILES
-# ======================================
+# Editors and operating systems
 .vscode/
 **/.vscode/
 .idea/
-
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ======================================
-# RAW OR DOWNLOADED SURVEY DATA
-# ======================================
+# Raw or downloaded survey data
 DHS-Data/**/raw/
 DHS-Data/**/original/
 DHS-Data/**/downloads/
-
 OneHealth-ML/data/
 OneHealth-ML/notebooks/data/
 OneHealth-ML/src/data/raw/
-
 *.dta
 *.DTA
 *.sav
@@ -78,27 +57,35 @@ OneHealth-ML/src/data/raw/
 *.SAS7BDAT
 *.por
 *.POR
-
 *.parquet
 *.feather
 *.rds
 *.RData
-
-# Exclude participant-level local exports.
-# Keep useful crosswalks, feature mappings and aggregate reports.
 DHS-Data/**/*_LOCAL.csv
 DHS-Data/**/*_local.csv
 
-# ======================================
-# GENERATED ARCHIVES AND TEMPORARY FILES
-# ======================================
+# Local app databases and sensitive uploads
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+OneHealthNet System/backend/private_uploads/
+
+# Generated archives and temporary files
 *.zip
 *.bak
 *.tmp
 *.log
-
 OneHealth-ML/runs/
 OneHealth-ML/catboost_info/
 OneHealth-ML/notebooks/catboost_info/
 
-'@ | Set-Content -Path .gitignore -Encoding utf8
+# Additional OneHealthNet local/private files
+**/*.db
+**/*.db.*
+**/*.sqlite*
+**/backups/
+**/clinical_knowledge/
+**/private_uploads/
+**/storage/
+**/schemas_v1_backup/
+Shareable/
