@@ -16,6 +16,8 @@ from sqlalchemy import select
 
 from .db.models import GuidelineExcerpt, GuidelineSource, RecommendationDefinition
 from .db.session import SessionLocal
+from .db.rights_models import GuidelineSourceRights
+from .services.source_rights import can_source_activity
 from .services.recommendation_engine import _ALLOWED_CATEGORIES, validate_recommendation_rule
 
 
@@ -33,8 +35,11 @@ def main() -> None:
         source = db.scalar(select(GuidelineSource).where(GuidelineSource.source_code == source_code))
         if source is None:
             raise SystemExit(f"Unknown source_code: {source_code}")
-        if source.reuse_permission_status != "authorized" or not source.permission_reference:
-            raise SystemExit("Cannot import rules: source reuse permission is not authorized and documented.")
+        rights = db.scalar(select(GuidelineSourceRights).where(
+            GuidelineSourceRights.guideline_source_id == source.id
+        ))
+        if not can_source_activity(source, rights, "full_text_storage"):
+            raise SystemExit("Cannot import rules: source rights do not permit storage for this deployment context.")
 
         prepared: list[RecommendationDefinition] = []
         seen_codes: set[str] = set()

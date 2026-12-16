@@ -22,9 +22,11 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 from ..core.config import get_settings
 from ..db.models import GuidelineExcerpt, GuidelineSource, RecommendationDefinition
+from ..db.rights_models import GuidelineSourceRights
 from ..diseases_meta import DISEASES
 from .patient_context import ALLOWED_CONTEXT_FIELDS
 from .provenance import attach_reference_metadata
+from .source_rights import can_source_activity, current_deployment_context
 
 _ALLOWED_CATEGORIES = {
     "lab_test_discussion", "clinician_discussion", "referral_discussion",
@@ -344,13 +346,24 @@ def generate_evidence_guidance(
                 GuidelineExcerpt.guideline_source_id == definition.guideline_source_id,
                 GuidelineExcerpt.review_status == "approved",
                 GuidelineSource.review_status == "approved",
-                GuidelineSource.reuse_permission_status == "authorized",
                 GuidelineSource.jurisdiction.in_(sorted(allowed_jurisdictions)),
             )
         ).all()
+        source_ids = sorted({source.id for _, source in rows})
+        rights_rows = db.scalars(
+            select(GuidelineSourceRights).where(
+                GuidelineSourceRights.guideline_source_id.in_(source_ids)
+            )
+        ).all() if source_ids else []
+        rights_by_source = {item.guideline_source_id: item for item in rights_rows}
         approved = [
             (excerpt, source) for excerpt, source in rows
-            if _source_is_current(source, now) and excerpt.excerpt_text.strip()
+            if (
+                _source_is_current(source, now)
+                and excerpt.excerpt_text.strip()
+                and can_source_activity(source, rights_by_source.get(source.id), "internal_retrieval")
+                and can_source_activity(source, rights_by_source.get(source.id), "excerpt_display")
+            )
         ]
         if not approved:
             continue

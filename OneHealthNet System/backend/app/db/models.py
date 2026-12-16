@@ -585,3 +585,6 @@ class Notification(Base):
     action_url: Mapped[str | None] = mapped_column(String(500))
     read_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, nullable=False)
+
+from .rights_models import GuidelineSourceRights  # noqa: F401
+

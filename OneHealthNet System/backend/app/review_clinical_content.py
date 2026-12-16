@@ -32,6 +32,8 @@ from .db.models import (
     User,
 )
 from .db.session import SessionLocal
+from .db.rights_models import GuidelineSourceRights
+from .services.source_rights import can_source_activity, current_deployment_context
 from .services.recommendation_engine import _ALLOWED_CATEGORIES, validate_recommendation_rule
 
 STAGING_BASE = (
@@ -374,32 +376,56 @@ def cmd_export_html(args) -> None:
 
 
 def _review_source_gate(db: Session, source: GuidelineSource) -> tuple[bool, str]:
-    if source.reuse_permission_status != "authorized":
-        return False, "Reuse status is not authorized. Verify written commercial/electronic reuse permission first."
-    if _is_placeholder_permission_reference(source.permission_reference):
-        return False, "A real source-specific written permission reference is missing; the generic Stage 3 owner attestation is insufficient."
     if not source.source_url or not source.source_url.startswith("https://"):
         return False, "A verified HTTPS publisher/source URL is required."
+
+    rights = db.scalar(select(GuidelineSourceRights).where(
+        GuidelineSourceRights.guideline_source_id == source.id
+    ))
+    if rights is not None:
+        context = current_deployment_context()
+        if context != rights.verified_deployment_context:
+            return False, "The configured deployment context differs from the context recorded in the source-rights review."
+        for activity in ("text_extraction", "full_text_storage", "embedding", "internal_retrieval", "excerpt_display"):
+            if not can_source_activity(source, rights, activity, context):
+                return False, f"Source rights do not clear {activity} for the verified deployment context."
+        permission_ok = rights.rights_review_status in {"verified_limited", "verified_full"}
+    else:
+        # Backward-compatible path for previously reviewed legacy records.
+        if source.reuse_permission_status != "authorized":
+            return False, "No verified source-rights record exists."
+        if _is_placeholder_permission_reference(source.permission_reference):
+            return False, "A source-specific legacy permission reference is missing."
+        permission_ok = False
+
     events = db.scalars(select(AuditLog).where(
         AuditLog.resource_type == "guideline_source",
         AuditLog.resource_id == source.id,
-        AuditLog.action.in_(["clinical.source_permission_verified", "clinical.source_url_verified"]),
+        AuditLog.action.in_(["clinical.source_permission_verified", "clinical.source_url_verified", "clinical.source_rights_verified"]),
     ).order_by(AuditLog.created_at.desc())).all()
-    permission_ok = any(
-        row.action == "clinical.source_permission_verified"
-        and (row.metadata_json or {}).get("permission_reference") == source.permission_reference
-        for row in events
-    )
+    if rights is None:
+        permission_ok = any(
+            row.action == "clinical.source_permission_verified"
+            and (row.metadata_json or {}).get("permission_reference") == source.permission_reference
+            for row in events
+        )
+    else:
+        permission_ok = permission_ok and any(
+            row.action == "clinical.source_rights_verified"
+            and (row.metadata_json or {}).get("license_identifier") == rights.license_identifier
+            and (row.metadata_json or {}).get("rights_review_status") == rights.rights_review_status
+            for row in events
+        )
     url_ok = any(
         row.action == "clinical.source_url_verified"
         and (row.metadata_json or {}).get("source_url") == source.source_url
         for row in events
     )
     if not permission_ok:
-        return False, "The current permission reference has not been recorded through Stage 4's verification step."
+        return False, "The current source-rights scope has not been recorded through the rights-review workflow."
     if not url_ok:
-        return False, "The current source URL has not been recorded through Stage 4's publisher-URL verification step."
-    return True, "Source verification prerequisites passed."
+        return False, "The current source URL has not been verified through Stage 4."
+    return True, "Source rights and provenance verification prerequisites passed."
 
 
 def cmd_set_permission(args) -> None:
@@ -461,7 +487,7 @@ def cmd_review_source(args) -> None:
             if not source.title or not source.issuing_organization or not source.version:
                 _fail("Source metadata is incomplete; do not approve.")
             phrase = f"APPROVE {source.source_code}"
-            if input(f"Confirm source metadata, provenance, edition, official URL and commercial reuse scope. Type '{phrase}': ") != phrase:
+            if input(f"Confirm source metadata, provenance, edition, official URL and the recorded licence/activity scope. Type '{phrase}': ") != phrase:
                 _fail("Cancelled; no database changes made.")
             source.review_status = "approved"
             action = "clinical.source_approved"
@@ -569,8 +595,19 @@ def _validate_rule_for_approval(db: Session, definition: RecommendationDefinitio
     source = db.get(GuidelineSource, definition.guideline_source_id) if definition.guideline_source_id else None
     if not source or source.review_status != "approved":
         _fail(f"Rule {definition.code} requires an approved source.")
-    if source.reuse_permission_status != "authorized" or _is_placeholder_permission_reference(source.permission_reference):
-        _fail(f"Rule {definition.code} source has not passed the Stage 4 reuse-permission gate.")
+    rights = db.scalar(select(GuidelineSourceRights).where(
+        GuidelineSourceRights.guideline_source_id == source.id
+    ))
+    if rights is not None:
+        context = current_deployment_context()
+        if context != rights.verified_deployment_context:
+            _fail(f"Rule {definition.code} source-rights review was verified for a different deployment context.")
+        if not can_source_activity(source, rights, "internal_retrieval", context):
+            _fail(f"Rule {definition.code} source is not rights-cleared for retrieval.")
+        if not can_source_activity(source, rights, "excerpt_display", context):
+            _fail(f"Rule {definition.code} source is not rights-cleared for excerpt display.")
+    elif source.reuse_permission_status != "authorized" or _is_placeholder_permission_reference(source.permission_reference):
+        _fail(f"Rule {definition.code} source has not passed the legacy Stage 4 reuse-permission gate.")
     now = _now()
     effective_from = source.effective_from
     effective_to = source.effective_to

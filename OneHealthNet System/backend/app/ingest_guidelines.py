@@ -23,6 +23,8 @@ from .db.models import (
     RecommendationDefinition,
 )
 from .db.session import SessionLocal
+from .db.rights_models import GuidelineSourceRights
+from .services.source_rights import can_source_activity
 
 
 def _excerpt_checksum(text: str) -> str:
@@ -83,16 +85,12 @@ def main() -> None:
     source_data = manifest.get("source") or {}
     required = [
         "source_code", "title", "issuing_organization", "version",
-        "jurisdiction", "license_note", "reuse_permission_status", "permission_reference",
+        "jurisdiction", "license_note",
     ]
     missing = [key for key in required if not source_data.get(key)]
     if missing:
         raise SystemExit("Missing source fields: " + ", ".join(missing))
-    if source_data.get("reuse_permission_status") != "authorized":
-        raise SystemExit("Refusing ingestion: source reuse_permission_status must be authorized.")
     permission_reference = str(source_data.get("permission_reference", "")).strip()
-    if len(permission_reference) < 6 or permission_reference.lower().startswith(("replace", "pending", "unknown", "tbd")):
-        raise SystemExit("Refusing ingestion: add a real license identifier or written-permission reference; placeholders are not accepted.")
 
     excerpts_data = manifest.get("excerpts") or []
     if not excerpts_data:
@@ -100,22 +98,22 @@ def main() -> None:
 
     with SessionLocal() as db:
         source = db.scalar(select(GuidelineSource).where(GuidelineSource.source_code == source_data["source_code"]))
-        approved_source_locked = False
         if source is None:
-            source = GuidelineSource(
-                source_code=source_data["source_code"], title=source_data["title"],
-                issuing_organization=source_data["issuing_organization"], version=source_data["version"],
-                jurisdiction=source_data["jurisdiction"], source_url=source_data.get("source_url"),
-                license_note=source_data["license_note"],
-                reuse_permission_status="authorized", permission_reference=source_data["permission_reference"],
-                review_status="pending_review",
+            raise SystemExit(
+                "Source is not registered. Register bibliographic metadata and verify its source-rights scope "
+                "with app.source_rights_admin before importing extracted content."
             )
-            db.add(source)
-            db.flush()
-        elif source.reuse_permission_status != "authorized" or source.permission_reference != permission_reference:
-            raise SystemExit("Existing source rights record differs. Create a new source version after permission is confirmed.")
-        elif source.review_status == "approved":
-            approved_source_locked = True
+        rights = db.scalar(select(GuidelineSourceRights).where(
+            GuidelineSourceRights.guideline_source_id == source.id
+        ))
+        if not can_source_activity(source, rights, "full_text_storage"):
+            raise SystemExit(
+                "Refusing ingestion: the source-rights record does not currently permit full-text storage "
+                "for the configured deployment context."
+            )
+        if permission_reference and not rights and source.permission_reference != permission_reference:
+            raise SystemExit("Legacy source permission reference differs from the registered source record.")
+        approved_source_locked = source.review_status == "approved"
 
         excerpt_ids: list[str] = []
         new_excerpts = 0
