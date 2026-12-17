@@ -180,5 +180,56 @@ class SyntheticRagPipelineTests(unittest.TestCase):
         self.assertEqual(result["items"], [])
 
 
+    def test_recent_verified_measurement_suppresses_repeat_topic(self):
+        self.rule.rule_conditions["duplicate_measurements"] = [
+            {"code": "hba1c", "freshness_days": 180}
+        ]
+        self.db.commit()
+        result = self.run_guidance({
+            "age": 45,
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": 30,
+        })
+        self.assertEqual(result["status"], "suppressed_recent_verified_measurement")
+        self.assertEqual(result["items"], [])
+
+    def test_old_verified_measurement_allows_topic_after_configured_freshness(self):
+        self.rule.rule_conditions["duplicate_measurements"] = [
+            {"code": "hba1c", "freshness_days": 180}
+        ]
+        self.db.commit()
+        result = self.run_guidance({
+            "age": 45,
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": 365,
+        })
+        self.assertEqual(result["status"], "approved_evidence_available")
+        self.assertEqual(len(result["items"]), 1)
+
+    def test_undated_or_future_verified_measurement_suppresses_repeat_topic(self):
+        self.rule.rule_conditions["duplicate_measurements"] = [
+            {"code": "hba1c", "freshness_days": 180}
+        ]
+        self.db.commit()
+        undated = self.run_guidance({
+            "age": 45,
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": False,
+            "days_since_latest_verified_hba1c": None,
+        })
+        self.assertEqual(undated["status"], "suppressed_recent_verified_measurement")
+
+        future_dated = self.run_guidance({
+            "age": 45,
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": None,
+        })
+        self.assertEqual(future_dated["status"], "suppressed_recent_verified_measurement")
+
+
+
 if __name__ == "__main__":
     unittest.main()
