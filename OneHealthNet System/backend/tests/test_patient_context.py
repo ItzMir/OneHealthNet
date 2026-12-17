@@ -96,7 +96,9 @@ class PatientContextTests(unittest.TestCase):
         self.assertEqual(none_reported["medication_history_status"], "none_reported")
         self.assertEqual(not_provided["medication_history_status"], "not_provided")
         self.assertFalse(none_reported["has_current_medications"])
-        self.assertFalse(not_provided["has_current_medications"])
+        self.assertEqual(none_reported["current_medication_count"], 0)
+        self.assertIsNone(not_provided["has_current_medications"])
+        self.assertIsNone(not_provided["current_medication_count"])
 
 
 
