@@ -186,7 +186,7 @@ class SyntheticRagPipelineTests(unittest.TestCase):
             "has_dated_verified_hba1c": True,
             "days_since_latest_verified_hba1c": 30,
         })
-        self.assertEqual(result["status"], "suppressed_recent_verified_measurement")
+        self.assertEqual(result["status"], "suppressed_by_measurement_guard")
         self.assertEqual(result["items"], [])
 
     def test_old_verified_measurement_allows_topic_after_configured_freshness(self):
@@ -214,7 +214,7 @@ class SyntheticRagPipelineTests(unittest.TestCase):
             "has_dated_verified_hba1c": False,
             "days_since_latest_verified_hba1c": None,
         })
-        self.assertEqual(undated["status"], "suppressed_recent_verified_measurement")
+        self.assertEqual(undated["status"], "suppressed_by_measurement_guard")
 
         future_dated = self.run_guidance({
             "age": 45,
@@ -222,7 +222,7 @@ class SyntheticRagPipelineTests(unittest.TestCase):
             "has_dated_verified_hba1c": True,
             "days_since_latest_verified_hba1c": None,
         })
-        self.assertEqual(future_dated["status"], "suppressed_recent_verified_measurement")
+        self.assertEqual(future_dated["status"], "suppressed_by_measurement_guard")
 
 
 
