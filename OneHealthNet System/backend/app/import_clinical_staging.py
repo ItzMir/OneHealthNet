@@ -198,7 +198,6 @@ def main() -> None:
                     ("version", meta["version"]),
                     ("jurisdiction", meta["jurisdiction"]),
                     ("source_url", meta["source_url"]),
-                    ("license_note", meta["license_note"]),
                 ):
                     if str(getattr(source, field) or "") != str(value or ""):
                         raise RuntimeError(
