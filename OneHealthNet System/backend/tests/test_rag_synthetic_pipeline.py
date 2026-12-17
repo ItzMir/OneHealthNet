@@ -2,7 +2,6 @@
 
 No real clinical documents, patient records, or external embeddings are used.
 """
-import os
 import unittest
 from unittest.mock import patch
 
@@ -107,9 +106,7 @@ class SyntheticRagPipelineTests(unittest.TestCase):
         self.engine.dispose()
 
     def run_guidance(self, context, explanation=None):
-        with patch.dict(os.environ, {
-            "CLINICAL_RAG_DEPLOYMENT_CONTEXT": "noncommercial_public_benefit"
-        }):
+        with patch("app.services.source_rights.current_deployment_context", return_value="noncommercial_public_benefit"):
             return generate_evidence_guidance(
                 self.db,
                 "diabetes",
@@ -151,9 +148,7 @@ class SyntheticRagPipelineTests(unittest.TestCase):
         self.assertEqual(missing["items"], [])
 
     def test_deployment_context_mismatch_blocks_retrieval_even_when_rule_matches(self):
-        with patch.dict(os.environ, {
-            "CLINICAL_RAG_DEPLOYMENT_CONTEXT": "commercial"
-        }):
+        with patch("app.services.source_rights.current_deployment_context", return_value="commercial"):
             result = generate_evidence_guidance(
                 self.db,
                 "diabetes",
