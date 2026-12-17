@@ -91,6 +91,7 @@ class SourceRightsTests(unittest.TestCase):
         source = make_source()
         rights = make_rights(
             license_identifier="CC BY-ND 4.0",
+            verified_deployment_context="commercial",
             activity_permissions_json={"embedding": "allowed", "excerpt_display": "allowed"},
         )
         self.assertFalse(can_source_activity(source, rights, "embedding", "commercial"))
