@@ -60,5 +60,45 @@ class PatientContextTests(unittest.TestCase):
         self.assertEqual(context["days_since_latest_verified_hba1c"], 45)
 
 
+    def test_medication_context_is_aggregate_only_and_preserves_reported_status(self):
+        context = build_patient_rule_context(
+            self.db, self.patient.id, {},
+            family_history={"heart_disease": True, "kidney_disease": False},
+            medication_history_status="reported",
+            medication_history=[
+                {"medication_name": "Private medicine A", "status": "current", "dose": "private"},
+                {"medication_name": "Private medicine B", "status": "discontinued"},
+                {"medication_name": "Private medicine C", "status": "historical"},
+            ],
+        )
+        self.assertEqual(context["medication_history_status"], "reported")
+        self.assertEqual(context["current_medication_count"], 1)
+        self.assertEqual(context["discontinued_medication_count"], 1)
+        self.assertEqual(context["historical_medication_count"], 1)
+        self.assertTrue(context["has_current_medications"])
+        self.assertTrue(context["family_history_heart_disease"])
+        self.assertFalse(context["family_history_kidney_disease"])
+        self.assertNotIn("medication_history", context)
+        self.assertNotIn("medication_name", context)
+        self.assertNotIn("Private medicine A", str(context))
+
+    def test_none_reported_medications_is_not_the_same_as_not_provided(self):
+        none_reported = build_patient_rule_context(
+            self.db, self.patient.id, {},
+            medication_history_status="none_reported",
+            medication_history=[],
+        )
+        not_provided = build_patient_rule_context(
+            self.db, self.patient.id, {},
+            medication_history_status="not_provided",
+            medication_history=[],
+        )
+        self.assertEqual(none_reported["medication_history_status"], "none_reported")
+        self.assertEqual(not_provided["medication_history_status"], "not_provided")
+        self.assertFalse(none_reported["has_current_medications"])
+        self.assertFalse(not_provided["has_current_medications"])
+
+
+
 if __name__ == "__main__":
     unittest.main()
