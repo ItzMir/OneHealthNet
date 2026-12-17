@@ -101,7 +101,7 @@
                 </div>
                 <div class="field">
                   <label for="medication-entry-status">Status</label>
-                  <select id="medication-entry-status" v-model="medicationDraft.status">
+                  <select id="medication-entry-status" v-model="medicationDraft.status" @change="onMedicationEntryStatusChange">
                     <option value="current">Currently taking</option>
                     <option value="discontinued">Discontinued</option>
                     <option value="historical">Historical / not sure whether current</option>
@@ -234,8 +234,16 @@ function onMedicationStatusChange(event) {
   store.setMedicationHistoryStatus(event.target.value);
   medicationError.value = "";
 }
+function onMedicationEntryStatusChange() {
+  if (medicationDraft.status === "current") medicationDraft.ended_on = "";
+}
 function addMedication() {
   medicationError.value = "";
+  if (medicationDraft.started_on && medicationDraft.ended_on
+      && medicationDraft.ended_on < medicationDraft.started_on) {
+    medicationError.value = "End date cannot be earlier than start date.";
+    return;
+  }
   try {
     store.addMedication(medicationDraft);
     Object.assign(medicationDraft, {
