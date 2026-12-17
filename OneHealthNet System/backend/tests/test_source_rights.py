@@ -1,10 +1,12 @@
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 from app.services.source_rights import (
     can_source_activity,
     evaluate_source_activity,
     normalize_license_identifier,
+    current_deployment_context,
 )
 
 
@@ -122,6 +124,18 @@ class SourceRightsTests(unittest.TestCase):
             permission_reference="LICENCE-REFERENCE-2026",
         )
         self.assertFalse(can_source_activity(source, None, "internal_retrieval", "unknown"))
+
+
+    def test_deployment_context_uses_application_settings_and_fails_closed(self):
+        with patch("app.services.source_rights.get_settings", return_value=SimpleNamespace(
+            CLINICAL_RAG_DEPLOYMENT_CONTEXT="noncommercial_public_benefit"
+        )):
+            self.assertEqual(current_deployment_context(), "noncommercial_public_benefit")
+        with patch("app.services.source_rights.get_settings", return_value=SimpleNamespace(
+            CLINICAL_RAG_DEPLOYMENT_CONTEXT="not-a-valid-context"
+        )):
+            self.assertEqual(current_deployment_context(), "unknown")
+
 
 
 if __name__ == "__main__":
