@@ -370,6 +370,8 @@ def generate_evidence_guidance(
     now = datetime.now(timezone.utc)
     allowed_jurisdictions = {str(country_code or "BD").upper(), "GLOBAL", "INTL"}
     items: list[dict] = []
+    patient_context_matched = False
+    attribution_filter_rejected = False
     any_matching_rule = False
     duplicate_suppressed = False
     methods: set[str] = set()
@@ -382,8 +384,10 @@ def generate_evidence_guidance(
             continue
         if not _evaluate_patient_conditions(rule["patient_conditions"], context):
             continue
+        patient_context_matched = True
         attribution_matches, triggers = _match_attribution_rule(rule, disease_key, risk_level, explanation)
         if not attribution_matches:
+            attribution_filter_rejected = True
             continue
         if _verified_measurement_blocks_duplicate(rule, context):
             duplicate_suppressed = True
@@ -463,9 +467,19 @@ def generate_evidence_guidance(
                     "or could not establish its age reliably. No repeat discussion suggestion is shown."
                 ),
             }
+        if patient_context_matched and attribution_filter_rejected:
+            message = (
+                "Patient-context conditions matched, but an optional attribution filter on the clinician-authored "
+                "rule did not match. No discussion topic was generated."
+            )
+        else:
+            message = (
+                "No clinician-approved rule passed the available patient-context conditions. "
+                "No test or referral suggestion is made."
+            )
         return {
             "status": "no_rule_match", "items": [], "retrieval_method": "none",
-            "message": "No clinician-approved rule passed the available patient-context conditions. No test or referral suggestion is made.",
+            "message": message,
         }
     if not items:
         return {
