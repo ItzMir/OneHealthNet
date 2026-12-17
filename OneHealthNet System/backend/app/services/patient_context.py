@@ -43,7 +43,7 @@ SUPPORTED_SYMPTOMS = {
     "blurred_vision", "headache", "chest_pain", "shortness_of_breath",
     "leg_swelling", "reduced_urine_output",
 }
-SUPPORTED_FAMILY_HISTORY = {"heart_disease", "kidney_disease", "stroke"}
+SUPPORTED_FAMILY_HISTORY = {"diabetes", "heart_disease", "kidney_disease", "stroke"}
 
 # Medication details (names, doses and notes) are deliberately excluded from
 # rule context. Only these aggregate, non-identifying status fields are exposed.
