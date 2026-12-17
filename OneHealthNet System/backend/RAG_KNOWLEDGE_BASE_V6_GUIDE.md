@@ -122,9 +122,22 @@ The MedlinePlus library explains individual tests. It does not determine which t
 - source organisation, edition, section/page and effective dates;
 - reviewer identity, review date, next review date and version.
 
-The current v5 rule engine also requires model-attribution feature triggers. Do not treat SHAP/Integrated Gradients attribution as medical evidence or as a clinical reason to order a test. Before production, the clinical architecture should be revised so clinician-approved indications and patient context determine eligibility; model attributions should remain explainability context only, not a clinical gate. Do not author patient rules that make an attribution into a test indication.
+The current rule engine requires explicit clinician-authored patient-context conditions. Model-attribution selectors are optional additional filters; a valid rule without attribution selectors can run when patient-context conditions match. Do not treat SHAP/Integrated Gradients attribution as medical evidence or as a clinical reason to order a test. Structured context and clinician-approved conditions determine eligibility; attribution remains optional explainability context. Do not author patient rules that make an attribution into a test indication.
 
-The present v5 engine evaluates structured `HealthInput` conditions. Assessment symptoms are stored separately and are not yet a full symptom ontology consumed by clinical rules. A symptom-to-test pathway needs a separately designed, allow-listed symptom vocabulary and clinician-reviewed inclusion/exclusion rules. Do not give a free-text symptom directly to the LLM and ask it to choose tests.
+For duplicate-test prevention, a clinician-authored rule may add a `duplicate_measurements` array. Each entry identifies a canonical measurement code and its clinician-selected freshness period, for example:
+
+```json
+{
+  "duplicate_measurements": [
+    { "code": "hba1c", "freshness_days": 180 },
+    { "code": "creatinine", "freshness_days": 90 }
+  ]
+}
+```
+
+These values are examples of the rule format only, not recommended clinical intervals. A qualified reviewer must set the actual period for the specific test, source and patient population. A verified result inside that period suppresses the repeat discussion topic. If the verified result is undated or has a future/invalid timestamp, the engine also suppresses the topic because its age cannot be established. An older verified result does not block the rule. No freshness default is invented by the engine.
+
+The assessment now stores allow-listed tri-state symptom flags, structured medical-history flags, family-history flags and medication history. Rules may use the approved context fields (for example `symptom_fatigue`, `known_diabetes`, and supported family-history flags). The current symptom vocabulary is deliberately bounded; new symptom keys require code/schema updates and clinical curation. Free-text chief concerns are stored for the patient record but are not passed to rule evaluation or used as retrieval query text. Medication names, doses and notes are not exposed to the rule engine; only patient-reported status and aggregate counts are available. Do not give free-text symptoms or medication names to the LLM and ask it to choose tests.
 
 ## E. Additional guideline sources to acquire and register
 
