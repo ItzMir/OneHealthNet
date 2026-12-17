@@ -176,6 +176,11 @@ class SyntheticRagPipelineTests(unittest.TestCase):
 
 
     def test_recent_verified_measurement_suppresses_repeat_topic(self):
+        # Let the duplicate guard (rather than the ordinary "no verified
+        # HbA1c" eligibility condition) decide this synthetic scenario.
+        self.rule.rule_conditions["patient_conditions"] = {
+            "field": "age", "op": "gte", "value": 18,
+        }
         self.rule.rule_conditions["duplicate_measurements"] = [
             {"code": "hba1c", "freshness_days": 180}
         ]
@@ -190,6 +195,11 @@ class SyntheticRagPipelineTests(unittest.TestCase):
         self.assertEqual(result["items"], [])
 
     def test_old_verified_measurement_allows_topic_after_configured_freshness(self):
+        # Let the duplicate guard (rather than the ordinary "no verified
+        # HbA1c" eligibility condition) decide this synthetic scenario.
+        self.rule.rule_conditions["patient_conditions"] = {
+            "field": "age", "op": "gte", "value": 18,
+        }
         self.rule.rule_conditions["duplicate_measurements"] = [
             {"code": "hba1c", "freshness_days": 180}
         ]
@@ -204,6 +214,11 @@ class SyntheticRagPipelineTests(unittest.TestCase):
         self.assertEqual(len(result["items"]), 1)
 
     def test_undated_or_future_verified_measurement_suppresses_repeat_topic(self):
+        # Let the duplicate guard (rather than the ordinary "no verified
+        # HbA1c" eligibility condition) decide this synthetic scenario.
+        self.rule.rule_conditions["patient_conditions"] = {
+            "field": "age", "op": "gte", "value": 18,
+        }
         self.rule.rule_conditions["duplicate_measurements"] = [
             {"code": "hba1c", "freshness_days": 180}
         ]
