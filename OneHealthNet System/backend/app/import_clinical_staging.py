@@ -10,8 +10,8 @@
 - Creates clinician-review-only RecommendationDefinition drafts linked to exact
   excerpt records. No source, excerpt, or rule is approved and no embeddings are run.
 
-This script is designed for the OneHealthNet v6.5 backend schema at Alembic head
-f65d9c2a1b70. It does not migrate the database or touch the ML model artifacts.
+This script is designed for the OneHealthNet backend schema at Alembic head
+c8a1f4e72d90. It does not migrate the database or touch the ML model artifacts.
 """
 from __future__ import annotations
 
