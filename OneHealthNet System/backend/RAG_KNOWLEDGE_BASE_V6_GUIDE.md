@@ -27,6 +27,16 @@ python -m unittest tests.test_llm_service tests.test_medlineplus_downloader test
 
 No database migration is required for v6.
 
+### Configure the clinical RAG deployment context
+
+Add this to the existing backend `.env` file (do not replace the file):
+
+```dotenv
+CLINICAL_RAG_DEPLOYMENT_CONTEXT=unknown
+```
+
+Before using clinical content, replace `unknown` only with the deployment context that actually applies: `noncommercial_public_benefit`, `commercial`, or `paid_b2g`. It must exactly match the context recorded in each source's verified rights record. An unknown or mismatched context allows metadata inventory but blocks clinical content processing, retrieval and display. Restart the backend after changing the setting.
+
 ## B. Install the local base LLM
 
 Recommended initial model: `qwen3.5:9b` from the Qwen family, served by Ollama. The model card lists Apache-2.0 for the model weights. That licence does not license medical source content; each clinical source retains its own rights.
