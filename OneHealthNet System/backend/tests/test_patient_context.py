@@ -78,6 +78,14 @@ class PatientContextTests(unittest.TestCase):
         self.assertTrue(context["has_current_medications"])
         self.assertTrue(context["family_history_heart_disease"])
         self.assertFalse(context["family_history_kidney_disease"])
+
+    def test_structured_family_history_diabetes_maps_to_allowlisted_context(self):
+        context = build_patient_rule_context(
+            self.db, self.patient.id, {},
+            family_history={"diabetes": True},
+        )
+        self.assertTrue(context["family_history_diabetes"])
+
         self.assertNotIn("medication_history", context)
         self.assertNotIn("medication_name", context)
         self.assertNotIn("Private medicine A", str(context))
