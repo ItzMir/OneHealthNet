@@ -88,29 +88,6 @@ def current_deployment_context() -> str:
     return value if value in VALID_CONTEXTS else "unknown"
 
 
-def _legacy_approved(source: Any, activity: str, context: str) -> RightsDecision | None:
-    """Compatibility path for sources already approved by the legacy Stage 4.
-
-    It preserves existing non-commercial patient guidance only where the old
-    workflow had both approved source status and an explicit authorization.
-    It does not infer commercial or paid-B2G rights.
-    """
-    if getattr(source, "review_status", None) != "approved":
-        return None
-    if getattr(source, "reuse_permission_status", None) != "authorized":
-        return None
-    if not getattr(source, "permission_reference", None):
-        return None
-    if activity in {"commercial_use", "paid_b2g", "full_document_redistribution", "public_distribution"}:
-        return RightsDecision(False, activity, "Legacy rights records do not establish this activity.")
-    if context != "noncommercial_public_benefit":
-        return RightsDecision(
-            False, activity,
-            "Legacy rights records are usable only in an explicitly configured non-commercial public-benefit deployment.",
-        )
-    return RightsDecision(True, activity, "Allowed by the pre-existing approved legacy source-rights record.")
-
-
 def evaluate_source_activity(
     source: Any,
     rights: Any | None,
@@ -127,10 +104,10 @@ def evaluate_source_activity(
         context = "unknown"
 
     if rights is None:
-        legacy = _legacy_approved(source, activity, context)
-        return legacy or RightsDecision(
+        return RightsDecision(
             False, activity,
-            "No verified source-rights record exists. Metadata may be inventoried, but content processing is not cleared."
+            "No verified source-rights record exists. Legacy authorization flags lack deployment-context "
+            "and activity-level scope and cannot authorize content processing."
         )
 
     status = getattr(rights, "rights_review_status", "pending_verification")
