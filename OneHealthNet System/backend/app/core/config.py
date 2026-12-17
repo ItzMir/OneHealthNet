@@ -33,6 +33,9 @@ class Settings(BaseSettings):
 
     MAX_UPLOAD_BYTES: int = 15 * 1024 * 1024
 
+    # Clinical source-rights policy. Unknown fails closed for content processing.
+    CLINICAL_RAG_DEPLOYMENT_CONTEXT: str = "unknown"
+
     # Clinical RAG and explainability. Optional packages are installed separately.
     RAG_EMBEDDING_MODEL: str = "intfloat/multilingual-e5-small"
     RAG_ENABLE_EMBEDDINGS: bool = True

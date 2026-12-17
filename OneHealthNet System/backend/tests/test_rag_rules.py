@@ -6,6 +6,7 @@ from app.services.recommendation_engine import (
     _validate_patient_conditions,
     _evaluate_patient_conditions,
     _match_attribution_rule,
+    _verified_measurement_blocks_duplicate,
     validate_recommendation_rule,
     generate_evidence_guidance,
 )
@@ -81,6 +82,56 @@ class PatientConditionTests(unittest.TestCase):
         self.assertTrue(_match_attribution_rule(rule, "diabetes", "High", {})[0])
         self.assertFalse(_match_attribution_rule(rule, "diabetes", "Moderate", {})[0])
         self.assertFalse(validate_recommendation_rule(self.base_rule(risk_levels_any=[["High"]])))
+
+
+    def test_duplicate_measurement_guard_validation_and_fail_closed(self):
+        rule = self.base_rule(duplicate_measurements=[{"code": "hba1c", "freshness_days": 180}])
+        self.assertTrue(validate_recommendation_rule(rule))
+        self.assertFalse(validate_recommendation_rule(
+            self.base_rule(duplicate_measurements=[{"code": "email", "freshness_days": 180}])
+        ))
+        self.assertFalse(validate_recommendation_rule(
+            self.base_rule(duplicate_measurements=[{"code": "hba1c", "freshness_days": 0}])
+        ))
+        self.assertFalse(validate_recommendation_rule(
+            self.base_rule(duplicate_measurements=[{"code": "hba1c", "freshness_days": True}])
+        ))
+        self.assertFalse(validate_recommendation_rule(
+            self.base_rule(duplicate_measurements=[{"code": "hba1c", "freshness_days": 180, "extra": 1}])
+        ))
+
+    def test_duplicate_measurement_guard_uses_only_verified_dated_measurements(self):
+        rule = self.base_rule(duplicate_measurements=[{"code": "hba1c", "freshness_days": 180}])
+        self.assertTrue(_verified_measurement_blocks_duplicate(rule, {
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": 30,
+        }))
+        self.assertFalse(_verified_measurement_blocks_duplicate(rule, {
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": 400,
+        }))
+        self.assertFalse(_verified_measurement_blocks_duplicate(rule, {
+            "has_verified_hba1c": False,
+            "has_dated_verified_hba1c": False,
+            "days_since_latest_verified_hba1c": None,
+        }))
+        self.assertTrue(_verified_measurement_blocks_duplicate(rule, {
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": False,
+            "days_since_latest_verified_hba1c": None,
+        }))
+        # A future/invalid timestamp yields no days-since value and fails closed.
+        self.assertTrue(_verified_measurement_blocks_duplicate(rule, {
+            "has_verified_hba1c": True,
+            "has_dated_verified_hba1c": True,
+            "days_since_latest_verified_hba1c": None,
+        }))
+
+    def test_rule_without_duplicate_guard_is_unchanged(self):
+        rule = self.base_rule()
+        self.assertFalse(_verified_measurement_blocks_duplicate(rule, {}))
 
     def test_empty_knowledge_base_abstains(self):
         class EmptyResult:

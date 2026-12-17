@@ -1,4 +1,5 @@
 from contextlib import asynccontextmanager
+from datetime import datetime, timezone
 import importlib.util
 
 from fastapi import Depends, FastAPI, File, HTTPException, UploadFile
@@ -10,14 +11,16 @@ from .core.config import get_settings
 from .core.dependencies import get_current_user, require_roles
 from .db.bootstrap import ensure_system_roles
 from .db.models import GuidelineExcerpt, GuidelineExcerptReference, GuidelineSource, RecommendationDefinition, User, UserProfile
+from .db.rights_models import GuidelineSourceRights
 from .db.session import SessionLocal, get_db
 from .diseases_meta import DISEASES, DISEASE_ORDER
 from .document_extraction import extract_from_upload
 from .ml_service import get_ml_service
 from .routers import account, auth, assessments
 from .services.explainability import explain_for_request
-from .services.recommendation_engine import generate_evidence_guidance
+from .services.recommendation_engine import generate_evidence_guidance, validate_recommendation_rule
 from .services.llm_service import get_llm_status
+from .services.source_rights import can_source_activity, current_deployment_context
 from .schemas import DocumentExtractionResponse, HealthInput, PredictResponse
 
 settings = get_settings()
@@ -109,36 +112,116 @@ def clinical_knowledge_status(
     user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ):
-    """Non-sensitive inventory of the clinical knowledge base's review state."""
+    """Non-sensitive inventory of clinical approval and source-rights readiness."""
     sources = db.scalars(select(GuidelineSource)).all()
     excerpts = db.scalars(select(GuidelineExcerpt)).all()
     definitions = db.scalars(select(RecommendationDefinition)).all()
     provenance_references = db.scalars(select(GuidelineExcerptReference)).all()
+    rights_rows = db.scalars(select(GuidelineSourceRights)).all()
+
     by_status = lambda rows, field: {
         status: sum(1 for row in rows if getattr(row, field) == status)
         for status in sorted({getattr(row, field) for row in rows})
     }
+    rights_by_source = {row.guideline_source_id: row for row in rights_rows}
+    sources_by_id = {row.id: row for row in sources}
+    excerpts_by_id = {row.id: row for row in excerpts}
+    deployment_context = current_deployment_context()
+    activities = (
+        "text_extraction", "full_text_storage", "embedding",
+        "internal_retrieval", "excerpt_display",
+    )
+    activity_source_counts = {
+        activity: sum(
+            1 for source in sources
+            if can_source_activity(source, rights_by_source.get(source.id), activity, deployment_context)
+        )
+        for activity in activities
+    }
+
+    now = datetime.now(timezone.utc)
+    approved_content_present = False
+    for definition in definitions:
+        if (
+            definition.approval_status != "approved"
+            or not definition.guideline_source_id
+            or not validate_recommendation_rule(definition.rule_conditions or {})
+        ):
+            continue
+        source = sources_by_id.get(definition.guideline_source_id)
+        evidence_ids = definition.evidence_excerpt_ids or []
+        if not source or not isinstance(evidence_ids, list) or not evidence_ids:
+            continue
+        starts, ends = source.effective_from, source.effective_to
+        if starts and starts.tzinfo is None:
+            starts = starts.replace(tzinfo=timezone.utc)
+        if ends and ends.tzinfo is None:
+            ends = ends.replace(tzinfo=timezone.utc)
+        source_is_current = (starts is None or starts <= now) and (ends is None or ends > now)
+        source_is_in_scope = str(source.jurisdiction).upper() in {"BD", "GLOBAL", "INTL"}
+        rights = rights_by_source.get(source.id)
+        source_is_retrievable = (
+            source.review_status == "approved"
+            and source_is_current
+            and source_is_in_scope
+            and can_source_activity(source, rights, "internal_retrieval", deployment_context)
+            and can_source_activity(source, rights, "excerpt_display", deployment_context)
+        )
+        if not source_is_retrievable:
+            continue
+        linked_excerpts = [excerpts_by_id.get(excerpt_id) for excerpt_id in evidence_ids]
+        exact_approved_evidence = all(
+            excerpt is not None
+            and excerpt.guideline_source_id == source.id
+            and excerpt.review_status == "approved"
+            and bool((excerpt.excerpt_text or "").strip())
+            for excerpt in linked_excerpts
+        )
+        if exact_approved_evidence:
+            approved_content_present = True
+            break
+
     return {
-        "sources": {"total": len(sources), "by_review_status": by_status(sources, "review_status"),
-                    "by_reuse_permission": by_status(sources, "reuse_permission_status")},
+        "sources": {
+            "total": len(sources),
+            "by_review_status": by_status(sources, "review_status"),
+            "by_legacy_reuse_permission": by_status(sources, "reuse_permission_status"),
+        },
+        "source_rights": {
+            "total": len(rights_rows),
+            "by_review_status": by_status(rights_rows, "rights_review_status"),
+            "by_verified_deployment_context": by_status(rights_rows, "verified_deployment_context"),
+            "current_deployment_context": deployment_context,
+            "activity_cleared_source_counts": activity_source_counts,
+        },
         "excerpts": {"total": len(excerpts), "by_review_status": by_status(excerpts, "review_status")},
         "excerpt_references": {
             "total": len(provenance_references),
             "distinct_excerpts_with_references": len({row.excerpt_id for row in provenance_references}),
         },
-        "recommendation_rules": {"total": len(definitions), "by_approval_status": by_status(definitions, "approval_status")},
-        "approved_content_present": any(row.approval_status == "approved" for row in definitions)
-            and any(row.review_status == "approved" and row.reuse_permission_status == "authorized" for row in sources)
-            and any(row.review_status == "approved" for row in excerpts),
+        "recommendation_rules": {
+            "total": len(definitions),
+            "by_approval_status": by_status(definitions, "approval_status"),
+        },
+        "approved_content_present": approved_content_present,
         "retrieval_method": "multilingual-e5-small + TF-IDF reciprocal-rank fusion (TF-IDF fallback)",
         "embedding_model": settings.RAG_EMBEDDING_MODEL,
         "embedding_enabled": settings.RAG_ENABLE_EMBEDDINGS,
         "embedding_package_installed": importlib.util.find_spec("sentence_transformers") is not None,
-        "rights_authorized_sources": sum(1 for row in sources if row.reuse_permission_status == "authorized"),
-        "embedded_excerpts": sum(1 for row in excerpts if bool(row.embedding_json) and row.embedding_model == settings.RAG_EMBEDDING_MODEL),
+        # Retained for API compatibility; this count is now calculated by the
+        # central rights policy rather than the legacy reuse-permission column.
+        "rights_authorized_sources": activity_source_counts["internal_retrieval"],
+        "rights_excerpt_display_sources": activity_source_counts["excerpt_display"],
+        "embedded_excerpts": sum(
+            1 for row in excerpts
+            if bool(row.embedding_json) and row.embedding_model == settings.RAG_EMBEDDING_MODEL
+        ),
         "explainability_method": settings.EXPLAINABILITY_METHOD,
         "llm": get_llm_status(),
-        "message": "The local LLM can only draft plain-language summaries of clinician-approved topics and evidence. It cannot select tests or referrals.",
+        "message": (
+            "The local LLM can only draft plain-language summaries of clinician-approved topics and evidence. "
+            "It cannot select tests or referrals. Rights permission and clinical approval are separate gates."
+        ),
     }
 
 

@@ -1,6 +1,6 @@
 <template>
   <section class="recs section"><div class="container">
-    <header class="section-head"><span class="eyebrow">Evidence-linked guidance</span><h1>Discussion topics from your <span class="gradient-text-animated">saved assessments</span></h1><p class="section-sub">Topics appear only when an approved clinical rule matches observed model-attribution signals and retrieves linked, approved guideline excerpts. Every item remains subject to clinician review.</p></header>
+    <header class="section-head"><span class="eyebrow">Evidence-linked guidance</span><h1>Discussion topics from your <span class="gradient-text-animated">saved assessments</span></h1><p class="section-sub">Topics appear only when an approved clinical rule matches structured patient context and retrieves linked, approved guideline excerpts. A rule may use model-attribution signals as optional additional context. Every item remains subject to clinician review.</p></header>
     <div v-if="loading" class="empty-state glass-panel">Loading your saved evidence matches…</div>
     <p v-else-if="error" class="error-note">{{ error }}</p>
     <div v-else-if="!cards.length" class="empty-state glass-panel"><h2>No evidence-linked topics available</h2><p>{{ emptyMessage }}</p><router-link to="/assessment" class="btn btn-primary">Complete an assessment</router-link></div>
@@ -22,7 +22,7 @@ const cards = computed(() => history.value.flatMap((assessment) => {
     }));
   });
 }));
-const emptyMessage = computed(() => history.value.length ? "No clinician-approved rule matched an observed attribution signal in your saved assessments, or no approved excerpts are available. The system will not invent test or specialist suggestions." : "No saved assessment is available yet.");
+const emptyMessage = computed(() => history.value.length ? "No clinician-approved rule matched the structured context in your saved assessments, or no approved excerpts are available. Model attributions are optional rule filters, not a required eligibility signal. The system will not invent test or specialist suggestions." : "No saved assessment is available yet.");
 function formatDate(value) { const date = new Date(value); return Number.isNaN(date.getTime()) ? "" : date.toLocaleString(); }
 </script>
 <style scoped>

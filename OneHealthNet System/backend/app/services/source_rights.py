@@ -6,10 +6,11 @@ rights-review state. Clinical source, excerpt and rule approval remain separate.
 """
 from __future__ import annotations
 
-import os
 import re
 from dataclasses import dataclass
 from typing import Any
+
+from ..core.config import get_settings
 
 VERIFIED_STATES = {"verified_limited", "verified_full"}
 VALID_CONTEXTS = {
@@ -81,28 +82,10 @@ def normalize_license_identifier(value: str | None) -> str | None:
 
 
 def current_deployment_context() -> str:
-    value = os.getenv("CLINICAL_RAG_DEPLOYMENT_CONTEXT", "unknown").strip().lower()
+    # Read through the same Pydantic settings source as the rest of the app so
+    # the backend .env file is honoured; raw os.getenv would miss dotenv values.
+    value = str(get_settings().CLINICAL_RAG_DEPLOYMENT_CONTEXT or "unknown").strip().lower()
     return value if value in VALID_CONTEXTS else "unknown"
-
-
-def _legacy_approved(source: Any, activity: str, context: str) -> RightsDecision | None:
-    """Compatibility path for sources already approved by the legacy Stage 4.
-
-    It preserves existing non-commercial patient guidance only where the old
-    workflow had both approved source status and an explicit authorization.
-    It does not infer commercial or paid-B2G rights.
-    """
-    if getattr(source, "review_status", None) != "approved":
-        return None
-    if getattr(source, "reuse_permission_status", None) != "authorized":
-        return None
-    if not getattr(source, "permission_reference", None):
-        return None
-    if activity in {"commercial_use", "paid_b2g", "full_document_redistribution", "public_distribution"}:
-        return RightsDecision(False, activity, "Legacy rights records do not establish this activity.")
-    if context not in {"noncommercial_public_benefit", "unknown"}:
-        return RightsDecision(False, activity, "Legacy rights records do not establish commercial deployment rights.")
-    return RightsDecision(True, activity, "Allowed by the pre-existing approved legacy source-rights record.")
 
 
 def evaluate_source_activity(
@@ -121,15 +104,24 @@ def evaluate_source_activity(
         context = "unknown"
 
     if rights is None:
-        legacy = _legacy_approved(source, activity, context)
-        return legacy or RightsDecision(
+        return RightsDecision(
             False, activity,
-            "No verified source-rights record exists. Metadata may be inventoried, but content processing is not cleared."
+            "No verified source-rights record exists. Legacy authorization flags lack deployment-context "
+            "and activity-level scope and cannot authorize content processing."
         )
 
     status = getattr(rights, "rights_review_status", "pending_verification")
     if status not in VERIFIED_STATES:
         return RightsDecision(False, activity, f"Source-rights status is {status}; content activity is not cleared.")
+
+    if context == "unknown":
+        return RightsDecision(False, activity, "The current deployment context is unknown; content activity is not cleared.")
+    verified_context = getattr(rights, "verified_deployment_context", "unknown")
+    if verified_context != context:
+        return RightsDecision(
+            False, activity,
+            f"Rights were verified for deployment context '{verified_context}', not the current context '{context}'.",
+        )
 
     basis = getattr(rights, "rights_basis", "unknown")
     license_id = normalize_license_identifier(getattr(rights, "license_identifier", None))
