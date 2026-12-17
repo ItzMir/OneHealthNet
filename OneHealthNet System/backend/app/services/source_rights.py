@@ -6,10 +6,11 @@ rights-review state. Clinical source, excerpt and rule approval remain separate.
 """
 from __future__ import annotations
 
-import os
 import re
 from dataclasses import dataclass
 from typing import Any
+
+from ..core.config import get_settings
 
 VERIFIED_STATES = {"verified_limited", "verified_full"}
 VALID_CONTEXTS = {
@@ -81,7 +82,9 @@ def normalize_license_identifier(value: str | None) -> str | None:
 
 
 def current_deployment_context() -> str:
-    value = os.getenv("CLINICAL_RAG_DEPLOYMENT_CONTEXT", "unknown").strip().lower()
+    # Read through the same Pydantic settings source as the rest of the app so
+    # the backend .env file is honoured; raw os.getenv would miss dotenv values.
+    value = str(get_settings().CLINICAL_RAG_DEPLOYMENT_CONTEXT or "unknown").strip().lower()
     return value if value in VALID_CONTEXTS else "unknown"
 
 
