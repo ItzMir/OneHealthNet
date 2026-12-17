@@ -18,7 +18,7 @@ from .document_extraction import extract_from_upload
 from .ml_service import get_ml_service
 from .routers import account, auth, assessments
 from .services.explainability import explain_for_request
-from .services.recommendation_engine import generate_evidence_guidance
+from .services.recommendation_engine import generate_evidence_guidance, validate_recommendation_rule
 from .services.llm_service import get_llm_status
 from .services.source_rights import can_source_activity, current_deployment_context
 from .schemas import DocumentExtractionResponse, HealthInput, PredictResponse
@@ -142,7 +142,11 @@ def clinical_knowledge_status(
     now = datetime.now(timezone.utc)
     approved_content_present = False
     for definition in definitions:
-        if definition.approval_status != "approved" or not definition.guideline_source_id:
+        if (
+            definition.approval_status != "approved"
+            or not definition.guideline_source_id
+            or not validate_recommendation_rule(definition.rule_conditions or {})
+        ):
             continue
         source = sources_by_id.get(definition.guideline_source_id)
         evidence_ids = definition.evidence_excerpt_ids or []
