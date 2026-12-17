@@ -220,12 +220,28 @@ def cmd_list(args) -> None:
             .outerjoin(GuidelineSourceRights, GuidelineSourceRights.guideline_source_id == GuidelineSource.id)
             .order_by(GuidelineSource.source_code)
         ).all()
+        context = current_deployment_context()
+        activities = (
+            "text_extraction", "full_text_storage", "embedding",
+            "internal_retrieval", "excerpt_display",
+        )
         for source, rights in rows:
             print(
-                f"{source.source_code} | source={source.review_status} | "
-                f"rights={getattr(rights, 'rights_review_status', 'no_record')} | "
+                f"\n{source.source_code} | clinical_review={source.review_status} | "
+                f"rights_review={getattr(rights, 'rights_review_status', 'no_record')} | "
                 f"basis={getattr(rights, 'rights_basis', 'unknown')} | "
                 f"licence={getattr(rights, 'license_identifier', None) or '-'}"
+            )
+            print(
+                f"  current_context={context} | "
+                f"verified_context={getattr(rights, 'verified_deployment_context', 'unknown')}"
+            )
+            print(
+                "  activity_clearance: "
+                + ", ".join(
+                    f"{activity}={'yes' if can_source_activity(source, rights, activity, context) else 'no'}"
+                    for activity in activities
+                )
             )
 
 
