@@ -147,7 +147,8 @@ class AssessmentPersistenceTests(unittest.TestCase):
 
 
     def test_structured_history_and_medications_round_trip_without_entering_rule_context(self):
-        payload = self.make_payload().model_copy(update={
+        payload_data = self.make_payload().model_dump()
+        payload_data.update({
             "chief_concern": "Synthetic concern for test coverage.",
             "symptoms": {"fatigue": True, "chest_pain": None},
             "medical_history": {"diabetes": True, "hypertension": False},
@@ -165,6 +166,7 @@ class AssessmentPersistenceTests(unittest.TestCase):
                 "strength": "5 mg",
             }],
         })
+        payload = AssessmentCreateRequest(**payload_data)
 
         observed_contexts = []
         original_guidance = route.generate_evidence_guidance
