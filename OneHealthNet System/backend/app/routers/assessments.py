@@ -158,6 +158,7 @@ def create_assessment(
     # Rules can use structured patient history and prior clinician-verified
     # measurements. If this context cannot be loaded, fail closed for RAG
     # rather than accidentally suggesting a repeat test.
+    medication_entries = [entry.model_dump(mode="json") for entry in payload.medication_history]
     patient_rule_context = None
     patient_context_warning = None
     try:
@@ -166,6 +167,8 @@ def create_assessment(
             medical_history=payload.medical_history,
             family_history=payload.family_history,
             symptoms=payload.symptoms,
+            medication_history_status=payload.medication_history_status,
+            medication_history=medication_entries,
             now=now,
         )
     except Exception as exc:  # noqa: BLE001 - fail closed for clinical retrieval
@@ -204,7 +207,10 @@ def create_assessment(
             symptoms_json=payload.symptoms,
             medical_history_json=payload.medical_history,
             family_history_json=payload.family_history,
-            medication_history_json=payload.medication_history,
+            medication_history_json={
+                "status": payload.medication_history_status,
+                "entries": medication_entries,
+            },
             input_snapshot=health_data,
             completeness_json={
                 "submitted_field_count": len(supplied),
@@ -244,6 +250,43 @@ def create_assessment(
                     measured_at=now,
                     verification_status="unverified",
                 ))
+
+        # Structured health history is retained as field-level answers as well
+        # as in the assessment snapshot, preserving the explicit unknown state.
+        for section_code, section in (
+            ("symptoms", payload.symptoms),
+            ("medical_history", payload.medical_history),
+            ("family_history", payload.family_history),
+        ):
+            for field_code, value in section.items():
+                db.add(AssessmentAnswer(
+                    assessment_id=assessment.id,
+                    question_code=f"{section_code}.{field_code}",
+                    section_code=section_code,
+                    answer_json={"value": value},
+                    answer_source="patient",
+                    answered_by_user_id=user.id,
+                ))
+        db.add(AssessmentAnswer(
+            assessment_id=assessment.id,
+            question_code="medication_history",
+            section_code="medication_history",
+            answer_json={
+                "status": payload.medication_history_status,
+                "entries": medication_entries,
+            },
+            answer_source="patient",
+            answered_by_user_id=user.id,
+        ))
+        if payload.chief_concern is not None:
+            db.add(AssessmentAnswer(
+                assessment_id=assessment.id,
+                question_code="chief_concern",
+                section_code="patient_concern",
+                answer_json={"value": payload.chief_concern},
+                answer_source="patient",
+                answered_by_user_id=user.id,
+            ))
 
         guidance_by_disease: dict[str, dict] = {}
         enriched_results = []
@@ -372,6 +415,9 @@ def create_assessment(
             details={
                 "prediction_count": len(enriched_results),
                 "measurement_count": sum(1 for key, value in supplied.items() if key in MEASUREMENT_UNITS and isinstance(value, (int, float))),
+                "structured_history_answer_count": sum(len(section) for section in (payload.symptoms, payload.medical_history, payload.family_history)),
+                "medication_entry_count": len(medication_entries),
+                "medication_history_status": payload.medication_history_status,
                 "recommendation_item_count": recommendation_item_count,
                 "model_version": MODEL_VERSION,
             },
@@ -401,6 +447,13 @@ def create_assessment(
             "recommendation_review_status": recommendation_set.status,
         },
         "results": enriched_results,
+        "input_snapshot": health_data,
+        "chief_concern": payload.chief_concern,
+        "symptoms": payload.symptoms,
+        "medical_history": payload.medical_history,
+        "family_history": payload.family_history,
+        "medication_history_status": payload.medication_history_status,
+        "medication_history": medication_entries,
         "imputed_fields": imputed_fields,
         "workflow_trace": workflow_trace,
         "clinical_guidance_notice": (
@@ -452,6 +505,17 @@ def get_assessment(
     measurements = db.scalars(select(PatientMeasurement).where(
         PatientMeasurement.assessment_id == assessment.id
     ).order_by(PatientMeasurement.code)).all()
+    stored_medications = assessment.medication_history_json
+    if isinstance(stored_medications, dict):
+        medication_history_status = stored_medications.get("status", "not_provided")
+        medication_history = stored_medications.get("entries", [])
+    elif isinstance(stored_medications, list):  # legacy assessment snapshot
+        medication_history_status = "reported" if stored_medications else "not_provided"
+        medication_history = stored_medications
+    else:
+        medication_history_status = "not_provided"
+        medication_history = []
+
     return {
         "id": assessment.id,
         "status": assessment.status,
@@ -461,6 +525,11 @@ def get_assessment(
         "country_code": assessment.country_code,
         "language": assessment.language,
         "chief_concern": assessment.chief_concern,
+        "symptoms": assessment.symptoms_json or {},
+        "medical_history": assessment.medical_history_json or {},
+        "family_history": assessment.family_history_json or {},
+        "medication_history_status": medication_history_status,
+        "medication_history": medication_history,
         "input_snapshot": assessment.input_snapshot,
         "completeness": assessment.completeness_json,
         "consent": {
