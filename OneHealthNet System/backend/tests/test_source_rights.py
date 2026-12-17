@@ -74,14 +74,14 @@ class SourceRightsTests(unittest.TestCase):
         self.assertTrue(can_source_activity(source, rights, "embedding", "noncommercial_public_benefit"))
         self.assertFalse(can_source_activity(source, rights, "excerpt_display", "noncommercial_public_benefit"))
 
-    def test_legacy_approved_source_remains_available(self):
+    def test_legacy_approved_source_without_activity_rights_record_is_denied(self):
         source = make_source(
             review_status="approved",
             reuse_permission_status="authorized",
             permission_reference="LICENCE-REFERENCE-2026",
         )
-        self.assertTrue(can_source_activity(source, None, "internal_retrieval", "noncommercial_public_benefit"))
-        self.assertFalse(can_source_activity(source, None, "paid_b2g", "paid_b2g"))
+        self.assertFalse(can_source_activity(source, None, "internal_retrieval", "noncommercial_public_benefit"))
+        self.assertFalse(can_source_activity(source, None, "full_text_storage", "noncommercial_public_benefit"))
 
     def test_activity_not_recorded_in_verified_scope_is_denied(self):
         source = make_source()
@@ -124,6 +124,7 @@ class SourceRightsTests(unittest.TestCase):
             permission_reference="LICENCE-REFERENCE-2026",
         )
         self.assertFalse(can_source_activity(source, None, "internal_retrieval", "unknown"))
+        self.assertFalse(can_source_activity(source, None, "internal_retrieval", "noncommercial_public_benefit"))
 
 
     def test_deployment_context_uses_application_settings_and_fails_closed(self):
