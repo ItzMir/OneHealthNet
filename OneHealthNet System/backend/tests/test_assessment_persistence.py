@@ -146,5 +146,83 @@ class AssessmentPersistenceTests(unittest.TestCase):
         self.assertEqual(self.db.scalar(select(func.count()).select_from(Assessment)), 0)
 
 
+    def test_structured_history_and_medications_round_trip_without_entering_rule_context(self):
+        payload = self.make_payload().model_copy(update={
+            "chief_concern": "Synthetic concern for test coverage.",
+            "symptoms": {"fatigue": True, "chest_pain": None},
+            "medical_history": {"diabetes": True, "hypertension": False},
+            "family_history": {"heart_disease": True, "kidney_disease": None},
+            "medication_history_status": "reported",
+            "medication_history": [{
+                "medication_name": "Synthetic medicine",
+                "status": "current",
+                "strength": "10 mg",
+                "dose": "1 tablet",
+                "frequency": "once daily",
+            }, {
+                "medication_name": "Old synthetic medicine",
+                "status": "discontinued",
+                "strength": "5 mg",
+            }],
+        })
+
+        observed_contexts = []
+        original_guidance = route.generate_evidence_guidance
+        route.generate_evidence_guidance = lambda db, disease, risk, explanation, **kwargs: (
+            observed_contexts.append(kwargs["health_data"]) or
+            fake_guidance(db, disease, risk, explanation, **kwargs)
+        )
+        try:
+            response = route.create_assessment(payload, None, self.db, self.user)
+        finally:
+            route.generate_evidence_guidance = original_guidance
+
+        assessment_id = response["assessment"]["id"]
+        saved = self.db.get(Assessment, assessment_id)
+        self.assertEqual(saved.symptoms_json, payload.symptoms)
+        self.assertEqual(saved.medical_history_json, payload.medical_history)
+        self.assertEqual(saved.family_history_json, payload.family_history)
+        self.assertEqual(saved.medication_history_json["status"], "reported")
+        self.assertEqual(len(saved.medication_history_json["entries"]), 2)
+
+        detail = route.get_assessment(assessment_id, self.db, self.user)
+        self.assertEqual(detail["symptoms"]["fatigue"], True)
+        self.assertIsNone(detail["symptoms"]["chest_pain"])
+        self.assertEqual(detail["medical_history"]["hypertension"], False)
+        self.assertEqual(detail["family_history"]["heart_disease"], True)
+        self.assertEqual(detail["medication_history_status"], "reported")
+        self.assertEqual(len(detail["medication_history"]), 2)
+
+        answer_codes = set(self.db.scalars(
+            select(AssessmentAnswer.question_code).where(AssessmentAnswer.assessment_id == assessment_id)
+        ).all())
+        self.assertIn("symptoms.fatigue", answer_codes)
+        self.assertIn("medical_history.diabetes", answer_codes)
+        self.assertIn("family_history.heart_disease", answer_codes)
+        self.assertIn("medication_history", answer_codes)
+        self.assertIn("chief_concern", answer_codes)
+
+        self.assertTrue(observed_contexts)
+        context = observed_contexts[0]
+        self.assertEqual(context["medication_history_status"], "reported")
+        self.assertEqual(context["current_medication_count"], 1)
+        self.assertEqual(context["discontinued_medication_count"], 1)
+        self.assertTrue(context["has_current_medications"])
+        self.assertNotIn("medication_history", context)
+        self.assertNotIn("medication_name", context)
+        self.assertNotIn("Synthetic medicine", str(context))
+
+    def test_none_reported_medications_are_distinct_from_unreported(self):
+        payload = self.make_payload().model_copy(update={
+            "medication_history_status": "none_reported",
+            "medication_history": [],
+        })
+        response = route.create_assessment(payload, None, self.db, self.user)
+        detail = route.get_assessment(response["assessment"]["id"], self.db, self.user)
+        self.assertEqual(detail["medication_history_status"], "none_reported")
+        self.assertEqual(detail["medication_history"], [])
+
+
+
 if __name__ == "__main__":
     unittest.main()
