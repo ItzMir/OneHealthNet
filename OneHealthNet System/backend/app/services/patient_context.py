@@ -181,14 +181,15 @@ def build_patient_rule_context(
         status = entry.get("status")
         if status in counts:
             counts[status] += 1
+    known_medication_status = medication_history_status in {"reported", "none_reported"}
     context.update({
         "medication_history_status": medication_history_status,
-        "has_current_medications": counts["current"] > 0,
-        "current_medication_count": counts["current"],
-        "has_discontinued_medications": counts["discontinued"] > 0,
-        "discontinued_medication_count": counts["discontinued"],
-        "has_historical_medications": counts["historical"] > 0,
-        "historical_medication_count": counts["historical"],
+        "has_current_medications": (counts["current"] > 0) if known_medication_status else None,
+        "current_medication_count": counts["current"] if known_medication_status else None,
+        "has_discontinued_medications": (counts["discontinued"] > 0) if known_medication_status else None,
+        "discontinued_medication_count": counts["discontinued"] if known_medication_status else None,
+        "has_historical_medications": (counts["historical"] > 0) if known_medication_status else None,
+        "historical_medication_count": counts["historical"] if known_medication_status else None,
     })
 
     rows = db.scalars(select(PatientMeasurement).where(
