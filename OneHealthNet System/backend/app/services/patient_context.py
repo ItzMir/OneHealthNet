@@ -43,8 +43,19 @@ SUPPORTED_SYMPTOMS = {
     "blurred_vision", "headache", "chest_pain", "shortness_of_breath",
     "leg_swelling", "reduced_urine_output",
 }
+SUPPORTED_FAMILY_HISTORY = {"heart_disease", "kidney_disease", "stroke"}
 
-ALLOWED_CONTEXT_FIELDS = set(HealthInput.model_fields)
+# Medication details (names, doses and notes) are deliberately excluded from
+# rule context. Only these aggregate, non-identifying status fields are exposed.
+MEDICATION_CONTEXT_FIELDS = {
+    "medication_history_status",
+    "has_current_medications", "current_medication_count",
+    "has_discontinued_medications", "discontinued_medication_count",
+    "has_historical_medications", "historical_medication_count",
+}
+
+ALLOWED_CONTEXT_FIELDS = set(HealthInput.model_fields) | MEDICATION_CONTEXT_FIELDS
+ALLOWED_CONTEXT_FIELDS.update(f"family_history_{key}" for key in SUPPORTED_FAMILY_HISTORY)
 for _condition in CONDITION_ALIASES:
     ALLOWED_CONTEXT_FIELDS.add(f"known_{_condition}")
 for _symptom in SUPPORTED_SYMPTOMS:
@@ -134,6 +145,8 @@ def build_patient_rule_context(
     medical_history: Any = None,
     family_history: Any = None,
     symptoms: Any = None,
+    medication_history_status: str = "not_provided",
+    medication_history: Any = None,
     now: datetime | None = None,
 ) -> dict[str, Any]:
     """Return only schema-allow-listed fields required by approved rules.
@@ -151,10 +164,32 @@ def build_patient_rule_context(
 
     # A documented structured family-history flag may supplement the typed
     # HealthInput field. Missing is left unknown rather than treated as false.
-    if context.get("family_history_diabetes") is None and isinstance(family_history, dict):
-        value = family_history.get("diabetes")
-        if isinstance(value, bool):
-            context["family_history_diabetes"] = int(value)
+    if isinstance(family_history, dict):
+        for key in SUPPORTED_FAMILY_HISTORY:
+            value = family_history.get(key)
+            if isinstance(value, bool):
+                context[f"family_history_{key}"] = value
+
+    # Do not infer disease, treatment or eligibility from medication names.
+    # Rules may only see whether the patient reported a medication list and
+    # the number of entries by patient-declared status.
+    entries = medication_history if isinstance(medication_history, list) else []
+    counts = {"current": 0, "discontinued": 0, "historical": 0}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        status = entry.get("status")
+        if status in counts:
+            counts[status] += 1
+    context.update({
+        "medication_history_status": medication_history_status,
+        "has_current_medications": counts["current"] > 0,
+        "current_medication_count": counts["current"],
+        "has_discontinued_medications": counts["discontinued"] > 0,
+        "discontinued_medication_count": counts["discontinued"],
+        "has_historical_medications": counts["historical"] > 0,
+        "historical_medication_count": counts["historical"],
+    })
 
     rows = db.scalars(select(PatientMeasurement).where(
         PatientMeasurement.patient_id == patient_id,
