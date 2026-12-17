@@ -382,40 +382,34 @@ def _review_source_gate(db: Session, source: GuidelineSource) -> tuple[bool, str
     rights = db.scalar(select(GuidelineSourceRights).where(
         GuidelineSourceRights.guideline_source_id == source.id
     ))
-    if rights is not None:
-        context = current_deployment_context()
-        if context != rights.verified_deployment_context:
-            return False, "The configured deployment context differs from the context recorded in the source-rights review."
-        for activity in ("text_extraction", "full_text_storage", "embedding", "internal_retrieval", "excerpt_display"):
-            if not can_source_activity(source, rights, activity, context):
-                return False, f"Source rights do not clear {activity} for the verified deployment context."
-        permission_ok = rights.rights_review_status in {"verified_limited", "verified_full"}
-    else:
-        # Backward-compatible path for previously reviewed legacy records.
-        if source.reuse_permission_status != "authorized":
-            return False, "No verified source-rights record exists."
-        if _is_placeholder_permission_reference(source.permission_reference):
-            return False, "A source-specific legacy permission reference is missing."
-        permission_ok = False
+    if rights is None:
+        return False, (
+            "A modern source-rights record is required. Legacy authorization flags do not record "
+            "deployment context or activity-specific permissions."
+        )
+
+    context = current_deployment_context()
+    if context != rights.verified_deployment_context:
+        return False, "The configured deployment context differs from the context recorded in the source-rights review."
+    for activity in ("text_extraction", "full_text_storage", "embedding", "internal_retrieval", "excerpt_display"):
+        if not can_source_activity(source, rights, activity, context):
+            return False, f"Source rights do not clear {activity} for the verified deployment context."
 
     events = db.scalars(select(AuditLog).where(
         AuditLog.resource_type == "guideline_source",
         AuditLog.resource_id == source.id,
-        AuditLog.action.in_(["clinical.source_permission_verified", "clinical.source_url_verified", "clinical.source_rights_verified"]),
+        AuditLog.action.in_(["clinical.source_rights_verified", "clinical.source_url_verified"]),
     ).order_by(AuditLog.created_at.desc())).all()
-    if rights is None:
-        permission_ok = any(
-            row.action == "clinical.source_permission_verified"
-            and (row.metadata_json or {}).get("permission_reference") == source.permission_reference
-            for row in events
-        )
-    else:
-        permission_ok = permission_ok and any(
+    permission_ok = (
+        rights.rights_review_status in {"verified_limited", "verified_full"}
+        and any(
             row.action == "clinical.source_rights_verified"
             and (row.metadata_json or {}).get("license_identifier") == rights.license_identifier
             and (row.metadata_json or {}).get("rights_review_status") == rights.rights_review_status
+            and (row.metadata_json or {}).get("deployment_context") == rights.verified_deployment_context
             for row in events
         )
+    )
     url_ok = any(
         row.action == "clinical.source_url_verified"
         and (row.metadata_json or {}).get("source_url") == source.source_url
@@ -448,7 +442,11 @@ def cmd_set_permission(args) -> None:
         _audit(db, actor=reviewer, action="clinical.source_permission_verified", resource_type="guideline_source",
                resource_id=source.id, details={"previous": old, "permission_reference": source.permission_reference, "review_note": note})
         db.commit()
-        print(f"Recorded permission verification for {source.source_code}. This alone does not approve the source.")
+        print(
+            f"Recorded the legacy permission reference for {source.source_code}. "
+            "This field is retained for audit/history only and does not authorize clinical content processing. "
+            "Use app.source_rights_admin to record verified deployment context and activity-specific rights."
+        )
 
 
 def cmd_set_source_url(args) -> None:
