@@ -195,23 +195,42 @@ def _source_counts(db: Session, source: GuidelineSource) -> dict[str, int]:
     return counts
 
 
-def _source_verification_flags(db: Session, source: GuidelineSource) -> tuple[bool, bool]:
+def _source_verification_flags(db: Session, source: GuidelineSource):
+    rights = db.scalar(select(GuidelineSourceRights).where(
+        GuidelineSourceRights.guideline_source_id == source.id
+    ))
+    context = current_deployment_context()
+    activities = (
+        "text_extraction", "full_text_storage", "embedding",
+        "internal_retrieval", "excerpt_display",
+    )
+    activity_clearance = {
+        activity: can_source_activity(source, rights, activity, context)
+        for activity in activities
+    }
     events = db.scalars(select(AuditLog).where(
         AuditLog.resource_type == "guideline_source",
         AuditLog.resource_id == source.id,
-        AuditLog.action.in_(["clinical.source_permission_verified", "clinical.source_url_verified"]),
+        AuditLog.action.in_(["clinical.source_rights_verified", "clinical.source_url_verified"]),
     ).order_by(AuditLog.created_at.desc())).all()
-    permission_ok = any(
-        row.action == "clinical.source_permission_verified"
-        and (row.metadata_json or {}).get("permission_reference") == source.permission_reference
-        for row in events
+    rights_verified = bool(
+        rights
+        and rights.rights_review_status in {"verified_limited", "verified_full"}
+        and rights.verified_deployment_context == context
+        and any(
+            row.action == "clinical.source_rights_verified"
+            and (row.metadata_json or {}).get("license_identifier") == rights.license_identifier
+            and (row.metadata_json or {}).get("rights_review_status") == rights.rights_review_status
+            and (row.metadata_json or {}).get("deployment_context") == rights.verified_deployment_context
+            for row in events
+        )
     )
     url_ok = any(
         row.action == "clinical.source_url_verified"
         and (row.metadata_json or {}).get("source_url") == source.source_url
         for row in events
     )
-    return permission_ok, url_ok
+    return rights_verified, url_ok, rights, activity_clearance, context
 
 
 def cmd_sources(args) -> None:
@@ -220,18 +239,31 @@ def cmd_sources(args) -> None:
         print("SOURCE REVIEW STATUS")
         for source in sources:
             counts = _source_counts(db, source)
-            permission_ok, url_ok = _source_verification_flags(db, source)
+            rights_ok, url_ok, rights, activity_clearance, context = _source_verification_flags(db, source)
+            rights_status = getattr(rights, "rights_review_status", "no_rights_record")
+            verified_context = getattr(rights, "verified_deployment_context", "unknown")
             print(
-                f"\n{source.source_code} | {source.review_status} | reuse={source.reuse_permission_status}"
-                f" | permission_verified={'yes' if permission_ok else 'no'}"
-                f" | source_url_verified={'yes' if url_ok else 'no'}"
-                f" | excerpts={counts.get('total', 0)} (pending={counts.get('pending_review', 0)},"
+                f"\n{source.source_code} | clinical_review={source.review_status} "
+                f"| rights_review={rights_status} | rights_verified={'yes' if rights_ok else 'no'}"
+            )
+            print(
+                f"  deployment_context={context}; verified_context={verified_context}; "
+                f"legacy_reuse_status={source.reuse_permission_status}"
+            )
+            print(
+                "  activity_clearance: "
+                + ", ".join(f"{key}={'yes' if value else 'no'}" for key, value in activity_clearance.items())
+            )
+            print(f"  source_url_verified={'yes' if url_ok else 'no'}")
+            print(
+                f"  excerpts={counts.get('total', 0)} (pending={counts.get('pending_review', 0)},"
                 f" approved={counts.get('approved', 0)}, rejected={counts.get('rejected', 0)})"
             )
             print(f"  Title: {source.title}")
             print(f"  Version: {source.version} | Jurisdiction: {source.jurisdiction}")
             print(f"  URL: {source.source_url or '[missing]'}")
-            print(f"  Permission reference: {source.permission_reference or '[missing]'}")
+            permission_reference = getattr(rights, "permission_reference", None) or source.permission_reference
+            print(f"  Permission reference: {permission_reference or '[missing]'}")
 
 
 def _query_excerpts(db: Session, args) -> list[GuidelineExcerpt]:
@@ -755,7 +787,10 @@ def build_parser() -> argparse.ArgumentParser:
     export.add_argument("--output", default="clinical_evidence_review_queue.html")
     export.add_argument("--open", action="store_true")
 
-    permission = sub.add_parser("set-source-permission", help="Record the actual written reuse permission reference")
+    permission = sub.add_parser(
+        "set-source-permission",
+        help="Record a legacy audit reference only; use source_rights_admin for activity-scoped authorization",
+    )
     permission.add_argument("--reviewer-email", required=True)
     permission.add_argument("--source-code", required=True)
     permission.add_argument("--permission-reference", required=True)
