@@ -24,7 +24,7 @@ from ..core.config import get_settings
 from ..db.models import GuidelineExcerpt, GuidelineSource, RecommendationDefinition
 from ..db.rights_models import GuidelineSourceRights
 from ..diseases_meta import DISEASES
-from .patient_context import ALLOWED_CONTEXT_FIELDS
+from .patient_context import ALLOWED_CONTEXT_FIELDS, MEASUREMENT_CONTEXT_CODES
 from .provenance import attach_reference_metadata
 from .source_rights import can_source_activity, current_deployment_context
 
@@ -145,6 +145,7 @@ def validate_recommendation_rule(rule: Any) -> bool:
         "disease_keys", "risk_levels_any", "patient_conditions",
         "attribution_features_any", "attribution_features_all",
         "attribution_direction", "minimum_abs_attribution",
+        "duplicate_measurements",
     }
     if not isinstance(rule, dict) or not rule or set(rule) - allowed:
         return False
@@ -178,7 +179,57 @@ def validate_recommendation_rule(rule: Any) -> bool:
         threshold = rule.get("minimum_abs_attribution", 0.0)
         if isinstance(threshold, bool) or not isinstance(threshold, (int, float)) or not math.isfinite(float(threshold)) or threshold < 0:
             return False
+
+    duplicate_guards = rule.get("duplicate_measurements", [])
+    if not isinstance(duplicate_guards, list) or len(duplicate_guards) > 25:
+        return False
+    seen_measurements = set()
+    for guard in duplicate_guards:
+        if not isinstance(guard, dict) or set(guard) != {"code", "freshness_days"}:
+            return False
+        code = guard.get("code")
+        freshness_days = guard.get("freshness_days")
+        if (
+            not isinstance(code, str)
+            or code not in MEASUREMENT_CONTEXT_CODES
+            or code in seen_measurements
+            or isinstance(freshness_days, bool)
+            or not isinstance(freshness_days, int)
+            or freshness_days < 1
+            or freshness_days > 3650
+        ):
+            return False
+        seen_measurements.add(code)
     return True
+
+
+def _verified_measurement_blocks_duplicate(rule: dict, patient_context: dict) -> bool:
+    """Fail closed when a clinician-configured measurement freshness guard applies.
+
+    The freshness period is authored on the rule, never inferred by this
+    engine. A verified result with no reliable date (including a future date)
+    suppresses the repeat suggestion because its age cannot be established.
+    """
+    for guard in rule.get("duplicate_measurements", []):
+        code = guard["code"]
+        freshness_days = guard["freshness_days"]
+        has_verified = patient_context.get(f"has_verified_{code}")
+        if has_verified is False:
+            continue
+        if has_verified is not True:
+            return True
+        has_dated = patient_context.get(f"has_dated_verified_{code}")
+        days_since = patient_context.get(f"days_since_latest_verified_{code}")
+        if (
+            has_dated is not True
+            or isinstance(days_since, bool)
+            or not isinstance(days_since, int)
+            or days_since < 0
+        ):
+            return True
+        if days_since <= freshness_days:
+            return True
+    return False
 
 
 def _match_attribution_rule(rule: dict, disease_key: str, risk_level: str, explanation: dict) -> tuple[bool, list[dict]]:
@@ -320,6 +371,7 @@ def generate_evidence_guidance(
     allowed_jurisdictions = {str(country_code or "BD").upper(), "GLOBAL", "INTL"}
     items: list[dict] = []
     any_matching_rule = False
+    duplicate_suppressed = False
     methods: set[str] = set()
 
     for definition in definitions:
@@ -332,6 +384,9 @@ def generate_evidence_guidance(
             continue
         attribution_matches, triggers = _match_attribution_rule(rule, disease_key, risk_level, explanation)
         if not attribution_matches:
+            continue
+        if _verified_measurement_blocks_duplicate(rule, context):
+            duplicate_suppressed = True
             continue
         any_matching_rule = True
 
@@ -398,6 +453,16 @@ def generate_evidence_guidance(
         })
 
     if not any_matching_rule:
+        if duplicate_suppressed:
+            return {
+                "status": "suppressed_recent_verified_measurement",
+                "items": [],
+                "retrieval_method": "none",
+                "message": (
+                    "A verified measurement within the clinician-configured freshness period, "
+                    "or one without a reliable date, prevents a repeat discussion suggestion."
+                ),
+            }
         return {
             "status": "no_rule_match", "items": [], "retrieval_method": "none",
             "message": "No clinician-approved rule passed the available patient-context conditions. No test or referral suggestion is made.",
