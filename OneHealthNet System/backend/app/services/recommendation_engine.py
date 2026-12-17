@@ -455,12 +455,12 @@ def generate_evidence_guidance(
     if not any_matching_rule:
         if duplicate_suppressed:
             return {
-                "status": "suppressed_recent_verified_measurement",
+                "status": "suppressed_by_measurement_guard",
                 "items": [],
                 "retrieval_method": "none",
                 "message": (
-                    "A verified measurement within the clinician-configured freshness period, "
-                    "or one without a reliable date, prevents a repeat discussion suggestion."
+                    "The clinician-configured duplicate guard found a recent or undated verified measurement, "
+                    "or could not establish its age reliably. No repeat discussion suggestion is shown."
                 ),
             }
         return {
