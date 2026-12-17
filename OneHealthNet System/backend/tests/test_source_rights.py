@@ -23,6 +23,7 @@ def make_rights(**overrides):
         "rights_basis": "creative_commons",
         "license_identifier": "CC BY-NC-SA 3.0 IGO",
         "rights_review_status": "verified_limited",
+        "verified_deployment_context": "noncommercial_public_benefit",
         "third_party_material_status": "reviewed_no_exclusions",
         "activity_permissions_json": {
             "local_pdf_storage": "allowed", "text_extraction": "allowed", "ocr": "allowed",
@@ -98,6 +99,28 @@ class SourceRightsTests(unittest.TestCase):
     def test_unknown_activity_fails_closed(self):
         decision = evaluate_source_activity(make_source(), make_rights(), "download_everything")
         self.assertFalse(decision.allowed)
+
+
+    def test_verified_deployment_context_must_match_current_context(self):
+        source = make_source()
+        rights = make_rights(verified_deployment_context="noncommercial_public_benefit")
+        self.assertTrue(can_source_activity(source, rights, "internal_retrieval", "noncommercial_public_benefit"))
+        self.assertFalse(can_source_activity(source, rights, "internal_retrieval", "commercial"))
+        self.assertFalse(can_source_activity(source, rights, "internal_retrieval", "paid_b2g"))
+
+    def test_unknown_current_deployment_context_denies_content_activity(self):
+        source = make_source()
+        rights = make_rights(verified_deployment_context="unknown")
+        self.assertFalse(can_source_activity(source, rights, "text_extraction", "unknown"))
+        self.assertTrue(can_source_activity(source, rights, "metadata_inventory", "unknown"))
+
+    def test_legacy_rights_do_not_inherit_unknown_context(self):
+        source = make_source(
+            review_status="approved",
+            reuse_permission_status="authorized",
+            permission_reference="LICENCE-REFERENCE-2026",
+        )
+        self.assertFalse(can_source_activity(source, None, "internal_retrieval", "unknown"))
 
 
 if __name__ == "__main__":
