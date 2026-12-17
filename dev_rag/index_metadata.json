@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "development_only": true,
+  "patient_visible": false,
+  "built_from": {
+    "database_snapshot": true,
+    "manifest_dir": "C:\\Mir\\OneHealthNet\\OneHealthNet System\\backend\\clinical_knowledge\\stage3\\manifests",
+    "pdf_folder": "C:\\Users\\MiR\\Downloads\\OneHealth Resources"
+  },
+  "document_count": 9658,
+  "document_counts_by_origin": {
+    "local_pdf": 3486,
+    "local_database_staging": 6172
+  },
+  "document_counts_by_review_status": {
+    "pending_review": 9658
+  },
+  "rule_count": 5,
+  "rule_counts_by_status": {
+    "draft": 5
+  },
+  "embedding_enabled": true,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "embedding_error_or_note": null,
+  "database_summary": {
+    "database_read": true,
+    "source_count": 11,
+    "excerpt_count": 6172,
+    "rule_count": 5,
+    "rights_records": 3,
+    "database_tables_written": false
+  },
+  "manifest_summary": {
+    "manifest_files_seen": 7,
+    "manifest_files_used": 7,
+    "manifest_excerpts_loaded": 3298,
+    "manifest_files_skipped": 0
+  },
+  "pdf_summary": {
+    "pdf_files_seen": 47,
+    "pdf_files_read": 47,
+    "pdf_pages_seen": 1057,
+    "pdf_pages_with_text": 1006,
+    "pdf_pages_without_text": 51,
+    "pdf_excerpts_created": 3493,
+    "pdf_errors": []
+  },
+  "rights_and_review_policy": "This isolated development index intentionally includes pending content for internal evaluation. It does not alter source rights, clinical review, excerpt review or rule approval. It is not connected to patient-facing APIs.",
+  "corpus_sha256": "adafb992c48e13b47a409a9218d8a647ca7638459e1aad2a3c91981501522a28"
+}
