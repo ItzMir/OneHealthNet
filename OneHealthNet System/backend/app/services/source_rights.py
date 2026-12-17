@@ -100,8 +100,11 @@ def _legacy_approved(source: Any, activity: str, context: str) -> RightsDecision
         return None
     if activity in {"commercial_use", "paid_b2g", "full_document_redistribution", "public_distribution"}:
         return RightsDecision(False, activity, "Legacy rights records do not establish this activity.")
-    if context not in {"noncommercial_public_benefit", "unknown"}:
-        return RightsDecision(False, activity, "Legacy rights records do not establish commercial deployment rights.")
+    if context != "noncommercial_public_benefit":
+        return RightsDecision(
+            False, activity,
+            "Legacy rights records are usable only in an explicitly configured non-commercial public-benefit deployment.",
+        )
     return RightsDecision(True, activity, "Allowed by the pre-existing approved legacy source-rights record.")
 
 
@@ -130,6 +133,15 @@ def evaluate_source_activity(
     status = getattr(rights, "rights_review_status", "pending_verification")
     if status not in VERIFIED_STATES:
         return RightsDecision(False, activity, f"Source-rights status is {status}; content activity is not cleared.")
+
+    if context == "unknown":
+        return RightsDecision(False, activity, "The current deployment context is unknown; content activity is not cleared.")
+    verified_context = getattr(rights, "verified_deployment_context", "unknown")
+    if verified_context != context:
+        return RightsDecision(
+            False, activity,
+            f"Rights were verified for deployment context '{verified_context}', not the current context '{context}'.",
+        )
 
     basis = getattr(rights, "rights_basis", "unknown")
     license_id = normalize_license_identifier(getattr(rights, "license_identifier", None))
