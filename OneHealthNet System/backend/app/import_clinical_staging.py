@@ -2,10 +2,10 @@
 
 - Downloads the seven staging manifests from the confirmed public GitHub folder.
 - Verifies each manifest against the PDF SHA-256 from the user's extraction report.
-- Creates/upserts GuidelineSource records with review_status=pending_review.
-  Rights status is copied from the owner's attestation in the registry; the exact
-  written permission reference is still missing from this package and source
-  approval must remain a separate explicit review step.
+- Requires each source to be registered in the existing rights registry first.
+- Requires verified text_extraction and full_text_storage activities for the
+  current deployment context before writing excerpt content.
+- Does not copy a legacy permission claim from the staging registry.
 - Imports excerpts and page-level GuidelineExcerptReference records as pending_review.
 - Creates clinician-review-only RecommendationDefinition drafts linked to exact
   excerpt records. No source, excerpt, or rule is approved and no embeddings are run.
@@ -34,6 +34,8 @@ from .db.models import (
     RecommendationDefinition,
 )
 from .db.session import SessionLocal
+from .db.rights_models import GuidelineSourceRights
+from .services.source_rights import can_source_activity, current_deployment_context
 from .services.recommendation_engine import _ALLOWED_CATEGORIES, validate_recommendation_rule
 
 GITHUB_RAW_BASE = (
@@ -173,40 +175,47 @@ def main() -> None:
             created_reference_count = 0
             existing_reference_count = 0
 
+            deployment_context = current_deployment_context()
             for code, manifest in manifests.items():
                 meta = source_meta[code]
                 source = db.scalar(select(GuidelineSource).where(GuidelineSource.source_code == code))
                 if source is None:
-                    source = GuidelineSource(
-                        source_code=code,
-                        title=str(meta["title"])[:300],
-                        issuing_organization=str(meta["issuing_organization"])[:180],
-                        version=str(meta["version"])[:80],
-                        jurisdiction=str(meta["jurisdiction"])[:80],
-                        source_url=str(meta["source_url"])[:1000],
-                        license_note=str(meta["license_note"])[:500],
-                        reuse_permission_status=str(meta["reuse_permission_status"]),
-                        permission_reference=str(meta.get("permission_reference") or "")[:500] or None,
-                        review_status="pending_review",
+                    raise RuntimeError(
+                        f"Source {code} is not registered. Register and verify its rights scope with "
+                        "app.source_rights_admin before importing clinical text."
                     )
-                    db.add(source)
-                    db.flush()
-                    created_source_count += 1
-                else:
-                    if source.review_status == "approved":
+                if source.review_status == "approved":
+                    raise RuntimeError(
+                        f"Source {code} is already clinically approved. Do not mutate approved provenance; "
+                        "create a reviewed source version."
+                    )
+
+                # The source registry is bibliographic metadata only. It cannot
+                # grant rights or overwrite a separately reviewed source record.
+                for field, value in (
+                    ("title", meta["title"]),
+                    ("issuing_organization", meta["issuing_organization"]),
+                    ("version", meta["version"]),
+                    ("jurisdiction", meta["jurisdiction"]),
+                    ("source_url", meta["source_url"]),
+                    ("license_note", meta["license_note"]),
+                ):
+                    if str(getattr(source, field) or "") != str(value or ""):
                         raise RuntimeError(
-                            f"Source {code} is already approved. Do not mutate approved provenance; create a new source version."
+                            f"Registered source {code} has a different {field}. Reconcile the source record "
+                            "or register a new source version; this staging importer will not overwrite it."
                         )
-                    # Update metadata only on a non-approved source. Never turn a pending/unknown right into authorized.
-                    source.title = str(meta["title"])[:300]
-                    source.issuing_organization = str(meta["issuing_organization"])[:180]
-                    source.version = str(meta["version"])[:80]
-                    source.jurisdiction = str(meta["jurisdiction"])[:80]
-                    source.source_url = str(meta["source_url"])[:1000]
-                    source.license_note = str(meta["license_note"])[:500]
-                    source.reuse_permission_status = str(meta["reuse_permission_status"])
-                    source.permission_reference = str(meta.get("permission_reference") or "")[:500] or None
-                    source.review_status = "pending_review"
+
+                rights = db.scalar(select(GuidelineSourceRights).where(
+                    GuidelineSourceRights.guideline_source_id == source.id
+                ))
+                for activity in ("text_extraction", "full_text_storage"):
+                    if not can_source_activity(source, rights, activity, deployment_context):
+                        raise RuntimeError(
+                            f"Source {code} is not rights-cleared for {activity} in deployment context "
+                            f"'{deployment_context}'. No staging excerpts were written."
+                        )
+
                 source_rows[code] = source
 
                 rows = manifest.get("excerpts") or []
@@ -270,7 +279,8 @@ def main() -> None:
                     "source_id": source.id,
                     "title": source.title,
                     "review_status": source.review_status,
-                    "reuse_permission_status": source.reuse_permission_status,
+                    "rights_review_status": getattr(rights, "rights_review_status", "no_rights_record"),
+                    "verified_deployment_context": getattr(rights, "verified_deployment_context", "unknown"),
                     "manifest_entries": len(rows),
                     "new_excerpts": new_for_source,
                     "reused_excerpts": reused_for_source,
@@ -367,10 +377,10 @@ def main() -> None:
         "embeddings_created": False,
         "patient_visible_content_enabled": False,
         "note": (
-            "No approvals were performed. Source reuse_permission_status is copied from the owner's B2G permission attestation, "
-            "but the exact source-specific written permission reference is not included in this package. All source records remain "
-            "pending_review; all new excerpts remain pending_review; all recommendation rules remain draft. Attach and review the "
-            "actual permission record before source approval. No embeddings were created and no patient-visible guidance was enabled."
+            "Source registration and verified source-rights records were required before importing excerpt text. "
+            "The importer checked text_extraction and full_text_storage for the configured deployment context. "
+            "No approvals were performed; all new excerpts remain pending_review and all recommendation rules remain draft. "
+            "No embeddings were created and no patient-visible guidance was enabled."
         ),
     }
     (output_dir / "STAGE3_IMPORT_REPORT.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
