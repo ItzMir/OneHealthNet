@@ -1,0 +1,3 @@
+# Only needed for the MedlinePlus medical-test catalogue downloader.
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5

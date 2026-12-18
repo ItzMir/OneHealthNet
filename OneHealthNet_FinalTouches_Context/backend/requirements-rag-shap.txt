@@ -1,0 +1,4 @@
+# Optional additions for multilingual dense retrieval and SHAP expected gradients.
+# Install in the backend venv when ready: pip install -r requirements-rag-shap.txt
+sentence-transformers>=3.4,<6
+shap>=0.48,<1
