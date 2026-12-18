@@ -1,0 +1,4 @@
+# Optional packages for the LOCAL DEVELOPMENT-ONLY RAG corpus builder.
+# Install inside the existing backend virtual environment.
+-r requirements-pdf-ingestion.txt
+sentence-transformers>=3.4,<6

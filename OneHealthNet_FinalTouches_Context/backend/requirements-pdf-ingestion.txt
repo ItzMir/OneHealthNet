@@ -1,0 +1,3 @@
+# PDF text extraction for the local clinical guideline ingestion workflow.
+# This does not perform OCR.
+pdfplumber>=0.11,<1
