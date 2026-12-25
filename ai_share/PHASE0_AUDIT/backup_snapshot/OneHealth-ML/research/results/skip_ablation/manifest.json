@@ -1,0 +1,41 @@
+{
+  "experiment": "strict_vs_skip_pattern_positive_control",
+  "estimator": "sklearn.ensemble.HistGradientBoostingClassifier",
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "folds": [
+    4,
+    6
+  ],
+  "max_iter": 200,
+  "phase2_rows": 18425,
+  "feature_count": 104,
+  "disease_order": [
+    "D_DIABETES",
+    "D_HYPERTENSION",
+    "D_CKD",
+    "D_DYSLIPIDEMIA",
+    "D_CVD",
+    "D_METABOLIC_SYNDROME",
+    "D_LIVER_DISEASE"
+  ],
+  "schema_hash": "d1b6e723baa8d0c5",
+  "strict_policy": "policy_strict.json",
+  "positive_control_policy": "policy_skipleak.json",
+  "unmasked_positive_control_features": [
+    "DID040",
+    "DIQ080",
+    "DIQ160"
+  ],
+  "master_csv": "C:\\Mir\\OneHealth-ML (2)\\OneHealth-ML\\data\\processed\\labeled_master_all_cycles.csv",
+  "master_rows": 18425,
+  "matched_participants": 18425,
+  "bmi_stratification_threshold": 25,
+  "bmi_source": "BMXBMI from aligned master CSV; not model input for liver stratification",
+  "preprocessing": "Existing fold_data.load_fold; train-fold-only imputer/scaler",
+  "training": "Separate disease-specific classifier; labelled training rows only; balanced sample weights",
+  "run_count": 28,
+  "result_file": "C:\\Mir\\OneHealth-ML (2)\\OneHealth-ML\\research\\results\\skip_ablation\\skip_ablation.csv",
+  "liver_stratum_file": "C:\\Mir\\OneHealth-ML (2)\\OneHealth-ML\\research\\results\\skip_ablation\\liver_bmi_stratum.csv",
+  "note": "Diagnostic positive-control ablation. HistGradientBoosting is not a substitute for the planned matched XGBoost/LightGBM/CatBoost benchmarks."
+}

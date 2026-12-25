@@ -1,0 +1,15 @@
+evidence_id,short_label,full_citation,citation_type,url
+ADA2024,ADA 2024 Standards,American Diabetes Association Professional Practice Committee. Standards of Medical Care in Diabetes-2024. Diabetes Care 47(S1); 2024.,guideline,https://diabetesjournals.org/care/issue/47/Supplement_1
+ACCAHA2017,2017 ACC/AHA HTN,Whelton PK et al. 2017 ACC/AHA Guideline for High Blood Pressure in Adults. JACC 71(19):e127-e248; 2018.,guideline,https://www.jacc.org/doi/10.1016/j.jacc.2017.11.006
+KDIGO2024,KDIGO 2024 CKD,KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD. Kidney Int 105(4S); 2024.,guideline,https://kdigo.org/guidelines/ckd-evaluation-and-management/
+NCEP2001,NCEP ATP III,Executive Summary of the Third Report of the NCEP ATP III. JAMA 285(19):2486-2497; 2001.,guideline,https://jamanetwork.com/journals/jama/fullarticle/193774
+AASLD2018,AASLD 2018 NAFLD,Chalasani N et al. The diagnosis and management of NAFLD: AASLD Practice Guidance. Hepatology 67(1):328-357; 2018.,guideline,https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.29367
+IDF2009,IDF/NCEP harmonized 2009,Harmonizing the metabolic syndrome - joint interim statement. Circulation 120(16):1640-1645; 2009.,consensus,https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.109.192644
+Framingham,Framingham Risk Score,Wilson PWF et al. Prediction of coronary heart disease using risk factor categories. Circulation 97(18):1837-1847; 1998.,cohort,https://www.ahajournals.org/doi/10.1161/01.CIR.97.18.1837
+CKDEPI2021,CKD-EPI 2021 race-free,Inker LA et al. New creatinine- and cystatin C-based equations to estimate GFR without race. NEJM 385:1737-1749; 2021.,equation,https://www.nejm.org/doi/full/10.1056/NEJMoa2102953
+Harrison,Harrison's Principles,Loscalzo J et al. Harrison's Principles of Internal Medicine; 21st ed. McGraw-Hill; 2022.,textbook,https://accessmedicine.mhmedical.com/book.aspx?bookid=3095
+Williams,Williams Textbook of Endocrinology,Melmed S et al. Williams Textbook of Endocrinology; 14th ed. Elsevier; 2019.,textbook,https://www.elsevier.com/books/williams-textbook-of-endocrinology/melmed/978-0-323-55596-8
+Grundy2005,Grundy metabolic syndrome,Grundy SM et al. Diagnosis and management of the metabolic syndrome - AHA/NHLBI scientific statement. Circulation 112(17):2735-2752; 2005.,consensus,https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.105.169404
+Ridker2003,Ridker hs-CRP,Ridker PM et al. Comparison of C-reactive protein and LDL cholesterol in prediction of first cardiovascular events. NEJM 348:1055-1065; 2003.,cohort,https://www.nejm.org/doi/full/10.1056/NEJMoa021993
+CDC_NHANES,NHANES Documentation,National Center for Health Statistics. NHANES Data Documentation Codebooks and Frequencies. CDC; cycles 2005-2018 and 2021-2023.,documentation,https://wwwn.cdc.gov/nchs/nhanes/
+WHO_CVD,WHO CVD Prevention,World Health Organization. Prevention of Cardiovascular Disease - Guidelines for assessment and management of cardiovascular risk. WHO; 2007.,guideline,https://www.who.int/publications/i/item/9789241547178

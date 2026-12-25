@@ -1,0 +1,14 @@
+﻿# npm audit report
+
+axios  1.0.0 - 1.21.1
+Severity: high
+axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup - https://github.com/advisories/GHSA-6746-99mh-37fc
+Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL - https://github.com/advisories/GHSA-26pv-57r2-4g6r
+fix available via `npm audit fix`
+node_modules/axios
+
+1 high severity vulnerability
+
+To address all issues, run:
+  npm audit fix
+

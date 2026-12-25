@@ -1,0 +1,6 @@
+{
+    "status":  "ok",
+    "model":  "OneHealth-Net v3",
+    "ensemble":  "4-seed mean (42, 123, 456, 789)",
+    "features":  104
+}

@@ -1,0 +1,31 @@
+process_id,process_label,process_type,primary_biological_system,evidence_ids,notes
+BP_GLUCOSE_REGULATION,Glucose homeostasis,biological_process,metabolic,ADA2024;NCEP2001;Williams,Central to diabetes and metabolic syndrome
+BP_INSULIN_SENSITIVITY,Insulin signaling and sensitivity,biological_process,metabolic,ADA2024;Williams;Grundy2005,Upstream of glucose dysregulation and MetS
+BP_LIPID_METABOLISM,Lipid metabolism and transport,biological_process,metabolic,NCEP2001;Grundy2005;Williams,Central to dyslipidemia and MetS
+BP_ADIPOSITY,Adipose tissue regulation,biological_process,metabolic,NCEP2001;Grundy2005;WHO_CVD,Body fat distribution drives multiple branches
+BP_URIC_ACID_METABOLISM,Uric acid metabolism,biological_process,metabolic,Harrison,Associated with gout HTN CKD and MetS
+BP_HEPATIC_FUNCTION,Hepatic function and injury,biological_process,hepatic,AASLD2018;Harrison,Reflected by ALT/AST/GGT/bilirubin
+BP_BP_REGULATION,Blood pressure regulation,biological_process,cardiovascular,ACCAHA2017;WHO_CVD,BP homeostasis
+BP_CARDIAC_FUNCTION,Cardiac pump and structure,biological_process,cardiovascular,ACCAHA2017;Framingham,Heart failure and structural disease
+BP_VASCULAR_ENDOTHELIAL_FUNCTION,Vascular and endothelial function,biological_process,cardiovascular,WHO_CVD;Framingham,Central to HTN and CVD
+BP_BP_ELECTROLYTE_BALANCE,Blood-pressure electrolyte balance,biological_process,cardiovascular,ACCAHA2017;Harrison,Deliberately isolated from the glucose branch as leakage safeguard
+BP_RENAL_FILTRATION,Glomerular filtration,biological_process,renal,KDIGO2024;CKDEPI2021,Central to CKD staging
+BP_RENAL_TUBULAR_FUNCTION,Tubular and barrier function,biological_process,renal,KDIGO2024;Harrison,Albuminuria and stone disease
+BP_ACID_BASE_BALANCE,Acid-base balance,biological_process,renal,KDIGO2024;Harrison,Bicarbonate reflects metabolic acidosis in CKD
+BP_SYSTEMIC_INFLAMMATION,Systemic inflammation,biological_process,inflammatory,Ridker2003;Harrison,hs-CRP / WBC / LDH
+BP_IMMUNE_RESPONSE,Leukocyte and immune activity,biological_process,inflammatory,Harrison,Lymphocyte and neutrophil percentages
+BP_HEMATOPOIESIS,Blood cell production,biological_process,hematologic,Harrison,Hemoglobin / platelet / RDW
+BP_IRON_METABOLISM,Iron metabolism,biological_process,hematologic,Harrison,Anemia workup
+BP_PROTEIN_SYNTHESIS,Hepatic protein synthesis,biological_process,hepatic,Harrison;AASLD2018,Albumin / globulin / total protein
+BP_MUSCLE_METABOLISM,Skeletal muscle metabolism,biological_process,musculoskeletal,Harrison,Creatine kinase
+BP_MINERAL_BONE_METABOLISM,Mineral and bone metabolism,biological_process,musculoskeletal,KDIGO2024;Harrison,Calcium / phosphorus; CKD-MBD axis
+BP_ATHEROSCLEROSIS,Atherosclerotic plaque burden,biological_process,cardiovascular,WHO_CVD;Framingham,Central to CVD and stroke
+BP_MYOCARDIAL_ISCHEMIA,Myocardial ischemia,biological_process,cardiovascular,ACCAHA2017;WHO_CVD,CHD / angina / MI history
+EXP_TOBACCO_EXPOSURE,Tobacco exposure,exposure_factor,exposure,WHO_CVD;Framingham;Harrison,Smoking and alternative tobacco
+EXP_ALCOHOL_EXPOSURE,Alcohol exposure,exposure_factor,exposure,Harrison;AASLD2018;WHO_CVD,Liver BP and CV effects
+EXP_DIETARY_PATTERN,Dietary pattern,exposure_factor,exposure,NCEP2001;Grundy2005;WHO_CVD,Diet quality and fast-food exposure
+EXP_PHYSICAL_ACTIVITY,Physical activity,exposure_factor,exposure,WHO_CVD;Grundy2005,Protective on metabolic and CV risk
+EXP_SEDENTARY_BEHAVIOR,Sedentary behavior,exposure_factor,exposure,WHO_CVD;Grundy2005,Independent cardiometabolic risk
+SOC_SOCIOECONOMIC_STATUS,Socioeconomic status,socioeconomic_factor,exposure,WHO_CVD;Framingham,Poverty / income / education
+SOC_SOCIAL_CONTEXT,Social and demographic context,socioeconomic_factor,exposure,WHO_CVD;CDC_NHANES,Marital / household / race / birth / acculturation
+ENV_EXAMINATION_SEASON,Examination season,environmental_factor,environmental,CDC_NHANES,Biomarker confounding variable

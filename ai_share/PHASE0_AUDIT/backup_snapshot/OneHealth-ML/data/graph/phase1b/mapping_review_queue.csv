@@ -1,0 +1,92 @@
+nhanes_variable,feature_id,clinical_concept_id,clinical_concept_label,evidence_status,loinc_code,snomed_code,issues
+RIDRETH3,DEM-004,C_RACE_ETHNICITY,Race and Hispanic origin,needs_review,to_be_assigned,to_be_assigned,needs_review_status; loinc_missing; snomed_missing
+INDFMPIR,DEM-005,C_POVERTY_INCOME_RATIO,Ratio of family income to poverty threshold,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DMDEDUC2,DEM-006,C_EDUCATION_LEVEL,Highest education level completed,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DMDMARTL,DEM-007,C_MARITAL_STATUS,Current marital status,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DMDBORN4,DEM-008,C_BIRTH_COUNTRY,Country of birth,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DMDYRSUS,DEM-009,C_YEARS_IN_US,Length of time in the United States,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+INDHHIN2,DEM-010,C_HOUSEHOLD_INCOME,Annual household income category,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DMDHHSIZ,DEM-011,C_HOUSEHOLD_SIZE,Household size,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+RIDEXMON,DEM-017,C_EXAM_SEASON,Examination season,needs_review,to_be_assigned,to_be_assigned,needs_review_status; loinc_missing; snomed_missing
+BMXARMC,BMX-007,C_ARM_CIRCUMFERENCE,Mid-upper arm circumference,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+BMXARML,BMX-008,C_UPPER_ARM_LENGTH,Upper arm length,needs_review,to_be_assigned,to_be_assigned,needs_review_status; loinc_missing; snomed_missing
+BMXHIP,BMX-006,C_HIP_CIRCUMFERENCE,Hip circumference,literature_supported,8282-6,to_be_assigned,snomed_missing
+BMXHT,BMX-003,C_HEIGHT,Standing height,guideline_aligned,8302-2,to_be_assigned,snomed_missing
+BMXLEG,BMX-009,C_UPPER_LEG_LENGTH,Upper leg length,needs_review,to_be_assigned,to_be_assigned,needs_review_status; loinc_missing; snomed_missing
+BMXWAIST,BMX-005,C_WAIST_CIRCUMFERENCE,Waist circumference,guideline_aligned,8280-0,to_be_assigned,snomed_missing
+BMXWT,BMX-002,C_BODY_WEIGHT,Body weight,guideline_aligned,29463-7,to_be_assigned,snomed_missing
+BPXPLS,BPX-010,C_RESTING_PULSE_RATE,Resting pulse rate,literature_supported,8867-4,to_be_assigned,snomed_missing
+BPXPULS,BPX-011,C_PULSE_REGULARITY,Pulse regularity,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+LBDHDD,HDL-002,C_HDL_CHOLESTEROL,HDL cholesterol (direct),guideline_aligned,2085-9,to_be_assigned,snomed_missing
+LBXGLU,GLU-002,C_FASTING_GLUCOSE,Fasting plasma glucose,guideline_aligned,1558-6,to_be_assigned,snomed_missing
+LBXHGB,CBC-003,C_HEMOGLOBIN,Hemoglobin,literature_supported,718-7,to_be_assigned,snomed_missing
+LBXHSCRP,HSCRP-002,C_HSCRP,High-sensitivity C-reactive protein,literature_supported,1988-5,to_be_assigned,snomed_missing
+LBXIN,INS-002,C_FASTING_INSULIN,Fasting serum insulin,guideline_aligned,20448-7,to_be_assigned,snomed_missing
+LBXLYPCT,CBC-006,C_LYMPHOCYTE_PCT,Lymphocyte percentage of WBC,literature_supported,736-9,to_be_assigned,snomed_missing
+LBXNEPCT,CBC-007,C_NEUTROPHIL_PCT,Neutrophil percentage of WBC,literature_supported,770-8,to_be_assigned,snomed_missing
+LBXPLTSI,CBC-005,C_PLATELET_COUNT,Platelet count,literature_supported,777-3,to_be_assigned,snomed_missing
+LBXRDW,CBC-004,C_RDW,Red cell distribution width,literature_supported,788-0,to_be_assigned,snomed_missing
+LBXSAL,BIO-004,C_SERUM_ALBUMIN,Serum albumin,guideline_aligned,1751-7,to_be_assigned,snomed_missing
+LBXSAPSI,BIO-011,C_ALP,Alkaline phosphatase,literature_supported,6768-6,to_be_assigned,snomed_missing
+LBXSASSI,BIO-013,C_AST,Aspartate aminotransferase,guideline_aligned,1920-8,to_be_assigned,snomed_missing
+LBXSATSI,BIO-012,C_ALT,Alanine aminotransferase,guideline_aligned,1742-6,to_be_assigned,snomed_missing
+LBXSBU,BIO-003,C_BUN,Blood urea nitrogen,guideline_aligned,3094-0,to_be_assigned,snomed_missing
+LBXSC3SI,BIO-016,C_BICARBONATE,Serum bicarbonate,literature_supported,1963-8,to_be_assigned,snomed_missing
+LBXSCA,BIO-006,C_SERUM_CALCIUM,Serum total calcium,literature_supported,17861-6,to_be_assigned,snomed_missing
+LBXSCK,BIO-020,C_CREATINE_KINASE,Creatine kinase,literature_supported,2157-6,to_be_assigned,snomed_missing
+LBXSCLSI,BIO-009,C_SERUM_CHLORIDE,Serum chloride,literature_supported,2075-0,to_be_assigned,snomed_missing
+LBXSGB,BIO-019,C_GLOBULIN,Serum globulin,literature_supported,2336-6,to_be_assigned,snomed_missing
+LBXSGTSI,BIO-014,C_GGT,Gamma-glutamyl transferase,guideline_aligned,2324-2,to_be_assigned,snomed_missing
+LBXSIR,BIO-018,C_SERUM_IRON,Serum iron,literature_supported,2498-4,to_be_assigned,snomed_missing
+LBXSKSI,BIO-008,C_SERUM_POTASSIUM,Serum potassium,guideline_aligned,2823-3,to_be_assigned,snomed_missing
+LBXSLDSI,BIO-021,C_LDH,Lactate dehydrogenase,literature_supported,2532-0,to_be_assigned,snomed_missing
+LBXSNASI,BIO-007,C_SERUM_SODIUM,Serum sodium,guideline_aligned,2951-2,to_be_assigned,snomed_missing
+LBXSOSSI,BIO-022,C_SERUM_OSMOLALITY,Serum osmolality,guideline_aligned,2692-2,to_be_assigned,snomed_missing
+LBXSPH,BIO-015,C_SERUM_PHOSPHORUS,Serum phosphorus,literature_supported,2777-1,to_be_assigned,snomed_missing
+LBXSTB,BIO-010,C_TOTAL_BILIRUBIN,Total bilirubin,literature_supported,1975-2,to_be_assigned,snomed_missing
+LBXSTP,BIO-005,C_TOTAL_PROTEIN,Total protein,literature_supported,2885-2,to_be_assigned,snomed_missing
+LBXSUA,BIO-017,C_URIC_ACID,Serum uric acid,literature_supported,3084-1,to_be_assigned,snomed_missing
+LBXTC,TCHOL-002,C_TOTAL_CHOLESTEROL,Total cholesterol,guideline_aligned,2093-3,to_be_assigned,snomed_missing
+LBXTR,TRIG-002,C_TRIGLYCERIDES,Serum triglycerides,guideline_aligned,2571-8,to_be_assigned,snomed_missing
+LBXWBCSI,CBC-002,C_WBC_COUNT,White blood cell count,literature_supported,6690-2,to_be_assigned,snomed_missing
+URDACT,ALB_CR-002,C_URINE_ACR,Urine albumin-to-creatinine ratio,guideline_aligned,9318-7,to_be_assigned,snomed_missing
+ALQ111,ALQ-002,C_ALCOHOL_EVER,Ever had at least one alcoholic drink,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+ALQ121,ALQ-003,C_ALCOHOL_FREQUENCY,Alcohol drinking frequency past 12 months,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+ALQ130,ALQ-004,C_ALCOHOL_DRINKS_PER_DAY,Average drinks per drinking day,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+ALQ142,ALQ-005,C_ALCOHOL_BINGE_FREQUENCY,Binge drinking frequency past 12 months,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+ALQ151,ALQ-006,C_ALCOHOL_LIFETIME_HEAVY,Lifetime heavy drinking history,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBD895,DBQ-004,C_DIET_MEALS_AWAY,Meals away from home past 7 days,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBD900,DBQ-005,C_DIET_FAST_FOOD,Fast food or pizza meals past 7 days,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBD905,DBQ-006,C_DIET_READY_TO_EAT,Ready-to-eat foods past 30 days,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBD910,DBQ-007,C_DIET_FROZEN_MEALS,Frozen meals or pizza past 30 days,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBQ197,DBQ-003,C_DIET_MILK_FREQUENCY,Milk consumption frequency past 30 days,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DBQ700,DBQ-002,C_DIET_SELF_RATED_QUALITY,Self-rated overall diet quality,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DID040,DIQ-004,C_DIABETES_DIAGNOSIS_AGE,Age at first diabetes diagnosis,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DIQ080,DIQ-005,C_DIABETES_RETINOPATHY_HISTORY,Diabetic retinopathy history,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+DIQ160,DIQ-003,C_PREDIABETES_AWARENESS,Prediabetes awareness history,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+HSD010,HSQ-002,C_SELF_RATED_HEALTH,Self-rated overall health status,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+KIQ022,KIQ-002,C_WEAK_KIDNEYS_HISTORY,Ever told had weak or failing kidneys,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+KIQ025,KIQ-003,C_DIALYSIS_12M,Received dialysis in past 12 months,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+KIQ026,KIQ-004,C_KIDNEY_STONES_HISTORY,History of kidney stones,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160B,MCQ-002,C_CHF_HISTORY,Congestive heart failure history,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160C,MCQ-003,C_CHD_HISTORY,Coronary heart disease history,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160D,MCQ-004,C_ANGINA_HISTORY,Angina pectoris history,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160E,MCQ-005,C_MI_HISTORY,Myocardial infarction history,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160F,MCQ-006,C_STROKE_HISTORY,Stroke history,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ160L,MCQ-007,C_LIVER_CONDITION_HISTORY,Ever diagnosed with any liver condition,needs_review,to_be_assigned,to_be_assigned,needs_review_status; loinc_missing; snomed_missing
+MCQ300A,MCQ-009,C_FAMILY_HISTORY_PREMATURE_MI,Family history of premature MI or angina,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+MCQ300C,MCQ-008,C_FAMILY_HISTORY_DIABETES,Family history of diabetes,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAD680,PAQ-007,C_SEDENTARY_TIME,Daily sedentary time,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAQ605,PAQ-002,C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,Vigorous work activity,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAQ620,PAQ-003,C_PHYSICAL_ACTIVITY_MODERATE_WORK,Moderate work activity,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAQ635,PAQ-004,C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,Active transport by walking or bicycle,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAQ650,PAQ-005,C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,Vigorous recreational activity,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+PAQ665,PAQ-006,C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,Moderate recreational activity,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMD030,SMQ-003,C_SMOKING_ONSET_AGE,Age started smoking regularly,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMD057,SMQ-006,C_SMOKING_INTENSITY_FORMER,Cigarettes per day at quitting (former smokers),literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMD650,SMQ-005,C_SMOKING_INTENSITY_CURRENT,Cigarettes per day (current smokers),literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMQ020,SMQ-002,C_SMOKING_EVER,Ever smoked 100 or more cigarettes,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMQ040,SMQ-004,C_SMOKING_CURRENT_STATUS,Current cigarette smoking frequency,guideline_aligned,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMQ890,SMQ-007,C_TOBACCO_CIGAR_EVER,Ever smoked a cigar,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMQ900,SMQ-008,C_TOBACCO_ECIG_EVER,Ever used an e-cigarette,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing
+SMQ910,SMQ-009,C_TOBACCO_SMOKELESS_EVER,Ever used smokeless tobacco,literature_supported,to_be_assigned,to_be_assigned,loinc_missing; snomed_missing

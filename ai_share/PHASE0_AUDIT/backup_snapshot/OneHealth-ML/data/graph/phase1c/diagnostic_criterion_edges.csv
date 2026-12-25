@@ -1,0 +1,27 @@
+source_id,relation,target_id,criterion_type,evidence_ids,notes,review_status,graph_layer
+C_HBA1C,diagnostic_criterion_for,D_DIABETES,primary_criterion,ADA2024,HbA1c >= 6.5 percent,draft,provenance
+C_FASTING_GLUCOSE,diagnostic_criterion_for,D_DIABETES,primary_criterion,ADA2024,FPG >= 126 mg/dL,draft,provenance
+C_SYSTOLIC_BP,diagnostic_criterion_for,D_HYPERTENSION,primary_criterion,ACCAHA2017,Mean SBP >= 130 mmHg,draft,provenance
+C_DIASTOLIC_BP,diagnostic_criterion_for,D_HYPERTENSION,primary_criterion,ACCAHA2017,Mean DBP >= 80 mmHg,draft,provenance
+C_SERUM_CREATININE,diagnostic_criterion_for,D_CKD,primary_criterion,KDIGO2024,eGFR < 60 derived from creatinine,draft,provenance
+C_URINE_ACR,diagnostic_criterion_for,D_CKD,primary_criterion,KDIGO2024,UACR >= 30 mg/g,draft,provenance
+C_WEAK_KIDNEYS_HISTORY,diagnostic_criterion_for,D_CKD,self_report_criterion,KDIGO2024,KIQ022 = 1,draft,provenance
+C_DIALYSIS_12M,diagnostic_criterion_for,D_CKD,self_report_criterion,KDIGO2024,KIQ025 = 1,draft,provenance
+C_TOTAL_CHOLESTEROL,diagnostic_criterion_for,D_DYSLIPIDEMIA,primary_criterion,NCEP2001,TC >= 200 mg/dL,draft,provenance
+C_HDL_CHOLESTEROL,diagnostic_criterion_for,D_DYSLIPIDEMIA,primary_criterion,NCEP2001,HDL < 40/50 mg/dL M/F,draft,provenance
+C_TRIGLYCERIDES,diagnostic_criterion_for,D_DYSLIPIDEMIA,primary_criterion,NCEP2001,TG >= 150 mg/dL,draft,provenance
+C_CHF_HISTORY,diagnostic_criterion_for,D_CVD,self_report_criterion,Framingham,MCQ160B = 1,draft,provenance
+C_CHD_HISTORY,diagnostic_criterion_for,D_CVD,self_report_criterion,Framingham,MCQ160C = 1,draft,provenance
+C_ANGINA_HISTORY,diagnostic_criterion_for,D_CVD,self_report_criterion,Framingham,MCQ160D = 1,draft,provenance
+C_MI_HISTORY,diagnostic_criterion_for,D_CVD,self_report_criterion,Framingham,MCQ160E = 1,draft,provenance
+C_STROKE_HISTORY,diagnostic_criterion_for,D_CVD,self_report_criterion,Framingham,MCQ160F = 1,draft,provenance
+C_WAIST_CIRCUMFERENCE,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,Waist > 102/88 cm M/F,draft,provenance
+C_TRIGLYCERIDES,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,TG >= 150 mg/dL,draft,provenance
+C_HDL_CHOLESTEROL,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,HDL < 40/50 mg/dL M/F,draft,provenance
+C_SYSTOLIC_BP,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,BP >= 130/85 mmHg,draft,provenance
+C_DIASTOLIC_BP,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,BP >= 130/85 mmHg,draft,provenance
+C_FASTING_GLUCOSE,diagnostic_criterion_for,D_METABOLIC_SYNDROME,component_criterion,Grundy2005,FPG >= 100 mg/dL,draft,provenance
+C_ALT,diagnostic_criterion_for,D_LIVER_DISEASE,primary_criterion,AASLD2018,ALT > upper limit,draft,provenance
+C_AST,diagnostic_criterion_for,D_LIVER_DISEASE,primary_criterion,AASLD2018,AST > upper limit,draft,provenance
+C_GGT,diagnostic_criterion_for,D_LIVER_DISEASE,primary_criterion,AASLD2018,GGT > ~50 U/L,draft,provenance
+C_BMI,diagnostic_criterion_for,D_LIVER_DISEASE,component_criterion,AASLD2018,BMI >= 25 required with elevated enzymes,draft,provenance

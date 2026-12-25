@@ -1,0 +1,24 @@
+disease_task,variable,status
+label_diabetes,ASCVD_risk,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_diabetes,DIQ010,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_diabetes,HOMA_IR,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_diabetes,LBXSGL,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_diabetes,met_syndrome_count,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_hypertension,ASCVD_risk,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_hypertension,BPQ020,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_hypertension,mean_dbp,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_hypertension,mean_sbp,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_ckd,eGFR,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_ckd,eGFR_stage,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_dyslipidemia,ASCVD_risk,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_dyslipidemia,LBXSCH,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_dyslipidemia,LBXSTR,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_cvd,MCQ300B,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,ASCVD_risk,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,LBXSGL,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,LBXSTR,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,WHR,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,mean_dbp,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,mean_sbp,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_metabolic_syndrome,met_syndrome_count,Leakage-map entry not in the 104-feature OneHealth-Net input union
+label_liver_disease,obesity_class,Leakage-map entry not in the 104-feature OneHealth-Net input union

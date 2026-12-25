@@ -1,0 +1,27 @@
+disease_id,disease_label,concept_id,concept_label,source_features,rationale,evidence_ids
+D_DIABETES,Type 2 diabetes,C_HBA1C,Glycated hemoglobin,LBXGH,diagnostic_criterion_for D_DIABETES (primary_criterion),ADA2024
+D_DIABETES,Type 2 diabetes,C_FASTING_GLUCOSE,Fasting plasma glucose,LBXGLU,diagnostic_criterion_for D_DIABETES (primary_criterion),ADA2024
+D_HYPERTENSION,Hypertension,C_SYSTOLIC_BP,Systolic blood pressure,BPXSY1;BPXSY2;BPXSY3;BPXSY4,diagnostic_criterion_for D_HYPERTENSION (primary_criterion),ACCAHA2017
+D_HYPERTENSION,Hypertension,C_DIASTOLIC_BP,Diastolic blood pressure,BPXDI1;BPXDI2;BPXDI3;BPXDI4,diagnostic_criterion_for D_HYPERTENSION (primary_criterion),ACCAHA2017
+D_CKD,Chronic kidney disease,C_SERUM_CREATININE,Serum creatinine,LBXSCR,diagnostic_criterion_for D_CKD (primary_criterion),KDIGO2024
+D_CKD,Chronic kidney disease,C_URINE_ACR,Urine albumin-to-creatinine ratio,URDACT,diagnostic_criterion_for D_CKD (primary_criterion),KDIGO2024
+D_CKD,Chronic kidney disease,C_WEAK_KIDNEYS_HISTORY,Ever told had weak or failing kidneys,KIQ022,diagnostic_criterion_for D_CKD (self_report_criterion),KDIGO2024
+D_CKD,Chronic kidney disease,C_DIALYSIS_12M,Received dialysis in past 12 months,KIQ025,diagnostic_criterion_for D_CKD (self_report_criterion),KDIGO2024
+D_DYSLIPIDEMIA,Dyslipidemia,C_TOTAL_CHOLESTEROL,Total cholesterol,LBXTC,diagnostic_criterion_for D_DYSLIPIDEMIA (primary_criterion),NCEP2001
+D_DYSLIPIDEMIA,Dyslipidemia,C_HDL_CHOLESTEROL,HDL cholesterol (direct),LBDHDD,diagnostic_criterion_for D_DYSLIPIDEMIA (primary_criterion),NCEP2001
+D_DYSLIPIDEMIA,Dyslipidemia,C_TRIGLYCERIDES,Serum triglycerides,LBXTR,diagnostic_criterion_for D_DYSLIPIDEMIA (primary_criterion),NCEP2001
+D_CVD,Cardiovascular disease,C_CHF_HISTORY,Congestive heart failure history,MCQ160B,diagnostic_criterion_for D_CVD (self_report_criterion),Framingham
+D_CVD,Cardiovascular disease,C_CHD_HISTORY,Coronary heart disease history,MCQ160C,diagnostic_criterion_for D_CVD (self_report_criterion),Framingham
+D_CVD,Cardiovascular disease,C_ANGINA_HISTORY,Angina pectoris history,MCQ160D,diagnostic_criterion_for D_CVD (self_report_criterion),Framingham
+D_CVD,Cardiovascular disease,C_MI_HISTORY,Myocardial infarction history,MCQ160E,diagnostic_criterion_for D_CVD (self_report_criterion),Framingham
+D_CVD,Cardiovascular disease,C_STROKE_HISTORY,Stroke history,MCQ160F,diagnostic_criterion_for D_CVD (self_report_criterion),Framingham
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_WAIST_CIRCUMFERENCE,Waist circumference,BMXWAIST,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_TRIGLYCERIDES,Serum triglycerides,LBXTR,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_HDL_CHOLESTEROL,HDL cholesterol (direct),LBDHDD,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_SYSTOLIC_BP,Systolic blood pressure,BPXSY1;BPXSY2;BPXSY3;BPXSY4,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_DIASTOLIC_BP,Diastolic blood pressure,BPXDI1;BPXDI2;BPXDI3;BPXDI4,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_METABOLIC_SYNDROME,Metabolic syndrome,C_FASTING_GLUCOSE,Fasting plasma glucose,LBXGLU,diagnostic_criterion_for D_METABOLIC_SYNDROME (component_criterion),Grundy2005
+D_LIVER_DISEASE,Liver disease (NAFLD risk proxy),C_ALT,Alanine aminotransferase,LBXSATSI,diagnostic_criterion_for D_LIVER_DISEASE (primary_criterion),AASLD2018
+D_LIVER_DISEASE,Liver disease (NAFLD risk proxy),C_AST,Aspartate aminotransferase,LBXSASSI,diagnostic_criterion_for D_LIVER_DISEASE (primary_criterion),AASLD2018
+D_LIVER_DISEASE,Liver disease (NAFLD risk proxy),C_GGT,Gamma-glutamyl transferase,LBXSGTSI,diagnostic_criterion_for D_LIVER_DISEASE (primary_criterion),AASLD2018
+D_LIVER_DISEASE,Liver disease (NAFLD risk proxy),C_BMI,Body mass index,BMXBMI,diagnostic_criterion_for D_LIVER_DISEASE (component_criterion),AASLD2018

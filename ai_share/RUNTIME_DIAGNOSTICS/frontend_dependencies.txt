@@ -1,0 +1,10 @@
+﻿onehealth-ml-frontend@1.0.0 C:\Mir\OneHealthNet\OneHealthNet System\frontend
+Γö£ΓöÇΓöÇ @vitejs/plugin-vue@5.2.4
+Γö£ΓöÇΓöÇ axios@1.20.0
+Γö£ΓöÇΓöÇ lucide-vue-next@0.451.0
+Γö£ΓöÇΓöÇ pinia@2.3.1
+Γö£ΓöÇΓöÇ vite@5.4.21
+Γö£ΓöÇΓöÇ vue-router@4.6.4
+ΓööΓöÇΓöÇ vue@3.5.43
+
+

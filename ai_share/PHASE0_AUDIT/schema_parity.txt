@@ -1,0 +1,8 @@
+Fresh table count: 39
+Development table count: 39
+Only in dev: []
+Only in fresh: []
+Column differences: {}
+Fresh Alembic: [('c8a1f4e72d90',)]
+Dev Alembic: [('c8a1f4e72d90',)]
+Dev integrity: ok

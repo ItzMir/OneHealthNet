@@ -1,0 +1,18 @@
+{
+  "unique_features": 104,
+  "disease_tasks": 7,
+  "nodes": 117,
+  "label_provenance_edges": 45,
+  "task_feature_policy_rows": 728,
+  "mapping_template_rows": 104,
+  "clinical_edges_ready_for_review": 0,
+  "leakage_override_rows": 6,
+  "unresolved_policy_rows": 0,
+  "category_counts": {
+    "Demographics": 11,
+    "Anthropometrics": 8,
+    "Vitals": 10,
+    "Laboratory": 35,
+    "Questionnaire": 40
+  }
+}

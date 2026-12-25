@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "node_types": [
+    "NHANESDataElement",
+    "ClinicalConcept",
+    "DiseaseTarget",
+    "DerivedMeasurement",
+    "BiologicalProcess",
+    "EvidenceSource",
+    "NHANESComponent"
+  ],
+  "edge_types": [
+    "represents",
+    "measures",
+    "associated_with",
+    "risk_factor_for",
+    "protective_factor_for",
+    "part_of",
+    "has_component",
+    "derivation_input",
+    "formula_input",
+    "label_criterion",
+    "label_criterion_optional",
+    "label_rule_modifier",
+    "label_exclusion_condition",
+    "supported_by",
+    "collected_in"
+  ],
+  "graph_layers": {
+    "predictive_clinical_kg": "Reviewed clinical relationships with supporting evidence.",
+    "label_provenance": "Label definitions, derivations, and leakage dependencies. Excluded from predictive GNN message passing by default."
+  },
+  "rules": {
+    "clinical_edges_require_evidence": true,
+    "unreviewed_edges_are_not_predictive": true,
+    "correlation_does_not_imply_clinical_relation": true,
+    "leakage_map_overrides_feature_list": true
+  }
+}

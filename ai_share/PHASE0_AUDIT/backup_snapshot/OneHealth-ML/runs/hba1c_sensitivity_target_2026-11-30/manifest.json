@@ -1,0 +1,98 @@
+{
+  "array_integrity": {
+    "diabetes_label_index": 0,
+    "disease_order": [
+      "D_DIABETES",
+      "D_HYPERTENSION",
+      "D_CKD",
+      "D_DYSLIPIDEMIA",
+      "D_CVD",
+      "D_METABOLIC_SYNDROME",
+      "D_LIVER_DISEASE"
+    ],
+    "historical_T1_reconstruction_matches_master_and_phase2": true,
+    "master_phase2_row_order_exact": true,
+    "only_diabetes_label_column_changed": true,
+    "other_six_label_columns_unchanged": true
+  },
+  "cohort": {
+    "DIQ010_restriction": "none; all response categories retained",
+    "RIDEXPRG_code_3": "retained; pregnancy status indeterminate",
+    "RIDEXPRG_missing": "retained; pregnancy status unavailable",
+    "base_population": "all rows in the existing adult NHANES 2005-2018 master cohort",
+    "pregnancy_rule": "exclude confirmed pregnancy only (RIDEXPRG == 1)",
+    "target_missingness": "never imputed; rows without LBXGH are unlabelled for this target"
+  },
+  "counts": {
+    "confirmed_pregnancy_excluded": 333,
+    "eligible_by_DIQ010": [
+      {
+        "0.0": 756,
+        "1.0": 1572,
+        "DIQ010": 1.0
+      },
+      {
+        "0.0": 14034,
+        "1.0": 461,
+        "DIQ010": 2.0
+      },
+      {
+        "0.0": 327,
+        "1.0": 79,
+        "DIQ010": 3.0
+      },
+      {
+        "0.0": 10,
+        "1.0": 2,
+        "DIQ010": 9.0
+      }
+    ],
+    "master_rows": 18425,
+    "negative": 15127,
+    "positive": 2114,
+    "positive_prevalence_among_eligible": 0.12261469752334551,
+    "target_eligible": 17241,
+    "unavailable": 1184
+  },
+  "cycle_counts_csv": "cycle_counts.csv",
+  "experiment_target": "HbA1c-threshold sensitivity outcome; not a confirmed clinical diagnosis",
+  "fold_counts_csv": "fold_counts.csv",
+  "input_policy": {
+    "LBXGH_masked_in_both": true,
+    "note": "The contrast changes access to recorded values AND natural-missingness indicators in HeteroConv-SAGE; it does not isolate them separately.",
+    "strict_vs_skipleak_difference": [
+      "DID040",
+      "DIQ080",
+      "DIQ160"
+    ],
+    "variables_masked_in_both": [
+      "LBXGH",
+      "LBXGLU",
+      "LBXSBU",
+      "LBXSNASI",
+      "LBXSOSSI"
+    ]
+  },
+  "output_sha256": {
+    "labels.npy": "f0739353edc52e03a82423d73b43ba86eb7233c5863f1a3e25db7495c1331614",
+    "labels_present.npy": "20e7b0f4a869c5069b295f3c8217fef284b5eb258995fd3a7689c9a8c95294d7"
+  },
+  "source_sha256": {
+    "disease_order": "a015ce08acd23e6a6b7444c160deaf8022913480add725a971324244daeed75b",
+    "labels": "33d2b575149b3546178f54943b4cde08fd005f6b8740ad9c31ed4ef99d6ad5b8",
+    "labels_present": "64907fbaa15e788a51cc2b3c6a43661415ee9fcbb08e79539c39e90b35bb12ba",
+    "master": "bfba7b9963e7814358d0bc49e991f5408e80dfbac4fafa851aa2cc2d92b9ec93",
+    "node_index": "9caf2c503ac5c42d909b6c378c32852add63c19b78999b04c1eca54643e71a86",
+    "patient_ids": "fc9a59a0aec4c7539c31268b77f37758e31c7cdd805f0f8aae889fb8a42901e2",
+    "skip_plan": "fa397ac34a8c2334987fb2540680a1245d4d1f1de16acd2f8f54e60b38ba7889",
+    "skip_policy": "fe097c96099a02bcd64551354fe15b1865b296a179ec38de6e865a6e262dcca1",
+    "strict_plan": "cbd33b0449789687818eb433f8ddde037dcfeadc67989343b7a9866df81823c8",
+    "strict_policy": "90cec0241d247c77aaadface7d64daadac8f08b4cca8224fcbe6aa15a9cc2372"
+  },
+  "target_definition": {
+    "negative": "LBXGH < 6.5",
+    "positive": "LBXGH >= 6.5",
+    "unavailable": "LBXGH missing OR RIDEXPRG == 1"
+  },
+  "warning": "This is an HbA1c-threshold outcome sensitivity analysis, not an undiagnosed-diabetes cohort and not a clinically confirmed diagnosis."
+}

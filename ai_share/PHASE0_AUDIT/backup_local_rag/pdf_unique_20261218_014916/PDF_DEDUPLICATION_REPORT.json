@@ -1,0 +1,416 @@
+{
+  "source_dir": "C:\\Mir\\OneHealthNet-Local\\pdf_input_20261218_014916",
+  "unique_pdf_dir": "C:\\Mir\\OneHealthNet-Local\\pdf_unique_20261218_014916",
+  "files_seen": 67,
+  "unique_files": 60,
+  "exact_duplicate_files_removed_from_working_copy": 7,
+  "duplicate_groups": 5,
+  "copied_files": [
+    {
+      "file_name": "01962c61-bbb9-4895-b232-8ee113b594cd.pdf",
+      "original_relative_path": "OneHealth Resources\\01962c61-bbb9-4895-b232-8ee113b594cd.pdf",
+      "sha256": "b18db280f7dc889a1a99447b779c0312cd536f939a5180b38894a5d68e4410c0",
+      "size_bytes": 5966902
+    },
+    {
+      "file_name": "0298ae1f-74b4-4d1e-af83-860bd08ce0fd.pdf",
+      "original_relative_path": "OneHealth Resources\\0298ae1f-74b4-4d1e-af83-860bd08ce0fd.pdf",
+      "sha256": "a9a229035fc244371fe208b0d49d3b58c3482d7a024c75cdb70f50d36c1cb74e",
+      "size_bytes": 224718
+    },
+    {
+      "file_name": "343ee5ba-1c44-428f-bcf2-78a672d69fa1.pdf",
+      "original_relative_path": "OneHealth Resources\\343ee5ba-1c44-428f-bcf2-78a672d69fa1.pdf",
+      "sha256": "5140968000dd19a924eadc01e62539876fde7763fa2697c7627bdd9fb1b64093",
+      "size_bytes": 645373
+    },
+    {
+      "file_name": "3b573af1983144b4adbeda11611d750f.pdf",
+      "original_relative_path": "OneHealth Resources\\3b573af1983144b4adbeda11611d750f.pdf",
+      "sha256": "51b4f1e112116aaa48f276d7fd81c2cde1d8ccdf211d3d2cfc9c917687e3d636",
+      "size_bytes": 10142512
+    },
+    {
+      "file_name": "3bc668c4-6277-49db-9471-ba99f33bc586.pdf",
+      "original_relative_path": "OneHealth Resources\\3bc668c4-6277-49db-9471-ba99f33bc586.pdf",
+      "sha256": "1f836448bc5f0455b717d9c1d6fc4cb057a286b8303fa940bf14c356785e2510",
+      "size_bytes": 2913503
+    },
+    {
+      "file_name": "7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf",
+      "original_relative_path": "OneHealth Resources\\7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf",
+      "sha256": "0a79832806fe5ca39a0418ee8c398ea0ba6c0d50c7a862c1ee4be66bd3d02058",
+      "size_bytes": 681463
+    },
+    {
+      "file_name": "87476b46-56c9-47f0-8cbb-ba221818083e.pdf",
+      "original_relative_path": "OneHealth Resources\\87476b46-56c9-47f0-8cbb-ba221818083e.pdf",
+      "sha256": "71b216b19a227e73e0e624274974571a3530e30a0db37a3d10b6d179eefac008",
+      "size_bytes": 1248098
+    },
+    {
+      "file_name": "9789240009226-eng.pdf",
+      "original_relative_path": "OneHealth Resources\\9789240009226-eng.pdf",
+      "sha256": "a09cc0ea4b39fd6ebfceb4d73f20bee7c4a7baeb3ae60150160cad646d6ec7e6",
+      "size_bytes": 2584724
+    },
+    {
+      "file_name": "A-closer-look-at-the-innovative-PAGED-B-score_2024.pdf",
+      "original_relative_path": "OneHealth Resources\\A-closer-look-at-the-innovative-PAGED-B-score_2024.pdf",
+      "sha256": "cc7742840ef29932362b265924b9ccc84e4b171b256be84b6c472fbe05e1703a",
+      "size_bytes": 308693
+    },
+    {
+      "file_name": "aasld-practice-guidance-on-the-clinical-assessment-and.pdf",
+      "original_relative_path": "OneHealth Resources\\aasld-practice-guidance-on-the-clinical-assessment-and.pdf",
+      "sha256": "ee3e7bcd38260cd76d3b2be05a96346c6b30bf1e23347d13a6392bbbdc074941",
+      "size_bytes": 2240940
+    },
+    {
+      "file_name": "An-overweight-female-with-a-history-of-allergies-a.pdf",
+      "original_relative_path": "OneHealth Resources\\An-overweight-female-with-a-history-of-allergies-a.pdf",
+      "sha256": "0c443bf951e54b849b199b24f716a8a875fdb24276a2859a1a64fa575a866078",
+      "size_bytes": 2698063
+    },
+    {
+      "file_name": "Angiocrine-signaling-in-sinusoidal-homeostasis-and.pdf",
+      "original_relative_path": "OneHealth Resources\\Angiocrine-signaling-in-sinusoidal-homeostasis-and.pdf",
+      "sha256": "d244a597c52c1905629a93fe2f5e978e0bc1041643a08a6370590f29cadf76f4",
+      "size_bytes": 2212098
+    },
+    {
+      "file_name": "Application-of-digital-pathology-in-liver-transpla.pdf",
+      "original_relative_path": "OneHealth Resources\\Application-of-digital-pathology-in-liver-transpla.pdf",
+      "sha256": "daa7d522ee21fab3cc402845b64c92cb596b47bb1202db1ac7b24f2bed5dae64",
+      "size_bytes": 319219
+    },
+    {
+      "file_name": "Association-between-antiviral-treatments-and-fract.pdf",
+      "original_relative_path": "OneHealth Resources\\Association-between-antiviral-treatments-and-fract.pdf",
+      "sha256": "37629762b3460b52c2e037d2130c05e2ec1eafd60b2fc3133707836a22fb547e",
+      "size_bytes": 319700
+    },
+    {
+      "file_name": "attachments-30.pdf",
+      "original_relative_path": "OneHealth Resources\\attachments-30.pdf",
+      "sha256": "436704b8d00c553fd596122ae93074a0706eefd80334906d08f4a14466f503be",
+      "size_bytes": 758801
+    },
+    {
+      "file_name": "B-cell-characteristics-define-HCV-reinfection-outc.pdf",
+      "original_relative_path": "OneHealth Resources\\B-cell-characteristics-define-HCV-reinfection-outc.pdf",
+      "sha256": "55ab6ecaf9fc7e4f5c104da41969db0220b6b98fb09d1bb36f3de2bcecceec3f",
+      "size_bytes": 1396955
+    },
+    {
+      "file_name": "bfdda099-2513-4717-b86a-da581b30439a.pdf",
+      "original_relative_path": "OneHealth Resources\\bfdda099-2513-4717-b86a-da581b30439a.pdf",
+      "sha256": "57f6376d5c9bc4ea6c44873625547c8a5443d5a6ad8c8c422733681563db05fb",
+      "size_bytes": 843539
+    },
+    {
+      "file_name": "blumenthal-et-al-2026-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-the-management-of.pdf",
+      "original_relative_path": "OneHealth Resources\\blumenthal-et-al-2026-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-the-management-of.pdf",
+      "sha256": "707f435102b6e14c8d58d0146d33f74093973940854576daaea59b71c6117c4c",
+      "size_bytes": 22700191
+    },
+    {
+      "file_name": "Changes-of-hepatic-myeloid-cells-in-chronic-viral-.pdf",
+      "original_relative_path": "OneHealth Resources\\Changes-of-hepatic-myeloid-cells-in-chronic-viral-.pdf",
+      "sha256": "aa844519581e98aff8466ef0ad4a35ee51be1f74fc1b470c8dbfe16e6b8b7773",
+      "size_bytes": 310485
+    },
+    {
+      "file_name": "Colonel-Stephen-A.-Harrison,-M.D.-–-The-passing-of.pdf",
+      "original_relative_path": "OneHealth Resources\\Colonel-Stephen-A.-Harrison,-M.D.-–-The-passing-of.pdf",
+      "sha256": "15aad86238bbea4705166a24f9d794411d7f57c594a3f62ed2e3cc35089ab701",
+      "size_bytes": 558833
+    },
+    {
+      "file_name": "Contents_jhepat.pdf",
+      "original_relative_path": "OneHealth Resources\\Contents_jhepat.pdf",
+      "sha256": "cd829f795f9547c2f5103937415194473d8d5f98726fdb2663a2cebb7b532d68",
+      "size_bytes": 102380
+    },
+    {
+      "file_name": "Correspondence-on-“Incidence-and-predictors-of-hep.pdf",
+      "original_relative_path": "OneHealth Resources\\Correspondence-on-“Incidence-and-predictors-of-hep.pdf",
+      "sha256": "96b3a950c75453cfaac364a607acc8a0727519295fcb2975738bae127a46224f",
+      "size_bytes": 310187
+    },
+    {
+      "file_name": "e44a9bbf32bc4a7a8b5e48f8f668fd87.pdf",
+      "original_relative_path": "OneHealth Resources\\e44a9bbf32bc4a7a8b5e48f8f668fd87.pdf",
+      "sha256": "4ad1e429af054c994d954c72c5746318433a6b886c09c778249d0363603fd896",
+      "size_bytes": 161544079
+    },
+    {
+      "file_name": "EASL–EASD–EASO-Clinical-Practice-Guidelines-on-the.pdf",
+      "original_relative_path": "OneHealth Resources\\EASL–EASD–EASO-Clinical-Practice-Guidelines-on-the.pdf",
+      "sha256": "b3d01d24f8ac527aa6019e29e47ef8a548dfa5935575bb4283371e1121d4d66f",
+      "size_bytes": 2307817
+    },
+    {
+      "file_name": "Editorial-Board_jhepat.pdf",
+      "original_relative_path": "OneHealth Resources\\Editorial-Board_jhepat.pdf",
+      "sha256": "e9fce4a9a412d5a573f12a3ee925882c5d4def599a83950e1daf09474fcb495c",
+      "size_bytes": 87332
+    },
+    {
+      "file_name": "Editorial-Board_kint.pdf",
+      "original_relative_path": "OneHealth Resources\\Editorial-Board_kint.pdf",
+      "sha256": "abc9d40cd77ef0ad0db6ce875d1935b90ecb518fa584d36ba03e2ca21714cf14",
+      "size_bytes": 121836
+    },
+    {
+      "file_name": "EMC10-modulates-hepatic-ER-stress-and-steatosis-in.pdf",
+      "original_relative_path": "OneHealth Resources\\EMC10-modulates-hepatic-ER-stress-and-steatosis-in.pdf",
+      "sha256": "3f2955cd26519e5640825373a3dc25128da84a97e245245c620b1cd15a47b068",
+      "size_bytes": 2945633
+    },
+    {
+      "file_name": "Expanding-the-dialogue--A-closer-look-at-AIH-manag.pdf",
+      "original_relative_path": "OneHealth Resources\\Expanding-the-dialogue--A-closer-look-at-AIH-manag.pdf",
+      "sha256": "50436cca6caf5312ddbabcb42f41dcbdab93cfd56ef194113d01930162ea44a6",
+      "size_bytes": 316464
+    },
+    {
+      "file_name": "FGF21-agonists--An-emerging-therapeutic-for-metabo.pdf",
+      "original_relative_path": "OneHealth Resources\\FGF21-agonists--An-emerging-therapeutic-for-metabo.pdf",
+      "sha256": "c4376c1b6c51a8b5eb36aa363b74f4853c1b7a7c72e501235018fdeb8aa8beeb",
+      "size_bytes": 1934664
+    },
+    {
+      "file_name": "From-the-Editor’s-Desk..._jhepat.pdf",
+      "original_relative_path": "OneHealth Resources\\From-the-Editor’s-Desk..._jhepat.pdf",
+      "sha256": "72b016027905d57cc71576e8b75220268cc068df4c1e065e0ee8aa229f6a7dae",
+      "size_bytes": 934809
+    },
+    {
+      "file_name": "Genetic-risk-accentuates-dietary-effects-on-hepati.pdf",
+      "original_relative_path": "OneHealth Resources\\Genetic-risk-accentuates-dietary-effects-on-hepati.pdf",
+      "sha256": "960e522f3caf688c671f93562b9ea788c03d9096bde6407245285a8125f1b439",
+      "size_bytes": 787550
+    },
+    {
+      "file_name": "Hepatic-phenotypes-of-EFL1-related-Shwachman-Diamo.pdf",
+      "original_relative_path": "OneHealth Resources\\Hepatic-phenotypes-of-EFL1-related-Shwachman-Diamo.pdf",
+      "sha256": "e85e463dd39714b4abb0f49f306374eb9a496ecdfa4966e408d7713903ffc7a5",
+      "size_bytes": 1241149
+    },
+    {
+      "file_name": "Hepatocellular-carcinoma-in-patients-with-autoimmu.pdf",
+      "original_relative_path": "OneHealth Resources\\Hepatocellular-carcinoma-in-patients-with-autoimmu.pdf",
+      "sha256": "848115ddc439b2b151c697290b3b3c0927be90ae0f7ab9cc7557a403915e97c8",
+      "size_bytes": 326895
+    },
+    {
+      "file_name": "Improving-HCC-surveillance-with-abbreviated-MRI--A.pdf",
+      "original_relative_path": "OneHealth Resources\\Improving-HCC-surveillance-with-abbreviated-MRI--A.pdf",
+      "sha256": "3d5005b55255def072f9b53ae1e113184411eae588079d96ea5ee1ebb6b74e55",
+      "size_bytes": 454964
+    },
+    {
+      "file_name": "Individuals-with-cardiometabolic-risk-factors-are-.pdf",
+      "original_relative_path": "OneHealth Resources\\Individuals-with-cardiometabolic-risk-factors-are-.pdf",
+      "sha256": "6a2a0ab9ff32a133472c2592aedb9d8137a419be38ad0ed14d775a926992cef1",
+      "size_bytes": 366600
+    },
+    {
+      "file_name": "JHEP-at-a-glance-(September-2024)_jhepat.pdf",
+      "original_relative_path": "OneHealth Resources\\JHEP-at-a-glance-(September-2024)_jhepat.pdf",
+      "sha256": "14b5913865528c731eeb0d469e7b916dc7dbb9b5f8e17f7ba7d82c88c7d08944",
+      "size_bytes": 1389114
+    },
+    {
+      "file_name": "JNJ-73763989-and-bersacapavir-treatment-in-nucleos.pdf",
+      "original_relative_path": "OneHealth Resources\\JNJ-73763989-and-bersacapavir-treatment-in-nucleos.pdf",
+      "sha256": "cda793ae6941eb3b15e418cb809e3a0976fc48117d6c4b80eb2ffa2275529cc9",
+      "size_bytes": 881200
+    },
+    {
+      "file_name": "KDIGO-2024-CKD-Guideline.pdf",
+      "original_relative_path": "OneHealth Resources\\KDIGO-2024-CKD-Guideline.pdf",
+      "sha256": "0b77a9e32ca6c7bbccbddf902be4427bf8bc0d2dd7e3ffbc18042f602f371b27",
+      "size_bytes": 5838922
+    },
+    {
+      "file_name": "KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf",
+      "original_relative_path": "OneHealth Resources\\KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf",
+      "sha256": "99446aad58b6cffeb1e4982b24dc31c83a2d0adf1409beb653ddc81c01fdc74a",
+      "size_bytes": 6981533
+    },
+    {
+      "file_name": "KDIGO-2027-CKD-Guideline-Focused-Update-Public-Review-Draft-Summary-of-Recs-and-Practice-Points.pdf",
+      "original_relative_path": "OneHealth Resources\\KDIGO-2027-CKD-Guideline-Focused-Update-Public-Review-Draft-Summary-of-Recs-and-Practice-Points.pdf",
+      "sha256": "dabea01f52c6787571ea1f7f7783e9deb6b5aaa6453c828b9ffac48a2c23f926",
+      "size_bytes": 913866
+    },
+    {
+      "file_name": "metabolic-dysfunctionassociated-steatotic-liver-disease.pdf",
+      "original_relative_path": "OneHealth Resources\\metabolic-dysfunctionassociated-steatotic-liver-disease.pdf",
+      "sha256": "07186e0040b86970b6dde4acee71549db572fbadb26dbf4acc7b3f01005099d4",
+      "size_bytes": 815792
+    },
+    {
+      "file_name": "Normothermic-perfusion-of-a-human-tumoral-liver-fo.pdf",
+      "original_relative_path": "OneHealth Resources\\Normothermic-perfusion-of-a-human-tumoral-liver-fo.pdf",
+      "sha256": "e8120e52df0e9ce0d14ecf3f6cc934cb94c6cb894b02c695ae04c69d6b476c6f",
+      "size_bytes": 1437642
+    },
+    {
+      "file_name": "Post-TIPS-OHE--Are-we-really-making-a-mountain-out.pdf",
+      "original_relative_path": "OneHealth Resources\\Post-TIPS-OHE--Are-we-really-making-a-mountain-out.pdf",
+      "sha256": "0fb7bb6fe79561b4a3fa234ddbc305b3ff77dcbc600f9c25d7f2b926ef0e12c9",
+      "size_bytes": 315925
+    },
+    {
+      "file_name": "Primary-hypobetalipoproteinemia-as-a-risk-factor-f.pdf",
+      "original_relative_path": "OneHealth Resources\\Primary-hypobetalipoproteinemia-as-a-risk-factor-f.pdf",
+      "sha256": "63afd9284670e31869746bea5499f4d26de37f55d004ad6a688160d4229a2673",
+      "size_bytes": 308246
+    },
+    {
+      "file_name": "Prospective-validation-of-the-EASL-management-algo.pdf",
+      "original_relative_path": "OneHealth Resources\\Prospective-validation-of-the-EASL-management-algo.pdf",
+      "sha256": "a4b474500000867ae826004176f2d0db6bb96f5952aab870c7a7fb2739b81bac",
+      "size_bytes": 700122
+    },
+    {
+      "file_name": "Reply-to--“Application-of-digital-pathology-in-liv.pdf",
+      "original_relative_path": "OneHealth Resources\\Reply-to--“Application-of-digital-pathology-in-liv.pdf",
+      "sha256": "dcff99b7e75ac6b4cc4614fe2d14a34874e36fb5093006971c5135779957c20c",
+      "size_bytes": 333790
+    },
+    {
+      "file_name": "Reply-to--“Association-between-antiviral-treatment.pdf",
+      "original_relative_path": "OneHealth Resources\\Reply-to--“Association-between-antiviral-treatment.pdf",
+      "sha256": "c1b50dba1e6f6ee20b04653297cecd669dcde95e43c798be19be070eed891c1c",
+      "size_bytes": 323438
+    },
+    {
+      "file_name": "Reply-to--“Post-TIPS-OHE--Are-we-really-making-a-m.pdf",
+      "original_relative_path": "OneHealth Resources\\Reply-to--“Post-TIPS-OHE--Are-we-really-making-a-m.pdf",
+      "sha256": "a6178bf2ded92538eb421e6f3eb4c5a64be839d972268597f34861a4627c098f",
+      "size_bytes": 395942
+    },
+    {
+      "file_name": "Reply-to--“Tailoring-allocation-policies-and-impro.pdf",
+      "original_relative_path": "OneHealth Resources\\Reply-to--“Tailoring-allocation-policies-and-impro.pdf",
+      "sha256": "9248ab2c44e84c006db4f2baedef0d07aeeb7a9494c8692df4794dc61981bf75",
+      "size_bytes": 324976
+    },
+    {
+      "file_name": "resmetirom-therapy-for-metabolic-dysfunction-associated.pdf",
+      "original_relative_path": "OneHealth Resources\\resmetirom-therapy-for-metabolic-dysfunction-associated.pdf",
+      "sha256": "0a31898ac1f14dabcdc235af11c5743dcf6927a5d85446a270b129fa502be5ce",
+      "size_bytes": 586688
+    },
+    {
+      "file_name": "s00125-024-06196-3.pdf",
+      "original_relative_path": "OneHealth Resources\\s00125-024-06196-3.pdf",
+      "sha256": "1c2ccaf180c068f303fd27de2a90b07d35eff4b8d7e2814d166e9837f4f5f2ec",
+      "size_bytes": 1540463
+    },
+    {
+      "file_name": "semaglutide-therapy-for-metabolic-dysfunctionassociated.pdf",
+      "original_relative_path": "OneHealth Resources\\semaglutide-therapy-for-metabolic-dysfunctionassociated.pdf",
+      "sha256": "b98247907ee112388b41227e672df3c47ae483d6b594574730d5d0d765fce3f2",
+      "size_bytes": 1593869
+    },
+    {
+      "file_name": "Sex-specific-associations-of-steatotic-liver-disea.pdf",
+      "original_relative_path": "OneHealth Resources\\Sex-specific-associations-of-steatotic-liver-disea.pdf",
+      "sha256": "aaa6062f8f1043ee34b2abea6a8e410d58b4dfbc9c99dd86147b1b755ba7c05f",
+      "size_bytes": 506890
+    },
+    {
+      "file_name": "standards-of-care-2027.pdf",
+      "original_relative_path": "OneHealth Resources\\standards-of-care-2027.pdf",
+      "sha256": "20bb0bc8cb5c6c3ac29a504a425b630030432449e690643b1aacebca4c3115e7",
+      "size_bytes": 59562853
+    },
+    {
+      "file_name": "Subscription-Information_kint.pdf",
+      "original_relative_path": "OneHealth Resources\\Subscription-Information_kint.pdf",
+      "sha256": "0b4b55a269fb4479690cb4f0a5ae6b0f792512af0142ceb4517aa8afe0842525",
+      "size_bytes": 113033
+    },
+    {
+      "file_name": "Table-of-Contents_kint.pdf",
+      "original_relative_path": "OneHealth Resources\\Table-of-Contents_kint.pdf",
+      "sha256": "97acb6a1ac155830a2d6c27d6254a2441bac86bff502c715b34773691021e43b",
+      "size_bytes": 145908
+    },
+    {
+      "file_name": "Tailoring-allocation-policies-and-improving-access.pdf",
+      "original_relative_path": "OneHealth Resources\\Tailoring-allocation-policies-and-improving-access.pdf",
+      "sha256": "674a6f0287bd3e8d1e66a92b68af07a4b2d71e0b3710baeffe8e78a22fc2116a",
+      "size_bytes": 368785
+    },
+    {
+      "file_name": "The-liver-in-haematologic-oncologic-disorders_2024.pdf",
+      "original_relative_path": "OneHealth Resources\\The-liver-in-haematologic-oncologic-disorders_2024.pdf",
+      "sha256": "09dba04406d998c26c71bf726526ac992039b0d67690e9967c78a5b2331a2e02",
+      "size_bytes": 935436
+    },
+    {
+      "file_name": "Title-Page_kint.pdf",
+      "original_relative_path": "OneHealth Resources\\Title-Page_kint.pdf",
+      "sha256": "7d5f36725a04601875f57474271f58b8a56d9fdcfb3e162a5ccade31b3d78f42",
+      "size_bytes": 53560
+    },
+    {
+      "file_name": "Transplant-benefit-based-offering-of-deceased-dono.pdf",
+      "original_relative_path": "OneHealth Resources\\Transplant-benefit-based-offering-of-deceased-dono.pdf",
+      "sha256": "b75fe980fa730a40f2190cc46df75d13cc8983b36d194852c50a25d39750e680",
+      "size_bytes": 775204
+    }
+  ],
+  "duplicate_groups_detail": [
+    {
+      "sha256": "51b4f1e112116aaa48f276d7fd81c2cde1d8ccdf211d3d2cfc9c917687e3d636",
+      "kept": "OneHealth Resources\\3b573af1983144b4adbeda11611d750f.pdf",
+      "duplicates": [
+        "OneHealth Resources\\a7824f4e12d64dae865b1f14aca6aab8.pdf"
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "sha256": "1f836448bc5f0455b717d9c1d6fc4cb057a286b8303fa940bf14c356785e2510",
+      "kept": "OneHealth Resources\\3bc668c4-6277-49db-9471-ba99f33bc586.pdf",
+      "duplicates": [
+        "OneHealth Resources\\5202e3e8-8c82-44e3-9d05-811248a02098.pdf",
+        "OneHealth Resources\\9789240001367-eng.pdf"
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "sha256": "0a79832806fe5ca39a0418ee8c398ea0ba6c0d50c7a862c1ee4be66bd3d02058",
+      "kept": "OneHealth Resources\\7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf",
+      "duplicates": [
+        "OneHealth Resources\\south-asia.pdf"
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "sha256": "71b216b19a227e73e0e624274974571a3530e30a0db37a3d10b6d179eefac008",
+      "kept": "OneHealth Resources\\87476b46-56c9-47f0-8cbb-ba221818083e.pdf",
+      "duplicates": [
+        "OneHealth Resources\\f4cbe411-4095-4f6d-9a27-27c713178728.pdf",
+        "OneHealth Resources\\WHO-UCN-NCD-20.1-eng.pdf"
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "sha256": "a09cc0ea4b39fd6ebfceb4d73f20bee7c4a7baeb3ae60150160cad646d6ec7e6",
+      "kept": "OneHealth Resources\\9789240009226-eng.pdf",
+      "duplicates": [
+        "OneHealth Resources\\ba9a8c61-6570-4048-9fff-8febc6957af1.pdf"
+      ],
+      "duplicate_count": 1
+    }
+  ],
+  "originals_deleted": false,
+  "database_written": false
+}

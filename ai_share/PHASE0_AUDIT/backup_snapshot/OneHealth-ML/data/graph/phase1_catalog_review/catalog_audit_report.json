@@ -1,0 +1,30 @@
+{
+  "unique_feature_count": 104,
+  "matched_feature_count": 104,
+  "unmatched_feature_count": 0,
+  "sheet_count": 5,
+  "selected_code_columns": [
+    {
+      "sheet": "Disease Label Variables",
+      "code_column": "NHANES Variable",
+      "matches": 26
+    },
+    {
+      "sheet": "Feature Dictionary",
+      "code_column": "NHANES Variable",
+      "matches": 104
+    },
+    {
+      "sheet": "Feature Selection Log",
+      "code_column": "NHANES Variable",
+      "matches": 88
+    },
+    {
+      "sheet": "Variable Mapping",
+      "code_column": "NHANES Variable",
+      "matches": 104
+    }
+  ],
+  "ambiguous_sheets": [],
+  "warning": "Catalogue metadata is preserved as supplied. No clinical concepts, standard identifiers, or clinical relationships have been automatically inferred."
+}

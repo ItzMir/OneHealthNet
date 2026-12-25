@@ -1,0 +1,14 @@
+{
+ "variant": "strict",
+ "schema_hash": "d1b6e723baa8d0c5",
+ "notes": {},
+ "counts": {
+  "D_DIABETES": 8,
+  "D_HYPERTENSION": 10,
+  "D_CKD": 4,
+  "D_DYSLIPIDEMIA": 3,
+  "D_CVD": 7,
+  "D_METABOLIC_SYNDROME": 15,
+  "D_LIVER_DISEASE": 4
+ }
+}

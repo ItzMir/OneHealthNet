@@ -1,0 +1,9 @@
+﻿Created: 2026-12-25 16:38:47 +06:00
+WorkspaceRoot: C:\Mir\OneHealthNet
+ProjectRoot: C:\Mir\OneHealthNet\OneHealthNet System
+LocalResearchRoot: C:\Mir\OneHealthNet\OneHealthNet-Local
+ActiveIndex: C:\Mir\OneHealthNet\OneHealthNet-Local\dev_rag_expanded_20261218_014916
+MLRepoRoot: C:\Mir\OneHealthNet\OneHealth-ML
+Phase0Root: C:\Mir\OneHealthNet\_phase0\20261221_185917
+Destination: C:\Mir\OneHealthNet\ai_share
+Note: Secret values, .env files, databases, raw PDFs, datasets and model weights are deliberately excluded.

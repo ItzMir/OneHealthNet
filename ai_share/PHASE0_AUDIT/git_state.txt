@@ -1,0 +1,144 @@
+===== C:/Mir/OneHealthNet =====
+branch: codex/priority-1-assessment-context
+remote:
+origin	https://github.com/ItzMir/OneHealthNet.git (fetch)
+origin	https://github.com/ItzMir/OneHealthNet.git (push)
+last 8 commits:
+fcf398b Show deployment-context and activity rights in source registry listing
+401b111 Make synthetic duplicate-guard tests isolate repeat suppression from eligibility
+e825d7c Update Stage 3 importer migration-head documentation
+6a6a8c7 Align Stage 4 source review summary with activity-scoped rights records
+8e063dd Assert legacy authorization cannot bypass modern activity-scoped rights
+bcfd3a0 Require modern context-scoped rights for clinician source approval
+db85eae Require modern activity-scoped rights records for all content processing
+985f3ad Test structured diabetes family history mapping
+uncommitted (status --porcelain):
+ M "OneHealthNet System/backend/.env.example"
+ M "OneHealthNet System/backend/app/core/config.py"
+ M "OneHealthNet System/backend/app/document_extraction.py"
+ M "OneHealthNet System/backend/app/main.py"
+ M "OneHealthNet System/backend/app/routers/assessments.py"
+ M "OneHealthNet System/backend/app/schemas.py"
+ M "OneHealthNet System/backend/app/services/llm_service.py"
+ M "OneHealthNet System/backend/tests/test_rag_synthetic_pipeline.py"
+ M "OneHealthNet System/frontend/index.html"
+ M "OneHealthNet System/frontend/package-lock.json"
+ M "OneHealthNet System/frontend/src/api/client.js"
+ M "OneHealthNet System/frontend/src/components/DocumentUpload.vue"
+ M "OneHealthNet System/frontend/src/components/HeroVisual.vue"
+ M "OneHealthNet System/frontend/src/components/NextStepsPanel.vue"
+ M "OneHealthNet System/frontend/src/router/index.js"
+ M "OneHealthNet System/frontend/src/store/progress.js"
+ M "OneHealthNet System/frontend/src/views/AssessmentPage.vue"
+ M "OneHealthNet System/frontend/src/views/LandingPage.vue"
+ M "OneHealthNet System/frontend/src/views/ProgressPage.vue"
+ M "OneHealthNet System/frontend/src/views/RecommendationsPage.vue"
+ M "OneHealthNet System/frontend/src/views/ResultsPage.vue"
+?? "OneHealthNet System/.feature_aware_patch_backup_20261218_215706/"
+?? "OneHealthNet System/.ohn_cide_checkpoint_backup_20261218_210446/"
+?? "OneHealthNet System/.patch_backups/"
+?? "OneHealthNet System/_onehealthnet_patch_backup_20261218_235645_847293/"
+?? "OneHealthNet System/backend/DEV_RAG_PIPELINE_GUIDE.md"
+?? "OneHealthNet System/backend/app/dev_rag_discovery_builder.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_investigation_matcher.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_simulator.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_simulator.py.bak.20261218_174602"
+?? "OneHealthNet System/backend/app/dev_rag_pdf_candidates.py"
+?? "OneHealthNet System/backend/app/dev_rag_pipeline.py"
+?? "OneHealthNet System/backend/app/dev_rag_post_prediction_catalogue.py"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak.20261218_181344"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak.20261218_181735"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak_cide_no_llm_20261219_001010_890"
+?? "OneHealthNet System/backend/app/dev_rag_stage1_evaluator.py"
+?? "OneHealthNet System/backend/app/response_schemas.py"
+?? "OneHealthNet System/backend/app/routers/dev_rag_preview.py"
+?? "OneHealthNet System/backend/app/services/preparation_guide.py"
+?? "OneHealthNet System/backend/examples/"
+?? "OneHealthNet System/backend/requirements-dev-rag.txt"
+?? "OneHealthNet System/backend/tests/fixtures/"
+?? "OneHealthNet System/backend/tests/test_dev_rag_discovery_builder.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_feature_simulator.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_feature_simulator_dynamic_rules.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_pdf_candidates.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_pdf_candidates_v2.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_pipeline.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_preview_adapter.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_rule_discovery.py"
+?? "OneHealthNet System/backend/tests/test_dev_rag_rule_discovery.py.bak.20261218_181344"
+?? "OneHealthNet System/backend/tests/test_dev_rag_rule_discovery.py.bak.20261218_181735"
+?? "OneHealthNet System/backend/tests/test_dev_rag_stage1_evaluator.py"
+?? "OneHealthNet System/backend/tests/test_document_extraction_enhanced.py"
+?? "OneHealthNet System/backend/tests/test_preparation_guide.py"
+?? "OneHealthNet System/frontend/public/"
+?? "OneHealthNet System/frontend/scripts/"
+?? "OneHealthNet System/frontend/src/api/client.js.bak_preparation_loading_20261219_002526_766"
+?? "OneHealthNet System/frontend/src/components/PostPredictionCandidates.vue"
+?? "OneHealthNet System/frontend/src/views/RecommendationsPage.vue.bak_preparation_loading_20261219_002526_766"
+?? _phase0/
+unpushed (vs upstream, if any):
+ignored-but-present (first 40):
+ M "OneHealthNet System/backend/.env.example"
+ M "OneHealthNet System/backend/app/core/config.py"
+ M "OneHealthNet System/backend/app/document_extraction.py"
+ M "OneHealthNet System/backend/app/main.py"
+ M "OneHealthNet System/backend/app/routers/assessments.py"
+ M "OneHealthNet System/backend/app/schemas.py"
+ M "OneHealthNet System/backend/app/services/llm_service.py"
+ M "OneHealthNet System/backend/tests/test_rag_synthetic_pipeline.py"
+ M "OneHealthNet System/frontend/index.html"
+ M "OneHealthNet System/frontend/package-lock.json"
+ M "OneHealthNet System/frontend/src/api/client.js"
+ M "OneHealthNet System/frontend/src/components/DocumentUpload.vue"
+ M "OneHealthNet System/frontend/src/components/HeroVisual.vue"
+ M "OneHealthNet System/frontend/src/components/NextStepsPanel.vue"
+ M "OneHealthNet System/frontend/src/router/index.js"
+ M "OneHealthNet System/frontend/src/store/progress.js"
+ M "OneHealthNet System/frontend/src/views/AssessmentPage.vue"
+ M "OneHealthNet System/frontend/src/views/LandingPage.vue"
+ M "OneHealthNet System/frontend/src/views/ProgressPage.vue"
+ M "OneHealthNet System/frontend/src/views/RecommendationsPage.vue"
+ M "OneHealthNet System/frontend/src/views/ResultsPage.vue"
+?? "OneHealthNet System/.feature_aware_patch_backup_20261218_215706/"
+?? "OneHealthNet System/.ohn_cide_checkpoint_backup_20261218_210446/"
+?? "OneHealthNet System/.patch_backups/"
+?? "OneHealthNet System/_onehealthnet_patch_backup_20261218_235645_847293/"
+?? "OneHealthNet System/backend/DEV_RAG_PIPELINE_GUIDE.md"
+?? "OneHealthNet System/backend/app/dev_rag_discovery_builder.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_investigation_matcher.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_simulator.py"
+?? "OneHealthNet System/backend/app/dev_rag_feature_simulator.py.bak.20261218_174602"
+?? "OneHealthNet System/backend/app/dev_rag_pdf_candidates.py"
+?? "OneHealthNet System/backend/app/dev_rag_pipeline.py"
+?? "OneHealthNet System/backend/app/dev_rag_post_prediction_catalogue.py"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak.20261218_181344"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak.20261218_181735"
+?? "OneHealthNet System/backend/app/dev_rag_rule_discovery.py.bak_cide_no_llm_20261219_001010_890"
+?? "OneHealthNet System/backend/app/dev_rag_stage1_evaluator.py"
+?? "OneHealthNet System/backend/app/response_schemas.py"
+?? "OneHealthNet System/backend/app/routers/dev_rag_preview.py"
+===== C:/Mir/OneHealthNet-Local =====
+branch: main
+remote:
+origin	https://github.com/ItzMir/OneHealthNet-Local-Research.git (fetch)
+origin	https://github.com/ItzMir/OneHealthNet-Local-Research.git (push)
+last 8 commits:
+fe07bda Upload OneHealthNet local research corpus and experiments
+uncommitted (status --porcelain):
+?? CIDE_Actual_Builder_Source.zip
+?? CIDE_Actual_Builder_Source/
+?? OneHealthNet_CIDE_Integration_Context.zip
+?? _CIDE_PDF_LAYOUT_CONTEXT_PATCH/
+?? cide_checkpoint_20261218_203420/
+?? dev_rag_expanded_20261218_014916/cide_checkpoint/
+?? dev_rag_expanded_20261218_014916/feature_investigation_rules.json
+unpushed (vs upstream, if any):
+ignored-but-present (first 40):
+?? CIDE_Actual_Builder_Source.zip
+?? CIDE_Actual_Builder_Source/
+?? OneHealthNet_CIDE_Integration_Context.zip
+?? _CIDE_PDF_LAYOUT_CONTEXT_PATCH/
+?? cide_checkpoint_20261218_203420/
+?? dev_rag_expanded_20261218_014916/cide_checkpoint/
+?? dev_rag_expanded_20261218_014916/feature_investigation_rules.json

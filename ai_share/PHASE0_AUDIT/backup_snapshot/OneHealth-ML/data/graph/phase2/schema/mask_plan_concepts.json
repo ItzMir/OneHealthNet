@@ -1,0 +1,42 @@
+{
+  "D_DIABETES": [
+    "C_FASTING_GLUCOSE",
+    "C_HBA1C"
+  ],
+  "D_HYPERTENSION": [
+    "C_DIASTOLIC_BP",
+    "C_SYSTOLIC_BP"
+  ],
+  "D_CKD": [
+    "C_DIALYSIS_12M",
+    "C_SERUM_CREATININE",
+    "C_URINE_ACR",
+    "C_WEAK_KIDNEYS_HISTORY"
+  ],
+  "D_DYSLIPIDEMIA": [
+    "C_HDL_CHOLESTEROL",
+    "C_TOTAL_CHOLESTEROL",
+    "C_TRIGLYCERIDES"
+  ],
+  "D_CVD": [
+    "C_ANGINA_HISTORY",
+    "C_CHD_HISTORY",
+    "C_CHF_HISTORY",
+    "C_MI_HISTORY",
+    "C_STROKE_HISTORY"
+  ],
+  "D_METABOLIC_SYNDROME": [
+    "C_DIASTOLIC_BP",
+    "C_FASTING_GLUCOSE",
+    "C_HDL_CHOLESTEROL",
+    "C_SYSTOLIC_BP",
+    "C_TRIGLYCERIDES",
+    "C_WAIST_CIRCUMFERENCE"
+  ],
+  "D_LIVER_DISEASE": [
+    "C_ALT",
+    "C_AST",
+    "C_BMI",
+    "C_GGT"
+  ]
+}

@@ -1,0 +1,287 @@
+source_id,source_type,relation,target_id,target_type,evidence_ids,mechanism_strength,graph_layer,review_status,notes
+RIDAGEYR,feature,maps_to,C_AGE,concept,,,predictive,draft,Non-modifiable demographic risk factor
+RIAGENDR,feature,maps_to,C_BIOLOGICAL_SEX,concept,,,predictive,draft,Categorical 1=Male 2=Female
+RIDRETH3,feature,maps_to,C_RACE_ETHNICITY,concept,,,predictive,draft,Optional for fairness-restricted models
+INDFMPIR,feature,maps_to,C_POVERTY_INCOME_RATIO,concept,,,predictive,draft,Socioeconomic indicator
+DMDEDUC2,feature,maps_to,C_EDUCATION_LEVEL,concept,,,predictive,draft,Health literacy proxy
+DMDMARTL,feature,maps_to,C_MARITAL_STATUS,concept,,,predictive,draft,Social context indicator
+DMDBORN4,feature,maps_to,C_BIRTH_COUNTRY,concept,,,predictive,draft,Environmental/cultural context
+DMDYRSUS,feature,maps_to,C_YEARS_IN_US,concept,,,predictive,draft,Acculturation indicator
+INDHHIN2,feature,maps_to,C_HOUSEHOLD_INCOME,concept,,,predictive,draft,Complementary to INDFMPIR
+DMDHHSIZ,feature,maps_to,C_HOUSEHOLD_SIZE,concept,,,predictive,draft,Living context indicator
+RIDEXMON,feature,maps_to,C_EXAM_SEASON,concept,,,predictive,draft,Marked optional/experimental in catalog
+BMXARMC,feature,maps_to,C_ARM_CIRCUMFERENCE,concept,,,predictive,draft,Nutritional status indicator
+BMXARML,feature,maps_to,C_UPPER_ARM_LENGTH,concept,,,predictive,draft,Auxiliary body-proportions measure
+BMXBMI,feature,maps_to,C_BMI,concept,,,predictive,draft,Strong metabolic risk factor; liver label component
+BMXHIP,feature,maps_to,C_HIP_CIRCUMFERENCE,concept,,,predictive,draft,Central adiposity component
+BMXHT,feature,maps_to,C_HEIGHT,concept,,,predictive,draft,Body size
+BMXLEG,feature,maps_to,C_UPPER_LEG_LENGTH,concept,,,predictive,draft,Auxiliary body-proportions measure
+BMXWAIST,feature,maps_to,C_WAIST_CIRCUMFERENCE,concept,,,predictive,draft,Central adiposity; MetS label component
+BMXWT,feature,maps_to,C_BODY_WEIGHT,concept,,,predictive,draft,Body size
+BPXDI1,feature,maps_to,C_DIASTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXDI2,feature,maps_to,C_DIASTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXDI3,feature,maps_to,C_DIASTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXDI4,feature,maps_to,C_DIASTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXPLS,feature,maps_to,C_RESTING_PULSE_RATE,concept,,,predictive,draft,Universal vital sign; conservatively masked for HTN
+BPXPULS,feature,maps_to,C_PULSE_REGULARITY,concept,,,predictive,draft,Arrhythmia indicator
+BPXSY1,feature,maps_to,C_SYSTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXSY2,feature,maps_to,C_SYSTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXSY3,feature,maps_to,C_SYSTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+BPXSY4,feature,maps_to,C_SYSTOLIC_BP,concept,,,predictive,draft,HTN label source; MetS component
+LBDHDD,feature,maps_to,C_HDL_CHOLESTEROL,concept,,,predictive,draft,Dyslipidemia label source; MetS component
+LBXGH,feature,maps_to,C_HBA1C,concept,,,predictive,draft,Diabetes label source
+LBXGLU,feature,maps_to,C_FASTING_GLUCOSE,concept,,,predictive,draft,Diabetes label source; MetS component
+LBXHGB,feature,maps_to,C_HEMOGLOBIN,concept,,,predictive,draft,Anemia predictor
+LBXHSCRP,feature,maps_to,C_HSCRP,concept,,,predictive,draft,Systemic inflammation marker
+LBXIN,feature,maps_to,C_FASTING_INSULIN,concept,,,predictive,draft,Direct insulin resistance biomarker
+LBXLYPCT,feature,maps_to,C_LYMPHOCYTE_PCT,concept,,,predictive,draft,NLR component
+LBXNEPCT,feature,maps_to,C_NEUTROPHIL_PCT,concept,,,predictive,draft,NLR component
+LBXPLTSI,feature,maps_to,C_PLATELET_COUNT,concept,,,predictive,draft,Inflammation/thrombosis marker
+LBXRDW,feature,maps_to,C_RDW,concept,,,predictive,draft,Mortality predictor
+LBXSAL,feature,maps_to,C_SERUM_ALBUMIN,concept,,,predictive,draft,Nutritional and liver synthetic function
+LBXSAPSI,feature,maps_to,C_ALP,concept,,,predictive,draft,Liver/bone marker
+LBXSASSI,feature,maps_to,C_AST,concept,,,predictive,draft,Liver label component
+LBXSATSI,feature,maps_to,C_ALT,concept,,,predictive,draft,Liver label component
+LBXSBU,feature,maps_to,C_BUN,concept,,,predictive,draft,Osmolality component; post-audit leakage for diabetes and MetS
+LBXSC3SI,feature,maps_to,C_BICARBONATE,concept,,,predictive,draft,Metabolic acidosis indicator
+LBXSCA,feature,maps_to,C_SERUM_CALCIUM,concept,,,predictive,draft,Calcium-phosphate metabolism
+LBXSCK,feature,maps_to,C_CREATINE_KINASE,concept,,,predictive,draft,Muscle injury marker
+LBXSCLSI,feature,maps_to,C_SERUM_CHLORIDE,concept,,,predictive,draft,Electrolyte balance
+LBXSCR,feature,maps_to,C_SERUM_CREATININE,concept,,,predictive,draft,eGFR component; CKD label source
+LBXSGB,feature,maps_to,C_GLOBULIN,concept,,,predictive,draft,Immune/inflammatory marker
+LBXSGTSI,feature,maps_to,C_GGT,concept,,,predictive,draft,Liver label component
+LBXSIR,feature,maps_to,C_SERUM_IRON,concept,,,predictive,draft,Anemia marker
+LBXSKSI,feature,maps_to,C_SERUM_POTASSIUM,concept,,,predictive,draft,CKD complication marker
+LBXSLDSI,feature,maps_to,C_LDH,concept,,,predictive,draft,Tissue injury marker
+LBXSNASI,feature,maps_to,C_SERUM_SODIUM,concept,,,predictive,draft,Osmolality component; post-audit leakage for diabetes and MetS
+LBXSOSSI,feature,maps_to,C_SERUM_OSMOLALITY,concept,,,predictive,draft,Derived; osmolality=1.86*Na+glucose/18+BUN/2.8+9; post-audit leakage
+LBXSPH,feature,maps_to,C_SERUM_PHOSPHORUS,concept,,,predictive,draft,CKD progression marker
+LBXSTB,feature,maps_to,C_TOTAL_BILIRUBIN,concept,,,predictive,draft,Liver function
+LBXSTP,feature,maps_to,C_TOTAL_PROTEIN,concept,,,predictive,draft,Nutritional status
+LBXSUA,feature,maps_to,C_URIC_ACID,concept,,,predictive,draft,Metabolic marker
+LBXTC,feature,maps_to,C_TOTAL_CHOLESTEROL,concept,,,predictive,draft,Dyslipidemia label source
+LBXTR,feature,maps_to,C_TRIGLYCERIDES,concept,,,predictive,draft,Dyslipidemia label source; MetS component
+LBXWBCSI,feature,maps_to,C_WBC_COUNT,concept,,,predictive,draft,Inflammation marker
+URDACT,feature,maps_to,C_URINE_ACR,concept,,,predictive,draft,CKD label source
+ALQ111,feature,maps_to,C_ALCOHOL_EVER,concept,,,predictive,draft,Alcohol exposure indicator
+ALQ121,feature,maps_to,C_ALCOHOL_FREQUENCY,concept,,,predictive,draft,Alcohol exposure
+ALQ130,feature,maps_to,C_ALCOHOL_DRINKS_PER_DAY,concept,,,predictive,draft,Alcohol intensity
+ALQ142,feature,maps_to,C_ALCOHOL_BINGE_FREQUENCY,concept,,,predictive,draft,Binge pattern
+ALQ151,feature,maps_to,C_ALCOHOL_LIFETIME_HEAVY,concept,,,predictive,draft,Cumulative alcohol exposure
+DBD895,feature,maps_to,C_DIET_MEALS_AWAY,concept,,,predictive,draft,Dietary exposure
+DBD900,feature,maps_to,C_DIET_FAST_FOOD,concept,,,predictive,draft,Dietary exposure
+DBD905,feature,maps_to,C_DIET_READY_TO_EAT,concept,,,predictive,draft,Convenience food reliance
+DBD910,feature,maps_to,C_DIET_FROZEN_MEALS,concept,,,predictive,draft,Ultra-processed food marker
+DBQ197,feature,maps_to,C_DIET_MILK_FREQUENCY,concept,,,predictive,draft,Dairy intake proxy
+DBQ700,feature,maps_to,C_DIET_SELF_RATED_QUALITY,concept,,,predictive,draft,Global diet rating
+DID040,feature,maps_to,C_DIABETES_DIAGNOSIS_AGE,concept,,,predictive,draft,Used to derive diabetes duration; post-audit leakage for diabetes
+DIQ080,feature,maps_to,C_DIABETES_RETINOPATHY_HISTORY,concept,,,predictive,draft,Microvascular complication; leakage for diabetes
+DIQ160,feature,maps_to,C_PREDIABETES_AWARENESS,concept,,,predictive,draft,Prediabetes awareness; leakage for diabetes
+HSD010,feature,maps_to,C_SELF_RATED_HEALTH,concept,,,predictive,draft,Universal health perception
+KIQ022,feature,maps_to,C_WEAK_KIDNEYS_HISTORY,concept,,,predictive,draft,CKD label source
+KIQ025,feature,maps_to,C_DIALYSIS_12M,concept,,,predictive,draft,CKD label source
+KIQ026,feature,maps_to,C_KIDNEY_STONES_HISTORY,concept,,,predictive,draft,Metabolic marker
+MCQ160B,feature,maps_to,C_CHF_HISTORY,concept,,,predictive,draft,CVD label source
+MCQ160C,feature,maps_to,C_CHD_HISTORY,concept,,,predictive,draft,CVD label source
+MCQ160D,feature,maps_to,C_ANGINA_HISTORY,concept,,,predictive,draft,CVD label source
+MCQ160E,feature,maps_to,C_MI_HISTORY,concept,,,predictive,draft,CVD label source
+MCQ160F,feature,maps_to,C_STROKE_HISTORY,concept,,,predictive,draft,CVD label source
+MCQ160L,feature,maps_to,C_LIVER_CONDITION_HISTORY,concept,,,predictive,draft,"Master_Feature_Catalog labels MCQ160L as supplementary liver label, but label_generation.py uses only ALT/AST/GGT+BMI. Defer to Phase 1C clinician review whether it should be a liver label source."
+MCQ300A,feature,maps_to,C_FAMILY_HISTORY_PREMATURE_MI,concept,,,predictive,draft,Established CVD risk factor; conservative masking per leakage map
+MCQ300C,feature,maps_to,C_FAMILY_HISTORY_DIABETES,concept,,,predictive,draft,Established diabetes risk factor; conservative masking per leakage map
+PAD680,feature,maps_to,C_SEDENTARY_TIME,concept,,,predictive,draft,Independent cardiometabolic risk
+PAQ605,feature,maps_to,C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,concept,,,predictive,draft,Activity exposure
+PAQ620,feature,maps_to,C_PHYSICAL_ACTIVITY_MODERATE_WORK,concept,,,predictive,draft,Activity exposure
+PAQ635,feature,maps_to,C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,concept,,,predictive,draft,Activity exposure
+PAQ650,feature,maps_to,C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,concept,,,predictive,draft,Activity exposure
+PAQ665,feature,maps_to,C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,concept,,,predictive,draft,Activity exposure
+SMD030,feature,maps_to,C_SMOKING_ONSET_AGE,concept,,,predictive,draft,Cumulative tobacco exposure
+SMD057,feature,maps_to,C_SMOKING_INTENSITY_FORMER,concept,,,predictive,draft,Historical smoking intensity
+SMD650,feature,maps_to,C_SMOKING_INTENSITY_CURRENT,concept,,,predictive,draft,Current smoking intensity
+SMQ020,feature,maps_to,C_SMOKING_EVER,concept,,,predictive,draft,Standard ever-smoker definition
+SMQ040,feature,maps_to,C_SMOKING_CURRENT_STATUS,concept,,,predictive,draft,Current smoking status
+SMQ890,feature,maps_to,C_TOBACCO_CIGAR_EVER,concept,,,predictive,draft,Alternative tobacco exposure
+SMQ900,feature,maps_to,C_TOBACCO_ECIG_EVER,concept,,,predictive,draft,Emerging tobacco exposure
+SMQ910,feature,maps_to,C_TOBACCO_SMOKELESS_EVER,concept,,,predictive,draft,Alternative tobacco exposure
+C_HBA1C,concept,measures,BP_GLUCOSE_REGULATION,process,ADA2024;Williams,,predictive,draft,Glycated hemoglobin reflects chronic glucose exposure
+C_FASTING_GLUCOSE,concept,measures,BP_GLUCOSE_REGULATION,process,ADA2024;NCEP2001,,predictive,draft,Direct glucose measurement
+C_FASTING_GLUCOSE,concept,measures,BP_INSULIN_SENSITIVITY,process,ADA2024;Williams,,predictive,draft,Fasting glucose participates in insulin-resistance phenotype
+C_FASTING_INSULIN,concept,measures,BP_INSULIN_SENSITIVITY,process,ADA2024;Williams,,predictive,draft,Direct insulin resistance biomarker
+C_DIABETES_DIAGNOSIS_AGE,concept,measures,BP_GLUCOSE_REGULATION,process,ADA2024;Williams,,predictive,draft,Diabetes duration reflects cumulative glucose exposure
+C_HDL_CHOLESTEROL,concept,measures,BP_LIPID_METABOLISM,process,NCEP2001;Grundy2005,,predictive,draft,HDL is a lipid-metabolism marker
+C_TOTAL_CHOLESTEROL,concept,measures,BP_LIPID_METABOLISM,process,NCEP2001;Grundy2005,,predictive,draft,Total cholesterol is a lipid marker
+C_TRIGLYCERIDES,concept,measures,BP_LIPID_METABOLISM,process,NCEP2001;Grundy2005,,predictive,draft,Triglycerides are a lipid marker
+C_URIC_ACID,concept,measures,BP_URIC_ACID_METABOLISM,process,Harrison,,predictive,draft,Serum urate reflects uric-acid handling
+C_ALT,concept,measures,BP_HEPATIC_FUNCTION,process,AASLD2018;Harrison,,predictive,draft,Hepatocellular injury marker
+C_AST,concept,measures,BP_HEPATIC_FUNCTION,process,AASLD2018;Harrison,,predictive,draft,Hepatic (and muscle) injury marker
+C_GGT,concept,measures,BP_HEPATIC_FUNCTION,process,AASLD2018;Harrison,,predictive,draft,Biliary/hepatic enzyme
+C_TOTAL_BILIRUBIN,concept,measures,BP_HEPATIC_FUNCTION,process,Harrison,,predictive,draft,Hepatic clearance marker
+C_ALP,concept,measures,BP_HEPATIC_FUNCTION,process,Harrison,,predictive,draft,Hepatobiliary/bone enzyme
+C_LIVER_CONDITION_HISTORY,concept,measures,BP_HEPATIC_FUNCTION,process,AASLD2018,,predictive,draft,Self-reported liver condition reflects hepatic state
+C_SERUM_ALBUMIN,concept,measures,BP_PROTEIN_SYNTHESIS,process,Harrison;AASLD2018,,predictive,draft,Hepatic synthetic product
+C_TOTAL_PROTEIN,concept,measures,BP_PROTEIN_SYNTHESIS,process,Harrison,,predictive,draft,Hepatic and immune product
+C_GLOBULIN,concept,measures,BP_PROTEIN_SYNTHESIS,process,Harrison,,predictive,draft,Immune and hepatic protein
+C_BMI,concept,measures,BP_ADIPOSITY,process,NCEP2001;Grundy2005,,predictive,draft,Body mass index
+C_WAIST_CIRCUMFERENCE,concept,measures,BP_ADIPOSITY,process,Grundy2005,,predictive,draft,Central adiposity
+C_HIP_CIRCUMFERENCE,concept,measures,BP_ADIPOSITY,process,Harrison,,predictive,draft,Body fat distribution
+C_BODY_WEIGHT,concept,measures,BP_ADIPOSITY,process,NCEP2001,,predictive,draft,Body weight component of BMI
+C_ARM_CIRCUMFERENCE,concept,measures,BP_ADIPOSITY,process,Harrison,,predictive,draft,Nutritional/body composition
+C_HEIGHT,concept,measures,BP_ADIPOSITY,process,NCEP2001,,predictive,draft,BMI component
+C_UPPER_ARM_LENGTH,concept,measures,BP_MINERAL_BONE_METABOLISM,process,Harrison,,predictive,draft,Skeletal growth and proportions
+C_UPPER_LEG_LENGTH,concept,measures,BP_MINERAL_BONE_METABOLISM,process,Harrison,,predictive,draft,Skeletal growth and proportions
+C_SYSTOLIC_BP,concept,measures,BP_BP_REGULATION,process,ACCAHA2017;WHO_CVD,,predictive,draft,Direct BP component
+C_DIASTOLIC_BP,concept,measures,BP_BP_REGULATION,process,ACCAHA2017;WHO_CVD,,predictive,draft,Direct BP component
+C_RESTING_PULSE_RATE,concept,measures,BP_CARDIAC_FUNCTION,process,ACCAHA2017;Framingham,,predictive,draft,Resting heart rate
+C_PULSE_REGULARITY,concept,measures,BP_CARDIAC_FUNCTION,process,ACCAHA2017,,predictive,draft,Arrhythmia indicator
+C_CHF_HISTORY,concept,measures,BP_CARDIAC_FUNCTION,process,Framingham;WHO_CVD,,predictive,draft,Self-report of pump failure
+C_CHD_HISTORY,concept,measures,BP_MYOCARDIAL_ISCHEMIA,process,Framingham;WHO_CVD,,predictive,draft,Self-report of coronary ischemia
+C_ANGINA_HISTORY,concept,measures,BP_MYOCARDIAL_ISCHEMIA,process,Framingham;ACCAHA2017,,predictive,draft,Angina is an ischemic symptom
+C_MI_HISTORY,concept,measures,BP_MYOCARDIAL_ISCHEMIA,process,Framingham;WHO_CVD,,predictive,draft,MI is an ischemic event
+C_STROKE_HISTORY,concept,measures,BP_ATHEROSCLEROSIS,process,WHO_CVD;Framingham,,predictive,draft,Stroke is an atherothrombotic endpoint
+C_SERUM_SODIUM,concept,measures,BP_BP_ELECTROLYTE_BALANCE,process,Harrison;ACCAHA2017,,predictive,draft,Electrolyte/osmolar balance; deliberately NOT linked to glucose branch
+C_SERUM_OSMOLALITY,concept,measures,BP_BP_ELECTROLYTE_BALANCE,process,Harrison;ACCAHA2017,,predictive,draft,Osmolality; leakage safeguard - not on glucose branch
+C_SERUM_POTASSIUM,concept,measures,BP_BP_ELECTROLYTE_BALANCE,process,Harrison;KDIGO2024,,predictive,draft,Electrolyte balance
+C_SERUM_CHLORIDE,concept,measures,BP_BP_ELECTROLYTE_BALANCE,process,Harrison,,predictive,draft,Electrolyte balance
+C_SERUM_CREATININE,concept,measures,BP_RENAL_FILTRATION,process,KDIGO2024;CKDEPI2021,,predictive,draft,eGFR substrate
+C_BUN,concept,measures,BP_RENAL_FILTRATION,process,KDIGO2024,,predictive,draft,Reflects filtration; leakage safeguard - no glucose branch link
+C_URINE_ACR,concept,measures,BP_RENAL_TUBULAR_FUNCTION,process,KDIGO2024;Harrison,,predictive,draft,Albuminuria marker
+C_KIDNEY_STONES_HISTORY,concept,measures,BP_RENAL_TUBULAR_FUNCTION,process,Harrison,,predictive,draft,Stone disease reflects tubular/mineral handling
+C_WEAK_KIDNEYS_HISTORY,concept,measures,BP_RENAL_FILTRATION,process,KDIGO2024,,predictive,draft,Self-report of kidney dysfunction
+C_DIALYSIS_12M,concept,measures,BP_RENAL_FILTRATION,process,KDIGO2024,,predictive,draft,Dialysis indicates renal failure
+C_BICARBONATE,concept,measures,BP_ACID_BASE_BALANCE,process,KDIGO2024;Harrison,,predictive,draft,Metabolic acidosis marker
+C_SERUM_CALCIUM,concept,measures,BP_MINERAL_BONE_METABOLISM,process,KDIGO2024;Harrison,,predictive,draft,Calcium-phosphate axis
+C_SERUM_PHOSPHORUS,concept,measures,BP_MINERAL_BONE_METABOLISM,process,KDIGO2024;Harrison,,predictive,draft,Calcium-phosphate axis
+C_HSCRP,concept,measures,BP_SYSTEMIC_INFLAMMATION,process,Ridker2003;Harrison,,predictive,draft,Systemic inflammation marker
+C_WBC_COUNT,concept,measures,BP_SYSTEMIC_INFLAMMATION,process,Ridker2003;Harrison,,predictive,draft,Inflammatory marker
+C_WBC_COUNT,concept,measures,BP_IMMUNE_RESPONSE,process,Harrison,,predictive,draft,Leukocyte count
+C_LYMPHOCYTE_PCT,concept,measures,BP_IMMUNE_RESPONSE,process,Harrison,,predictive,draft,Leukocyte differential
+C_NEUTROPHIL_PCT,concept,measures,BP_IMMUNE_RESPONSE,process,Harrison,,predictive,draft,Leukocyte differential
+C_LDH,concept,measures,BP_SYSTEMIC_INFLAMMATION,process,Harrison,,predictive,draft,Nonspecific tissue-damage / inflammation marker
+C_HEMOGLOBIN,concept,measures,BP_HEMATOPOIESIS,process,Harrison;KDIGO2024,,predictive,draft,Erythropoiesis endpoint
+C_PLATELET_COUNT,concept,measures,BP_HEMATOPOIESIS,process,Harrison,,predictive,draft,Thrombopoiesis
+C_RDW,concept,measures,BP_HEMATOPOIESIS,process,Harrison,,predictive,draft,Erythrocyte size variability
+C_SERUM_IRON,concept,measures,BP_IRON_METABOLISM,process,Harrison,,predictive,draft,Iron status
+C_CREATINE_KINASE,concept,measures,BP_MUSCLE_METABOLISM,process,Harrison,,predictive,draft,Muscle injury marker
+C_DIABETES_RETINOPATHY_HISTORY,concept,measures,BP_VASCULAR_ENDOTHELIAL_FUNCTION,process,ADA2024;Harrison,,predictive,draft,Microvascular complication
+C_SMOKING_EVER,concept,measures,EXP_TOBACCO_EXPOSURE,process,WHO_CVD;Framingham,,predictive,draft,Ever-smoker
+C_SMOKING_CURRENT_STATUS,concept,measures,EXP_TOBACCO_EXPOSURE,process,WHO_CVD,,predictive,draft,Current smoking
+C_SMOKING_ONSET_AGE,concept,measures,EXP_TOBACCO_EXPOSURE,process,Framingham,,predictive,draft,Cumulative exposure
+C_SMOKING_INTENSITY_CURRENT,concept,measures,EXP_TOBACCO_EXPOSURE,process,Framingham,,predictive,draft,Dose response
+C_SMOKING_INTENSITY_FORMER,concept,measures,EXP_TOBACCO_EXPOSURE,process,Framingham,,predictive,draft,Historical exposure
+C_TOBACCO_CIGAR_EVER,concept,measures,EXP_TOBACCO_EXPOSURE,process,WHO_CVD,,predictive,draft,Cigar exposure
+C_TOBACCO_ECIG_EVER,concept,measures,EXP_TOBACCO_EXPOSURE,process,WHO_CVD,,predictive,draft,E-cigarette exposure
+C_TOBACCO_SMOKELESS_EVER,concept,measures,EXP_TOBACCO_EXPOSURE,process,WHO_CVD,,predictive,draft,Smokeless exposure
+C_ALCOHOL_EVER,concept,measures,EXP_ALCOHOL_EXPOSURE,process,WHO_CVD;AASLD2018,,predictive,draft,Ever-drinker
+C_ALCOHOL_FREQUENCY,concept,measures,EXP_ALCOHOL_EXPOSURE,process,WHO_CVD;AASLD2018,,predictive,draft,Drinking frequency
+C_ALCOHOL_DRINKS_PER_DAY,concept,measures,EXP_ALCOHOL_EXPOSURE,process,WHO_CVD;AASLD2018,,predictive,draft,Drinking intensity
+C_ALCOHOL_BINGE_FREQUENCY,concept,measures,EXP_ALCOHOL_EXPOSURE,process,WHO_CVD,,predictive,draft,Binge pattern
+C_ALCOHOL_LIFETIME_HEAVY,concept,measures,EXP_ALCOHOL_EXPOSURE,process,AASLD2018;WHO_CVD,,predictive,draft,Lifetime heavy exposure
+C_DIET_SELF_RATED_QUALITY,concept,measures,EXP_DIETARY_PATTERN,process,NCEP2001;WHO_CVD,,predictive,draft,Global diet rating
+C_DIET_MILK_FREQUENCY,concept,measures,EXP_DIETARY_PATTERN,process,WHO_CVD,,predictive,draft,Dairy intake proxy
+C_DIET_MEALS_AWAY,concept,measures,EXP_DIETARY_PATTERN,process,WHO_CVD,,predictive,draft,Eating-out exposure
+C_DIET_FAST_FOOD,concept,measures,EXP_DIETARY_PATTERN,process,WHO_CVD,,predictive,draft,Fast-food exposure
+C_DIET_READY_TO_EAT,concept,measures,EXP_DIETARY_PATTERN,process,WHO_CVD,,predictive,draft,Convenience food
+C_DIET_FROZEN_MEALS,concept,measures,EXP_DIETARY_PATTERN,process,WHO_CVD,,predictive,draft,Ultra-processed proxy
+C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,concept,measures,EXP_PHYSICAL_ACTIVITY,process,WHO_CVD;Grundy2005,,predictive,draft,Vigorous work
+C_PHYSICAL_ACTIVITY_MODERATE_WORK,concept,measures,EXP_PHYSICAL_ACTIVITY,process,WHO_CVD,,predictive,draft,Moderate work
+C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,concept,measures,EXP_PHYSICAL_ACTIVITY,process,WHO_CVD,,predictive,draft,Active transport
+C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,concept,measures,EXP_PHYSICAL_ACTIVITY,process,WHO_CVD,,predictive,draft,Vigorous recreation
+C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,concept,measures,EXP_PHYSICAL_ACTIVITY,process,WHO_CVD,,predictive,draft,Moderate recreation
+C_SEDENTARY_TIME,concept,measures,EXP_SEDENTARY_BEHAVIOR,process,WHO_CVD;Grundy2005,,predictive,draft,Sedentary exposure
+C_POVERTY_INCOME_RATIO,concept,measures,SOC_SOCIOECONOMIC_STATUS,process,WHO_CVD;Framingham,,predictive,draft,SES indicator
+C_HOUSEHOLD_INCOME,concept,measures,SOC_SOCIOECONOMIC_STATUS,process,WHO_CVD,,predictive,draft,SES indicator
+C_EDUCATION_LEVEL,concept,measures,SOC_SOCIOECONOMIC_STATUS,process,WHO_CVD,,predictive,draft,Health-literacy proxy
+C_MARITAL_STATUS,concept,measures,SOC_SOCIAL_CONTEXT,process,WHO_CVD,,predictive,draft,Social support
+C_HOUSEHOLD_SIZE,concept,measures,SOC_SOCIAL_CONTEXT,process,WHO_CVD,,predictive,draft,Living conditions
+C_BIRTH_COUNTRY,concept,measures,SOC_SOCIAL_CONTEXT,process,CDC_NHANES,,predictive,draft,Environmental exposure
+C_YEARS_IN_US,concept,measures,SOC_SOCIAL_CONTEXT,process,CDC_NHANES,,predictive,draft,Acculturation
+C_RACE_ETHNICITY,concept,measures,SOC_SOCIAL_CONTEXT,process,CDC_NHANES,,predictive,draft,Demographic context
+C_EXAM_SEASON,concept,measures,ENV_EXAMINATION_SEASON,process,CDC_NHANES,,predictive,draft,Biomarker confounding
+BP_GLUCOSE_REGULATION,process,contributes_to,D_DIABETES,disease,ADA2024;Williams,primary,predictive,draft,Central mechanism
+BP_INSULIN_SENSITIVITY,process,contributes_to,D_DIABETES,disease,ADA2024;Williams,primary,predictive,draft,Upstream mechanism
+BP_ADIPOSITY,process,contributes_to,D_DIABETES,disease,NCEP2001;Grundy2005,primary,predictive,draft,Obesity-diabetes axis
+BP_SYSTEMIC_INFLAMMATION,process,contributes_to,D_DIABETES,disease,Ridker2003;Harrison,contributing,predictive,draft,Inflammatory contribution
+BP_LIPID_METABOLISM,process,contributes_to,D_DIABETES,disease,NCEP2001;Grundy2005,contributing,predictive,draft,Lipid-glucose crosstalk
+EXP_DIETARY_PATTERN,process,contributes_to,D_DIABETES,disease,WHO_CVD;NCEP2001,contributing,predictive,draft,Modifiable risk
+EXP_PHYSICAL_ACTIVITY,process,contributes_to,D_DIABETES,disease,WHO_CVD,contributing,predictive,draft,Protective
+EXP_SEDENTARY_BEHAVIOR,process,contributes_to,D_DIABETES,disease,WHO_CVD,contributing,predictive,draft,Risk
+EXP_TOBACCO_EXPOSURE,process,contributes_to,D_DIABETES,disease,WHO_CVD;Framingham,contributing,predictive,draft,Risk
+SOC_SOCIOECONOMIC_STATUS,process,contributes_to,D_DIABETES,disease,WHO_CVD;Framingham,contributing,predictive,draft,SES gradient
+BP_BP_REGULATION,process,contributes_to,D_HYPERTENSION,disease,ACCAHA2017;WHO_CVD,primary,predictive,draft,Central
+BP_BP_ELECTROLYTE_BALANCE,process,contributes_to,D_HYPERTENSION,disease,ACCAHA2017;Harrison,primary,predictive,draft,Sodium/osmolality-BP axis
+BP_VASCULAR_ENDOTHELIAL_FUNCTION,process,contributes_to,D_HYPERTENSION,disease,WHO_CVD;Framingham,primary,predictive,draft,Endothelial mechanism
+BP_RENAL_FILTRATION,process,contributes_to,D_HYPERTENSION,disease,KDIGO2024,contributing,predictive,draft,Renovascular contribution
+BP_ADIPOSITY,process,contributes_to,D_HYPERTENSION,disease,NCEP2001,contributing,predictive,draft,Obesity-HTN axis
+BP_SYSTEMIC_INFLAMMATION,process,contributes_to,D_HYPERTENSION,disease,Ridker2003,contributing,predictive,draft,Inflammatory contribution
+BP_URIC_ACID_METABOLISM,process,contributes_to,D_HYPERTENSION,disease,Harrison,contributing,predictive,draft,Uric-acid / BP axis
+EXP_ALCOHOL_EXPOSURE,process,contributes_to,D_HYPERTENSION,disease,WHO_CVD;Harrison,contributing,predictive,draft,Alcohol-BP axis
+EXP_DIETARY_PATTERN,process,contributes_to,D_HYPERTENSION,disease,WHO_CVD;NCEP2001,contributing,predictive,draft,Modifiable risk
+SOC_SOCIOECONOMIC_STATUS,process,contributes_to,D_HYPERTENSION,disease,WHO_CVD,contributing,predictive,draft,SES gradient
+BP_RENAL_FILTRATION,process,contributes_to,D_CKD,disease,KDIGO2024;CKDEPI2021,primary,predictive,draft,Central
+BP_RENAL_TUBULAR_FUNCTION,process,contributes_to,D_CKD,disease,KDIGO2024,primary,predictive,draft,Albuminuria marker
+BP_ACID_BASE_BALANCE,process,contributes_to,D_CKD,disease,KDIGO2024,primary,predictive,draft,Metabolic acidosis in CKD
+BP_MINERAL_BONE_METABOLISM,process,contributes_to,D_CKD,disease,KDIGO2024,contributing,predictive,draft,CKD-MBD axis
+BP_BP_REGULATION,process,contributes_to,D_CKD,disease,KDIGO2024;ACCAHA2017,contributing,predictive,draft,Hypertensive nephropathy
+BP_GLUCOSE_REGULATION,process,contributes_to,D_CKD,disease,ADA2024;KDIGO2024,contributing,predictive,draft,Diabetic nephropathy
+BP_SYSTEMIC_INFLAMMATION,process,contributes_to,D_CKD,disease,Ridker2003;KDIGO2024,contributing,predictive,draft,Inflammatory contribution
+BP_HEMATOPOIESIS,process,contributes_to,D_CKD,disease,KDIGO2024,contributing,predictive,draft,Anemia of CKD
+BP_URIC_ACID_METABOLISM,process,contributes_to,D_CKD,disease,Harrison,contributing,predictive,draft,Uric-acid nephropathy
+BP_IRON_METABOLISM,process,contributes_to,D_CKD,disease,KDIGO2024,contributing,predictive,draft,Anemia of CKD
+BP_IMMUNE_RESPONSE,process,contributes_to,D_CKD,disease,KDIGO2024,contributing,predictive,draft,Inflammatory contribution
+BP_LIPID_METABOLISM,process,contributes_to,D_DYSLIPIDEMIA,disease,NCEP2001;Grundy2005,primary,predictive,draft,Central
+BP_HEPATIC_FUNCTION,process,contributes_to,D_DYSLIPIDEMIA,disease,AASLD2018;NCEP2001,primary,predictive,draft,Hepatic lipid output
+BP_ADIPOSITY,process,contributes_to,D_DYSLIPIDEMIA,disease,NCEP2001;Grundy2005,primary,predictive,draft,Obesity-dyslipidemia
+BP_INSULIN_SENSITIVITY,process,contributes_to,D_DYSLIPIDEMIA,disease,Grundy2005,contributing,predictive,draft,Insulin-resistant dyslipidemia
+EXP_DIETARY_PATTERN,process,contributes_to,D_DYSLIPIDEMIA,disease,NCEP2001;WHO_CVD,contributing,predictive,draft,Modifiable
+EXP_PHYSICAL_ACTIVITY,process,contributes_to,D_DYSLIPIDEMIA,disease,WHO_CVD,contributing,predictive,draft,Protective
+EXP_ALCOHOL_EXPOSURE,process,contributes_to,D_DYSLIPIDEMIA,disease,AASLD2018;NCEP2001,contributing,predictive,draft,Alcohol-lipid axis
+BP_ATHEROSCLEROSIS,process,contributes_to,D_CVD,disease,WHO_CVD;Framingham,primary,predictive,draft,Central
+BP_MYOCARDIAL_ISCHEMIA,process,contributes_to,D_CVD,disease,Framingham;ACCAHA2017,primary,predictive,draft,Central
+BP_VASCULAR_ENDOTHELIAL_FUNCTION,process,contributes_to,D_CVD,disease,WHO_CVD;Framingham,primary,predictive,draft,Endothelial
+BP_LIPID_METABOLISM,process,contributes_to,D_CVD,disease,NCEP2001;Framingham,primary,predictive,draft,Lipid risk
+BP_CARDIAC_FUNCTION,process,contributes_to,D_CVD,disease,ACCAHA2017;Framingham,contributing,predictive,draft,Heart failure / arrhythmia risk
+BP_BP_REGULATION,process,contributes_to,D_CVD,disease,ACCAHA2017;Framingham,contributing,predictive,draft,BP risk
+BP_SYSTEMIC_INFLAMMATION,process,contributes_to,D_CVD,disease,Ridker2003;Framingham,contributing,predictive,draft,Inflammatory risk
+BP_GLUCOSE_REGULATION,process,contributes_to,D_CVD,disease,ADA2024;WHO_CVD,contributing,predictive,draft,Diabetes-CVD axis
+BP_HEMATOPOIESIS,process,contributes_to,D_CVD,disease,Harrison,contributing,predictive,draft,Thrombotic risk
+BP_IRON_METABOLISM,process,contributes_to,D_CVD,disease,Harrison,contributing,predictive,draft,Iron-CVD axis
+BP_IMMUNE_RESPONSE,process,contributes_to,D_CVD,disease,Harrison,contributing,predictive,draft,Inflammatory contribution
+EXP_TOBACCO_EXPOSURE,process,contributes_to,D_CVD,disease,WHO_CVD;Framingham,primary,predictive,draft,Modifiable
+EXP_PHYSICAL_ACTIVITY,process,contributes_to,D_CVD,disease,WHO_CVD,contributing,predictive,draft,Protective
+SOC_SOCIOECONOMIC_STATUS,process,contributes_to,D_CVD,disease,WHO_CVD,contributing,predictive,draft,SES gradient
+SOC_SOCIAL_CONTEXT,process,contributes_to,D_CVD,disease,WHO_CVD,contributing,predictive,draft,Social context
+BP_GLUCOSE_REGULATION,process,contributes_to,D_METABOLIC_SYNDROME,disease,NCEP2001;Grundy2005,primary,predictive,draft,Component criterion
+BP_INSULIN_SENSITIVITY,process,contributes_to,D_METABOLIC_SYNDROME,disease,Grundy2005;ADA2024,primary,predictive,draft,Upstream
+BP_LIPID_METABOLISM,process,contributes_to,D_METABOLIC_SYNDROME,disease,NCEP2001;Grundy2005,primary,predictive,draft,Component criterion
+BP_ADIPOSITY,process,contributes_to,D_METABOLIC_SYNDROME,disease,NCEP2001;Grundy2005,primary,predictive,draft,Component criterion
+BP_BP_REGULATION,process,contributes_to,D_METABOLIC_SYNDROME,disease,ACCAHA2017;Grundy2005,primary,predictive,draft,Component criterion
+EXP_DIETARY_PATTERN,process,contributes_to,D_METABOLIC_SYNDROME,disease,WHO_CVD;Grundy2005,contributing,predictive,draft,Modifiable
+EXP_PHYSICAL_ACTIVITY,process,contributes_to,D_METABOLIC_SYNDROME,disease,WHO_CVD,contributing,predictive,draft,Protective
+EXP_SEDENTARY_BEHAVIOR,process,contributes_to,D_METABOLIC_SYNDROME,disease,WHO_CVD,contributing,predictive,draft,Risk
+BP_MUSCLE_METABOLISM,process,contributes_to,D_METABOLIC_SYNDROME,disease,Harrison;Grundy2005,contributing,predictive,draft,Skeletal muscle is the principal site of insulin-mediated glucose uptake
+BP_HEPATIC_FUNCTION,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;Harrison,primary,predictive,draft,Central
+BP_LIPID_METABOLISM,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;NCEP2001,primary,predictive,draft,Hepatic lipid
+BP_INSULIN_SENSITIVITY,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;ADA2024,primary,predictive,draft,Insulin resistance drives NAFLD
+BP_ADIPOSITY,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;Grundy2005,contributing,predictive,draft,Obesity-NAFLD
+BP_GLUCOSE_REGULATION,process,contributes_to,D_LIVER_DISEASE,disease,ADA2024;AASLD2018,contributing,predictive,draft,Diabetes-NAFLD
+BP_SYSTEMIC_INFLAMMATION,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;Ridker2003,contributing,predictive,draft,Inflammatory contribution
+BP_PROTEIN_SYNTHESIS,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;Harrison,contributing,predictive,draft,Hepatic synthetic dysfunction
+EXP_ALCOHOL_EXPOSURE,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;WHO_CVD,primary,predictive,draft,Alcohol-liver axis
+EXP_DIETARY_PATTERN,process,contributes_to,D_LIVER_DISEASE,disease,AASLD2018;WHO_CVD,contributing,predictive,draft,Modifiable
+C_AGE,concept,associated_with,D_DIABETES,disease,ADA2024;Framingham,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_HYPERTENSION,disease,ACCAHA2017,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_CKD,disease,KDIGO2024,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_DYSLIPIDEMIA,disease,NCEP2001,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_CVD,disease,Framingham;WHO_CVD,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_METABOLIC_SYNDROME,disease,Grundy2005,,predictive,draft,Age is a dominant risk factor
+C_AGE,concept,associated_with,D_LIVER_DISEASE,disease,AASLD2018,,predictive,draft,Age is a dominant risk factor
+C_BIOLOGICAL_SEX,concept,associated_with,D_CVD,disease,Framingham;WHO_CVD,,predictive,draft,Sex-specific CVD risk profile
+C_BIOLOGICAL_SEX,concept,associated_with,D_CKD,disease,KDIGO2024,,predictive,draft,Sex-specific CKD progression
+C_FAMILY_HISTORY_PREMATURE_MI,concept,risk_factor_for,D_CVD,disease,Framingham;ACCAHA2017,,predictive,draft,Family history of premature MI; risk-factor edge (not a diagnostic criterion)
+C_FAMILY_HISTORY_DIABETES,concept,risk_factor_for,D_DIABETES,disease,ADA2024,,predictive,draft,Family history of diabetes; risk-factor edge (not a diagnostic criterion)
+C_SELF_RATED_HEALTH,concept,associated_with,D_DIABETES,disease,WHO_CVD;CDC_NHANES,,predictive,draft,Self-rated health association
+C_SELF_RATED_HEALTH,concept,associated_with,D_CVD,disease,WHO_CVD;CDC_NHANES,,predictive,draft,Self-rated health association
+C_SELF_RATED_HEALTH,concept,associated_with,D_CKD,disease,KDIGO2024;CDC_NHANES,,predictive,draft,Self-rated health association
+C_SELF_RATED_HEALTH,concept,associated_with,D_METABOLIC_SYNDROME,disease,Grundy2005;CDC_NHANES,,predictive,draft,Self-rated health association
+C_PREDIABETES_AWARENESS,concept,associated_with,D_DIABETES,disease,ADA2024,,predictive,draft,Prediabetes awareness predicts incident diabetes
+C_LIVER_CONDITION_HISTORY,concept,associated_with,D_LIVER_DISEASE,disease,AASLD2018,,predictive,draft,Self-report of liver condition; needs_review due to catalog/deployed inconsistency

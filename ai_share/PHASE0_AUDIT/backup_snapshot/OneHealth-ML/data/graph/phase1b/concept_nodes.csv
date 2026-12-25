@@ -1,0 +1,99 @@
+concept_id,concept_label,concept_type,measurement_domain,clinical_category,primary_loinc,primary_snomed,source_features,source_feature_count,evidence_status_aggregate,notes
+C_AGE,Age at screening,demographic_attribute,questionnaire,Demographic,30525-0,424144002,RIDAGEYR,1,guideline_aligned,Non-modifiable demographic risk factor
+C_ALCOHOL_BINGE_FREQUENCY,Binge drinking frequency past 12 months,behavioral_construct,questionnaire,Alcohol Risk Behavior,to_be_assigned,to_be_assigned,ALQ142,1,literature_supported,Binge pattern
+C_ALCOHOL_DRINKS_PER_DAY,Average drinks per drinking day,behavioral_construct,questionnaire,Alcohol Intensity,to_be_assigned,to_be_assigned,ALQ130,1,literature_supported,Alcohol intensity
+C_ALCOHOL_EVER,Ever had at least one alcoholic drink,behavioral_construct,questionnaire,Alcohol History,to_be_assigned,to_be_assigned,ALQ111,1,literature_supported,Alcohol exposure indicator
+C_ALCOHOL_FREQUENCY,Alcohol drinking frequency past 12 months,behavioral_construct,questionnaire,Alcohol Consumption,to_be_assigned,to_be_assigned,ALQ121,1,literature_supported,Alcohol exposure
+C_ALCOHOL_LIFETIME_HEAVY,Lifetime heavy drinking history,behavioral_construct,questionnaire,Alcohol History,to_be_assigned,to_be_assigned,ALQ151,1,literature_supported,Cumulative alcohol exposure
+C_ALP,Alkaline phosphatase,laboratory_measurement,laboratory,Liver,6768-6,to_be_assigned,LBXSAPSI,1,literature_supported,Liver/bone marker
+C_ALT,Alanine aminotransferase,laboratory_measurement,laboratory,Liver,1742-6,to_be_assigned,LBXSATSI,1,guideline_aligned,Liver label component
+C_ANGINA_HISTORY,Angina pectoris history,medical_history_construct,questionnaire,Cardiovascular History,to_be_assigned,to_be_assigned,MCQ160D,1,guideline_aligned,CVD label source
+C_ARM_CIRCUMFERENCE,Mid-upper arm circumference,anthropometric_measurement,examination,Anthropometric,to_be_assigned,to_be_assigned,BMXARMC,1,literature_supported,Nutritional status indicator
+C_AST,Aspartate aminotransferase,laboratory_measurement,laboratory,Liver,1920-8,to_be_assigned,LBXSASSI,1,guideline_aligned,Liver label component
+C_BICARBONATE,Serum bicarbonate,laboratory_measurement,laboratory,Acid-Base,1963-8,to_be_assigned,LBXSC3SI,1,literature_supported,Metabolic acidosis indicator
+C_BIOLOGICAL_SEX,Biological sex,demographic_attribute,questionnaire,Demographic,46098-0,263495000,RIAGENDR,1,guideline_aligned,Categorical 1=Male 2=Female
+C_BIRTH_COUNTRY,Country of birth,demographic_attribute,questionnaire,Demographic,to_be_assigned,to_be_assigned,DMDBORN4,1,literature_supported,Environmental/cultural context
+C_BMI,Body mass index,anthropometric_measurement,examination,Anthropometric,39156-5,60621009,BMXBMI,1,guideline_aligned,Strong metabolic risk factor; liver label component
+C_BODY_WEIGHT,Body weight,anthropometric_measurement,examination,Anthropometric,29463-7,to_be_assigned,BMXWT,1,guideline_aligned,Body size
+C_BUN,Blood urea nitrogen,laboratory_measurement,laboratory,Kidney,3094-0,to_be_assigned,LBXSBU,1,guideline_aligned,Osmolality component; post-audit leakage for diabetes and MetS
+C_CHD_HISTORY,Coronary heart disease history,medical_history_construct,questionnaire,Cardiovascular History,to_be_assigned,to_be_assigned,MCQ160C,1,guideline_aligned,CVD label source
+C_CHF_HISTORY,Congestive heart failure history,medical_history_construct,questionnaire,Cardiovascular History,to_be_assigned,to_be_assigned,MCQ160B,1,guideline_aligned,CVD label source
+C_CREATINE_KINASE,Creatine kinase,laboratory_measurement,laboratory,Muscle,2157-6,to_be_assigned,LBXSCK,1,literature_supported,Muscle injury marker
+C_DIABETES_DIAGNOSIS_AGE,Age at first diabetes diagnosis,medical_history_construct,questionnaire,Medical History,to_be_assigned,to_be_assigned,DID040,1,literature_supported,Used to derive diabetes duration; post-audit leakage for diabetes
+C_DIABETES_RETINOPATHY_HISTORY,Diabetic retinopathy history,medical_history_construct,questionnaire,Medical History,to_be_assigned,to_be_assigned,DIQ080,1,literature_supported,Microvascular complication; leakage for diabetes
+C_DIALYSIS_12M,Received dialysis in past 12 months,medical_history_construct,questionnaire,Kidney,to_be_assigned,to_be_assigned,KIQ025,1,guideline_aligned,CKD label source
+C_DIASTOLIC_BP,Diastolic blood pressure,vital_sign,examination,Cardiovascular,8462-4,271650006,BPXDI1|BPXDI2|BPXDI3|BPXDI4,4,guideline_aligned,HTN label source; MetS component
+C_DIET_FAST_FOOD,Fast food or pizza meals past 7 days,behavioral_construct,questionnaire,Dietary Behaviour,to_be_assigned,to_be_assigned,DBD900,1,literature_supported,Dietary exposure
+C_DIET_FROZEN_MEALS,Frozen meals or pizza past 30 days,behavioral_construct,questionnaire,Dietary Behaviour,to_be_assigned,to_be_assigned,DBD910,1,literature_supported,Ultra-processed food marker
+C_DIET_MEALS_AWAY,Meals away from home past 7 days,behavioral_construct,questionnaire,Dietary Behaviour,to_be_assigned,to_be_assigned,DBD895,1,literature_supported,Dietary exposure
+C_DIET_MILK_FREQUENCY,Milk consumption frequency past 30 days,behavioral_construct,questionnaire,Dietary Intake - Dairy,to_be_assigned,to_be_assigned,DBQ197,1,literature_supported,Dairy intake proxy
+C_DIET_READY_TO_EAT,Ready-to-eat foods past 30 days,behavioral_construct,questionnaire,Dietary Behaviour,to_be_assigned,to_be_assigned,DBD905,1,literature_supported,Convenience food reliance
+C_DIET_SELF_RATED_QUALITY,Self-rated overall diet quality,behavioral_construct,questionnaire,Dietary Behaviour,to_be_assigned,to_be_assigned,DBQ700,1,literature_supported,Global diet rating
+C_EDUCATION_LEVEL,Highest education level completed,socioeconomic_indicator,questionnaire,Socioeconomic,to_be_assigned,to_be_assigned,DMDEDUC2,1,literature_supported,Health literacy proxy
+C_EXAM_SEASON,Examination season,environmental_indicator,questionnaire,Environmental,to_be_assigned,to_be_assigned,RIDEXMON,1,needs_review,Marked optional/experimental in catalog
+C_FAMILY_HISTORY_DIABETES,Family history of diabetes,family_history_construct,questionnaire,Family Medical History,to_be_assigned,to_be_assigned,MCQ300C,1,guideline_aligned,Established diabetes risk factor; conservative masking per leakage map
+C_FAMILY_HISTORY_PREMATURE_MI,Family history of premature MI or angina,family_history_construct,questionnaire,Family Medical History,to_be_assigned,to_be_assigned,MCQ300A,1,literature_supported,Established CVD risk factor; conservative masking per leakage map
+C_FASTING_GLUCOSE,Fasting plasma glucose,laboratory_measurement,laboratory,Laboratory,1558-6,to_be_assigned,LBXGLU,1,guideline_aligned,Diabetes label source; MetS component
+C_FASTING_INSULIN,Fasting serum insulin,laboratory_measurement,laboratory,Endocrine/Metabolic,20448-7,to_be_assigned,LBXIN,1,guideline_aligned,Direct insulin resistance biomarker
+C_GGT,Gamma-glutamyl transferase,laboratory_measurement,laboratory,Liver,2324-2,to_be_assigned,LBXSGTSI,1,guideline_aligned,Liver label component
+C_GLOBULIN,Serum globulin,laboratory_measurement,laboratory,Protein,2336-6,to_be_assigned,LBXSGB,1,literature_supported,Immune/inflammatory marker
+C_HBA1C,Glycated hemoglobin,laboratory_measurement,laboratory,Laboratory,4548-4,43396009,LBXGH,1,guideline_aligned,Diabetes label source
+C_HDL_CHOLESTEROL,HDL cholesterol (direct),laboratory_measurement,laboratory,Lipid Profile,2085-9,to_be_assigned,LBDHDD,1,guideline_aligned,Dyslipidemia label source; MetS component
+C_HEIGHT,Standing height,anthropometric_measurement,examination,Anthropometric,8302-2,to_be_assigned,BMXHT,1,guideline_aligned,Body size
+C_HEMOGLOBIN,Hemoglobin,laboratory_measurement,laboratory,Hematology,718-7,to_be_assigned,LBXHGB,1,literature_supported,Anemia predictor
+C_HIP_CIRCUMFERENCE,Hip circumference,anthropometric_measurement,examination,Anthropometric,8282-6,to_be_assigned,BMXHIP,1,literature_supported,Central adiposity component
+C_HOUSEHOLD_INCOME,Annual household income category,socioeconomic_indicator,questionnaire,Socioeconomic,to_be_assigned,to_be_assigned,INDHHIN2,1,literature_supported,Complementary to INDFMPIR
+C_HOUSEHOLD_SIZE,Household size,socioeconomic_indicator,questionnaire,Social,to_be_assigned,to_be_assigned,DMDHHSIZ,1,literature_supported,Living context indicator
+C_HSCRP,High-sensitivity C-reactive protein,laboratory_measurement,laboratory,Inflammatory Marker,1988-5,to_be_assigned,LBXHSCRP,1,literature_supported,Systemic inflammation marker
+C_KIDNEY_STONES_HISTORY,History of kidney stones,medical_history_construct,questionnaire,Kidney,to_be_assigned,to_be_assigned,KIQ026,1,literature_supported,Metabolic marker
+C_LDH,Lactate dehydrogenase,laboratory_measurement,laboratory,Tissue Damage,2532-0,to_be_assigned,LBXSLDSI,1,literature_supported,Tissue injury marker
+C_LIVER_CONDITION_HISTORY,Ever diagnosed with any liver condition,medical_history_construct,questionnaire,Liver History,to_be_assigned,to_be_assigned,MCQ160L,1,needs_review,"Master_Feature_Catalog labels MCQ160L as supplementary liver label, but label_generation.py uses only ALT/AST/GGT+BMI. Defer to Phase 1C clinician review whether it should be a liver label source."
+C_LYMPHOCYTE_PCT,Lymphocyte percentage of WBC,laboratory_measurement,laboratory,Hematology,736-9,to_be_assigned,LBXLYPCT,1,literature_supported,NLR component
+C_MARITAL_STATUS,Current marital status,demographic_attribute,questionnaire,Social,to_be_assigned,to_be_assigned,DMDMARTL,1,literature_supported,Social context indicator
+C_MI_HISTORY,Myocardial infarction history,medical_history_construct,questionnaire,Cardiovascular History,to_be_assigned,to_be_assigned,MCQ160E,1,guideline_aligned,CVD label source
+C_NEUTROPHIL_PCT,Neutrophil percentage of WBC,laboratory_measurement,laboratory,Hematology,770-8,to_be_assigned,LBXNEPCT,1,literature_supported,NLR component
+C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,Active transport by walking or bicycle,behavioral_construct,questionnaire,Physical Activity - Transport,to_be_assigned,to_be_assigned,PAQ635,1,literature_supported,Activity exposure
+C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,Moderate recreational activity,behavioral_construct,questionnaire,Physical Activity - Recreation,to_be_assigned,to_be_assigned,PAQ665,1,literature_supported,Activity exposure
+C_PHYSICAL_ACTIVITY_MODERATE_WORK,Moderate work activity,behavioral_construct,questionnaire,Physical Activity - Work,to_be_assigned,to_be_assigned,PAQ620,1,literature_supported,Activity exposure
+C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,Vigorous recreational activity,behavioral_construct,questionnaire,Physical Activity - Recreation,to_be_assigned,to_be_assigned,PAQ650,1,literature_supported,Activity exposure
+C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,Vigorous work activity,behavioral_construct,questionnaire,Physical Activity - Work,to_be_assigned,to_be_assigned,PAQ605,1,literature_supported,Activity exposure
+C_PLATELET_COUNT,Platelet count,laboratory_measurement,laboratory,Hematology,777-3,to_be_assigned,LBXPLTSI,1,literature_supported,Inflammation/thrombosis marker
+C_POVERTY_INCOME_RATIO,Ratio of family income to poverty threshold,socioeconomic_indicator,questionnaire,Socioeconomic,to_be_assigned,to_be_assigned,INDFMPIR,1,literature_supported,Socioeconomic indicator
+C_PREDIABETES_AWARENESS,Prediabetes awareness history,medical_history_construct,questionnaire,Medical History,to_be_assigned,to_be_assigned,DIQ160,1,literature_supported,Prediabetes awareness; leakage for diabetes
+C_PULSE_REGULARITY,Pulse regularity,vital_sign,examination,Cardiovascular,to_be_assigned,to_be_assigned,BPXPULS,1,literature_supported,Arrhythmia indicator
+C_RACE_ETHNICITY,Race and Hispanic origin,demographic_attribute,questionnaire,Demographic,to_be_assigned,to_be_assigned,RIDRETH3,1,needs_review,Optional for fairness-restricted models
+C_RDW,Red cell distribution width,laboratory_measurement,laboratory,Hematology,788-0,to_be_assigned,LBXRDW,1,literature_supported,Mortality predictor
+C_RESTING_PULSE_RATE,Resting pulse rate,vital_sign,examination,Cardiovascular,8867-4,to_be_assigned,BPXPLS,1,literature_supported,Universal vital sign; conservatively masked for HTN
+C_SEDENTARY_TIME,Daily sedentary time,behavioral_construct,questionnaire,Sedentary Behavior,to_be_assigned,to_be_assigned,PAD680,1,literature_supported,Independent cardiometabolic risk
+C_SELF_RATED_HEALTH,Self-rated overall health status,self_rated_health_construct,questionnaire,Health Perception,to_be_assigned,to_be_assigned,HSD010,1,literature_supported,Universal health perception
+C_SERUM_ALBUMIN,Serum albumin,laboratory_measurement,laboratory,Protein,1751-7,to_be_assigned,LBXSAL,1,guideline_aligned,Nutritional and liver synthetic function
+C_SERUM_CALCIUM,Serum total calcium,laboratory_measurement,laboratory,Electrolyte,17861-6,to_be_assigned,LBXSCA,1,literature_supported,Calcium-phosphate metabolism
+C_SERUM_CHLORIDE,Serum chloride,laboratory_measurement,laboratory,Electrolyte,2075-0,to_be_assigned,LBXSCLSI,1,literature_supported,Electrolyte balance
+C_SERUM_CREATININE,Serum creatinine,laboratory_measurement,laboratory,Kidney,2160-0,70901006,LBXSCR,1,guideline_aligned,eGFR component; CKD label source
+C_SERUM_IRON,Serum iron,laboratory_measurement,laboratory,Hematology,2498-4,to_be_assigned,LBXSIR,1,literature_supported,Anemia marker
+C_SERUM_OSMOLALITY,Serum osmolality,laboratory_measurement,laboratory,Hydration,2692-2,to_be_assigned,LBXSOSSI,1,guideline_aligned,Derived; osmolality=1.86*Na+glucose/18+BUN/2.8+9; post-audit leakage
+C_SERUM_PHOSPHORUS,Serum phosphorus,laboratory_measurement,laboratory,Kidney,2777-1,to_be_assigned,LBXSPH,1,literature_supported,CKD progression marker
+C_SERUM_POTASSIUM,Serum potassium,laboratory_measurement,laboratory,Electrolyte,2823-3,to_be_assigned,LBXSKSI,1,guideline_aligned,CKD complication marker
+C_SERUM_SODIUM,Serum sodium,laboratory_measurement,laboratory,Electrolyte,2951-2,to_be_assigned,LBXSNASI,1,guideline_aligned,Osmolality component; post-audit leakage for diabetes and MetS
+C_SMOKING_CURRENT_STATUS,Current cigarette smoking frequency,behavioral_construct,questionnaire,Smoking History,to_be_assigned,to_be_assigned,SMQ040,1,guideline_aligned,Current smoking status
+C_SMOKING_EVER,Ever smoked 100 or more cigarettes,behavioral_construct,questionnaire,Smoking History,to_be_assigned,to_be_assigned,SMQ020,1,guideline_aligned,Standard ever-smoker definition
+C_SMOKING_INTENSITY_CURRENT,Cigarettes per day (current smokers),behavioral_construct,questionnaire,Smoking Intensity,to_be_assigned,to_be_assigned,SMD650,1,literature_supported,Current smoking intensity
+C_SMOKING_INTENSITY_FORMER,Cigarettes per day at quitting (former smokers),behavioral_construct,questionnaire,Smoking Intensity,to_be_assigned,to_be_assigned,SMD057,1,literature_supported,Historical smoking intensity
+C_SMOKING_ONSET_AGE,Age started smoking regularly,behavioral_construct,questionnaire,Smoking History,to_be_assigned,to_be_assigned,SMD030,1,literature_supported,Cumulative tobacco exposure
+C_STROKE_HISTORY,Stroke history,medical_history_construct,questionnaire,Cerebrovascular History,to_be_assigned,to_be_assigned,MCQ160F,1,guideline_aligned,CVD label source
+C_SYSTOLIC_BP,Systolic blood pressure,vital_sign,examination,Cardiovascular,8480-6,271649006,BPXSY1|BPXSY2|BPXSY3|BPXSY4,4,guideline_aligned,HTN label source; MetS component
+C_TOBACCO_CIGAR_EVER,Ever smoked a cigar,behavioral_construct,questionnaire,Alternative Tobacco Use,to_be_assigned,to_be_assigned,SMQ890,1,literature_supported,Alternative tobacco exposure
+C_TOBACCO_ECIG_EVER,Ever used an e-cigarette,behavioral_construct,questionnaire,Alternative Tobacco Use,to_be_assigned,to_be_assigned,SMQ900,1,literature_supported,Emerging tobacco exposure
+C_TOBACCO_SMOKELESS_EVER,Ever used smokeless tobacco,behavioral_construct,questionnaire,Alternative Tobacco Use,to_be_assigned,to_be_assigned,SMQ910,1,literature_supported,Alternative tobacco exposure
+C_TOTAL_BILIRUBIN,Total bilirubin,laboratory_measurement,laboratory,Liver,1975-2,to_be_assigned,LBXSTB,1,literature_supported,Liver function
+C_TOTAL_CHOLESTEROL,Total cholesterol,laboratory_measurement,laboratory,Lipid Profile,2093-3,to_be_assigned,LBXTC,1,guideline_aligned,Dyslipidemia label source
+C_TOTAL_PROTEIN,Total protein,laboratory_measurement,laboratory,Protein,2885-2,to_be_assigned,LBXSTP,1,literature_supported,Nutritional status
+C_TRIGLYCERIDES,Serum triglycerides,laboratory_measurement,laboratory,Lipid Profile,2571-8,to_be_assigned,LBXTR,1,guideline_aligned,Dyslipidemia label source; MetS component
+C_UPPER_ARM_LENGTH,Upper arm length,anthropometric_measurement,examination,Anthropometric,to_be_assigned,to_be_assigned,BMXARML,1,needs_review,Auxiliary body-proportions measure
+C_UPPER_LEG_LENGTH,Upper leg length,anthropometric_measurement,examination,Anthropometric,to_be_assigned,to_be_assigned,BMXLEG,1,needs_review,Auxiliary body-proportions measure
+C_URIC_ACID,Serum uric acid,laboratory_measurement,laboratory,Metabolic,3084-1,to_be_assigned,LBXSUA,1,literature_supported,Metabolic marker
+C_URINE_ACR,Urine albumin-to-creatinine ratio,laboratory_measurement,laboratory,Kidney,9318-7,to_be_assigned,URDACT,1,guideline_aligned,CKD label source
+C_WAIST_CIRCUMFERENCE,Waist circumference,anthropometric_measurement,examination,Anthropometric,8280-0,to_be_assigned,BMXWAIST,1,guideline_aligned,Central adiposity; MetS label component
+C_WBC_COUNT,White blood cell count,laboratory_measurement,laboratory,Hematology,6690-2,to_be_assigned,LBXWBCSI,1,literature_supported,Inflammation marker
+C_WEAK_KIDNEYS_HISTORY,Ever told had weak or failing kidneys,medical_history_construct,questionnaire,Kidney,to_be_assigned,to_be_assigned,KIQ022,1,guideline_aligned,CKD label source
+C_YEARS_IN_US,Length of time in the United States,demographic_attribute,questionnaire,Demographic,to_be_assigned,to_be_assigned,DMDYRSUS,1,literature_supported,Acculturation indicator

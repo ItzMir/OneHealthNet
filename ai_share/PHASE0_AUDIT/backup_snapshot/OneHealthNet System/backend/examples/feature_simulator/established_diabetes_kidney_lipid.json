@@ -1,0 +1,17 @@
+{
+  "synthetic_only": true,
+  "case_id": "synthetic-established-diabetes-missing-kidney-lipid",
+  "evaluation_date": "2026-12-18",
+  "patient_context": {
+    "age": 52,
+    "bmi": 28.1,
+    "known_diabetes": true,
+    "known_hypertension": true,
+    "known_cvd": false,
+    "symptom_polyuria": false,
+    "symptom_polydipsia": false,
+    "symptom_unintentional_weight_loss": false
+  },
+  "verified_measurements_complete": true,
+  "verified_measurements": {}
+}

@@ -1,0 +1,105 @@
+feature_code,catalog_match_count,catalog_sheets,catalog_match_status
+ALQ111,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+ALQ121,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+ALQ130,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+ALQ142,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+ALQ151,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXARMC,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXARML,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXBMI,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXHIP,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXHT,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXLEG,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXWAIST,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BMXWT,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXDI1,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXDI2,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXDI3,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXDI4,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXPLS,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXPULS,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXSY1,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXSY2,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXSY3,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+BPXSY4,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBD895,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBD900,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBD905,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBD910,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBQ197,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DBQ700,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DID040,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DIQ080,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DIQ160,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DMDBORN4,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DMDEDUC2,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DMDHHSIZ,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DMDMARTL,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+DMDYRSUS,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+HSD010,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+INDFMPIR,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+INDHHIN2,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+KIQ022,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+KIQ025,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+KIQ026,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBDHDD,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXGH,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXGLU,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXHGB,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXHSCRP,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXIN,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXLYPCT,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXNEPCT,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXPLTSI,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXRDW,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSAL,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSAPSI,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSASSI,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSATSI,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSBU,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSC3SI,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSCA,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSCK,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSCLSI,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSCR,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSGB,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSGTSI,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+LBXSIR,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSKSI,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSLDSI,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSNASI,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSOSSI,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSPH,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXSTB,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSTP,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXSUA,2,Feature Dictionary; Variable Mapping,MATCHED
+LBXTC,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXTR,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+LBXWBCSI,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+MCQ160B,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+MCQ160C,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+MCQ160D,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+MCQ160E,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+MCQ160F,3,Disease Label Variables; Feature Dictionary; Variable Mapping,MATCHED
+MCQ160L,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+MCQ300A,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+MCQ300C,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAD680,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAQ605,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAQ620,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAQ635,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAQ650,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+PAQ665,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+RIAGENDR,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+RIDAGEYR,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+RIDEXMON,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+RIDRETH3,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMD030,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMD057,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMD650,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMQ020,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMQ040,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMQ890,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMQ900,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+SMQ910,3,Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED
+URDACT,4,Disease Label Variables; Feature Dictionary; Feature Selection Log; Variable Mapping,MATCHED

@@ -1,0 +1,50 @@
+{
+  "synthetic_only": true,
+  "case_id": "synthetic-diabetes-with-recent-verified-labs",
+  "evaluation_date": "2026-12-18",
+  "patient_context": {
+    "age": 50,
+    "known_diabetes": true,
+    "known_hypertension": false,
+    "known_cvd": false
+  },
+  "verified_measurements_complete": true,
+  "verified_measurements": {
+    "creatinine": {
+      "value": 0.9,
+      "unit": "mg/dL",
+      "date": "2026-11-25",
+      "verified": true
+    },
+    "urine_albumin_creatinine_ratio": {
+      "value": 12,
+      "unit": "mg/g",
+      "date": "2026-11-25",
+      "verified": true
+    },
+    "total_cholesterol": {
+      "value": 165,
+      "unit": "mg/dL",
+      "date": "2026-11-25",
+      "verified": true
+    },
+    "hdl": {
+      "value": 48,
+      "unit": "mg/dL",
+      "date": "2026-11-25",
+      "verified": true
+    },
+    "triglycerides": {
+      "value": 115,
+      "unit": "mg/dL",
+      "date": "2026-11-25",
+      "verified": true
+    },
+    "ldl": {
+      "value": 94,
+      "unit": "mg/dL",
+      "date": "2026-11-25",
+      "verified": true
+    }
+  }
+}

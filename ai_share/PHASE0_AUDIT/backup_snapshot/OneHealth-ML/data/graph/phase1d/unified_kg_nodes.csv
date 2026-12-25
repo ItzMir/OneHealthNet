@@ -1,0 +1,240 @@
+node_id,node_type,node_label,layer,source_file
+BMXARMC,feature,BMXARMC,predictive,phase1b/feature_to_concept_edges.csv
+LBXGLU,feature,LBXGLU,predictive,phase1b/feature_to_concept_edges.csv
+LBXWBCSI,feature,LBXWBCSI,predictive,phase1b/feature_to_concept_edges.csv
+DMDYRSUS,feature,DMDYRSUS,predictive,phase1b/feature_to_concept_edges.csv
+BPXDI4,feature,BPXDI4,predictive,phase1b/feature_to_concept_edges.csv
+DBQ700,feature,DBQ700,predictive,phase1b/feature_to_concept_edges.csv
+PAQ650,feature,PAQ650,predictive,phase1b/feature_to_concept_edges.csv
+INDHHIN2,feature,INDHHIN2,predictive,phase1b/feature_to_concept_edges.csv
+BPXSY1,feature,BPXSY1,predictive,phase1b/feature_to_concept_edges.csv
+URDACT,feature,URDACT,predictive,phase1b/feature_to_concept_edges.csv
+BMXHIP,feature,BMXHIP,predictive,phase1b/feature_to_concept_edges.csv
+BPXDI1,feature,BPXDI1,predictive,phase1b/feature_to_concept_edges.csv
+LBXPLTSI,feature,LBXPLTSI,predictive,phase1b/feature_to_concept_edges.csv
+SMQ020,feature,SMQ020,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160C,feature,MCQ160C,predictive,phase1b/feature_to_concept_edges.csv
+BMXWAIST,feature,BMXWAIST,predictive,phase1b/feature_to_concept_edges.csv
+BMXLEG,feature,BMXLEG,predictive,phase1b/feature_to_concept_edges.csv
+SMD650,feature,SMD650,predictive,phase1b/feature_to_concept_edges.csv
+DBQ197,feature,DBQ197,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160D,feature,MCQ160D,predictive,phase1b/feature_to_concept_edges.csv
+ALQ151,feature,ALQ151,predictive,phase1b/feature_to_concept_edges.csv
+BPXSY4,feature,BPXSY4,predictive,phase1b/feature_to_concept_edges.csv
+PAQ620,feature,PAQ620,predictive,phase1b/feature_to_concept_edges.csv
+LBXHGB,feature,LBXHGB,predictive,phase1b/feature_to_concept_edges.csv
+PAQ665,feature,PAQ665,predictive,phase1b/feature_to_concept_edges.csv
+DMDEDUC2,feature,DMDEDUC2,predictive,phase1b/feature_to_concept_edges.csv
+LBXSPH,feature,LBXSPH,predictive,phase1b/feature_to_concept_edges.csv
+LBXSCR,feature,LBXSCR,predictive,phase1b/feature_to_concept_edges.csv
+DBD900,feature,DBD900,predictive,phase1b/feature_to_concept_edges.csv
+LBXNEPCT,feature,LBXNEPCT,predictive,phase1b/feature_to_concept_edges.csv
+LBXIN,feature,LBXIN,predictive,phase1b/feature_to_concept_edges.csv
+PAQ605,feature,PAQ605,predictive,phase1b/feature_to_concept_edges.csv
+ALQ121,feature,ALQ121,predictive,phase1b/feature_to_concept_edges.csv
+KIQ022,feature,KIQ022,predictive,phase1b/feature_to_concept_edges.csv
+SMQ040,feature,SMQ040,predictive,phase1b/feature_to_concept_edges.csv
+LBXTC,feature,LBXTC,predictive,phase1b/feature_to_concept_edges.csv
+BMXWT,feature,BMXWT,predictive,phase1b/feature_to_concept_edges.csv
+LBXSNASI,feature,LBXSNASI,predictive,phase1b/feature_to_concept_edges.csv
+LBXSUA,feature,LBXSUA,predictive,phase1b/feature_to_concept_edges.csv
+RIDEXMON,feature,RIDEXMON,predictive,phase1b/feature_to_concept_edges.csv
+BPXDI2,feature,BPXDI2,predictive,phase1b/feature_to_concept_edges.csv
+LBXSBU,feature,LBXSBU,predictive,phase1b/feature_to_concept_edges.csv
+HSD010,feature,HSD010,predictive,phase1b/feature_to_concept_edges.csv
+SMD030,feature,SMD030,predictive,phase1b/feature_to_concept_edges.csv
+BPXPULS,feature,BPXPULS,predictive,phase1b/feature_to_concept_edges.csv
+SMQ910,feature,SMQ910,predictive,phase1b/feature_to_concept_edges.csv
+MCQ300C,feature,MCQ300C,predictive,phase1b/feature_to_concept_edges.csv
+LBXSKSI,feature,LBXSKSI,predictive,phase1b/feature_to_concept_edges.csv
+SMD057,feature,SMD057,predictive,phase1b/feature_to_concept_edges.csv
+LBXSCLSI,feature,LBXSCLSI,predictive,phase1b/feature_to_concept_edges.csv
+ALQ111,feature,ALQ111,predictive,phase1b/feature_to_concept_edges.csv
+LBXSGTSI,feature,LBXSGTSI,predictive,phase1b/feature_to_concept_edges.csv
+KIQ025,feature,KIQ025,predictive,phase1b/feature_to_concept_edges.csv
+BPXSY3,feature,BPXSY3,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160L,feature,MCQ160L,predictive,phase1b/feature_to_concept_edges.csv
+RIDAGEYR,feature,RIDAGEYR,predictive,phase1b/feature_to_concept_edges.csv
+DBD895,feature,DBD895,predictive,phase1b/feature_to_concept_edges.csv
+DID040,feature,DID040,predictive,phase1b/feature_to_concept_edges.csv
+DMDMARTL,feature,DMDMARTL,predictive,phase1b/feature_to_concept_edges.csv
+LBXSTP,feature,LBXSTP,predictive,phase1b/feature_to_concept_edges.csv
+DBD910,feature,DBD910,predictive,phase1b/feature_to_concept_edges.csv
+LBXSCK,feature,LBXSCK,predictive,phase1b/feature_to_concept_edges.csv
+MCQ300A,feature,MCQ300A,predictive,phase1b/feature_to_concept_edges.csv
+LBXGH,feature,LBXGH,predictive,phase1b/feature_to_concept_edges.csv
+LBXSASSI,feature,LBXSASSI,predictive,phase1b/feature_to_concept_edges.csv
+LBDHDD,feature,LBDHDD,predictive,phase1b/feature_to_concept_edges.csv
+RIAGENDR,feature,RIAGENDR,predictive,phase1b/feature_to_concept_edges.csv
+LBXHSCRP,feature,LBXHSCRP,predictive,phase1b/feature_to_concept_edges.csv
+LBXSC3SI,feature,LBXSC3SI,predictive,phase1b/feature_to_concept_edges.csv
+ALQ142,feature,ALQ142,predictive,phase1b/feature_to_concept_edges.csv
+LBXSAPSI,feature,LBXSAPSI,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160B,feature,MCQ160B,predictive,phase1b/feature_to_concept_edges.csv
+LBXTR,feature,LBXTR,predictive,phase1b/feature_to_concept_edges.csv
+BPXPLS,feature,BPXPLS,predictive,phase1b/feature_to_concept_edges.csv
+BMXHT,feature,BMXHT,predictive,phase1b/feature_to_concept_edges.csv
+LBXSOSSI,feature,LBXSOSSI,predictive,phase1b/feature_to_concept_edges.csv
+SMQ890,feature,SMQ890,predictive,phase1b/feature_to_concept_edges.csv
+DBD905,feature,DBD905,predictive,phase1b/feature_to_concept_edges.csv
+DMDHHSIZ,feature,DMDHHSIZ,predictive,phase1b/feature_to_concept_edges.csv
+LBXSAL,feature,LBXSAL,predictive,phase1b/feature_to_concept_edges.csv
+SMQ900,feature,SMQ900,predictive,phase1b/feature_to_concept_edges.csv
+PAQ635,feature,PAQ635,predictive,phase1b/feature_to_concept_edges.csv
+BMXBMI,feature,BMXBMI,predictive,phase1b/feature_to_concept_edges.csv
+LBXSCA,feature,LBXSCA,predictive,phase1b/feature_to_concept_edges.csv
+LBXSIR,feature,LBXSIR,predictive,phase1b/feature_to_concept_edges.csv
+INDFMPIR,feature,INDFMPIR,predictive,phase1b/feature_to_concept_edges.csv
+DIQ080,feature,DIQ080,predictive,phase1b/feature_to_concept_edges.csv
+BPXSY2,feature,BPXSY2,predictive,phase1b/feature_to_concept_edges.csv
+LBXRDW,feature,LBXRDW,predictive,phase1b/feature_to_concept_edges.csv
+LBXSTB,feature,LBXSTB,predictive,phase1b/feature_to_concept_edges.csv
+ALQ130,feature,ALQ130,predictive,phase1b/feature_to_concept_edges.csv
+PAD680,feature,PAD680,predictive,phase1b/feature_to_concept_edges.csv
+LBXSLDSI,feature,LBXSLDSI,predictive,phase1b/feature_to_concept_edges.csv
+KIQ026,feature,KIQ026,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160F,feature,MCQ160F,predictive,phase1b/feature_to_concept_edges.csv
+LBXSGB,feature,LBXSGB,predictive,phase1b/feature_to_concept_edges.csv
+DIQ160,feature,DIQ160,predictive,phase1b/feature_to_concept_edges.csv
+BPXDI3,feature,BPXDI3,predictive,phase1b/feature_to_concept_edges.csv
+DMDBORN4,feature,DMDBORN4,predictive,phase1b/feature_to_concept_edges.csv
+RIDRETH3,feature,RIDRETH3,predictive,phase1b/feature_to_concept_edges.csv
+BMXARML,feature,BMXARML,predictive,phase1b/feature_to_concept_edges.csv
+LBXSATSI,feature,LBXSATSI,predictive,phase1b/feature_to_concept_edges.csv
+LBXLYPCT,feature,LBXLYPCT,predictive,phase1b/feature_to_concept_edges.csv
+MCQ160E,feature,MCQ160E,predictive,phase1b/feature_to_concept_edges.csv
+C_AGE,concept,Age at screening,predictive,phase1b/concept_nodes.csv
+C_ALCOHOL_BINGE_FREQUENCY,concept,Binge drinking frequency past 12 months,predictive,phase1b/concept_nodes.csv
+C_ALCOHOL_DRINKS_PER_DAY,concept,Average drinks per drinking day,predictive,phase1b/concept_nodes.csv
+C_ALCOHOL_EVER,concept,Ever had at least one alcoholic drink,predictive,phase1b/concept_nodes.csv
+C_ALCOHOL_FREQUENCY,concept,Alcohol drinking frequency past 12 months,predictive,phase1b/concept_nodes.csv
+C_ALCOHOL_LIFETIME_HEAVY,concept,Lifetime heavy drinking history,predictive,phase1b/concept_nodes.csv
+C_ALP,concept,Alkaline phosphatase,predictive,phase1b/concept_nodes.csv
+C_ALT,concept,Alanine aminotransferase,predictive,phase1b/concept_nodes.csv
+C_ANGINA_HISTORY,concept,Angina pectoris history,predictive,phase1b/concept_nodes.csv
+C_ARM_CIRCUMFERENCE,concept,Mid-upper arm circumference,predictive,phase1b/concept_nodes.csv
+C_AST,concept,Aspartate aminotransferase,predictive,phase1b/concept_nodes.csv
+C_BICARBONATE,concept,Serum bicarbonate,predictive,phase1b/concept_nodes.csv
+C_BIOLOGICAL_SEX,concept,Biological sex,predictive,phase1b/concept_nodes.csv
+C_BIRTH_COUNTRY,concept,Country of birth,predictive,phase1b/concept_nodes.csv
+C_BMI,concept,Body mass index,predictive,phase1b/concept_nodes.csv
+C_BODY_WEIGHT,concept,Body weight,predictive,phase1b/concept_nodes.csv
+C_BUN,concept,Blood urea nitrogen,predictive,phase1b/concept_nodes.csv
+C_CHD_HISTORY,concept,Coronary heart disease history,predictive,phase1b/concept_nodes.csv
+C_CHF_HISTORY,concept,Congestive heart failure history,predictive,phase1b/concept_nodes.csv
+C_CREATINE_KINASE,concept,Creatine kinase,predictive,phase1b/concept_nodes.csv
+C_DIABETES_DIAGNOSIS_AGE,concept,Age at first diabetes diagnosis,predictive,phase1b/concept_nodes.csv
+C_DIABETES_RETINOPATHY_HISTORY,concept,Diabetic retinopathy history,predictive,phase1b/concept_nodes.csv
+C_DIALYSIS_12M,concept,Received dialysis in past 12 months,predictive,phase1b/concept_nodes.csv
+C_DIASTOLIC_BP,concept,Diastolic blood pressure,predictive,phase1b/concept_nodes.csv
+C_DIET_FAST_FOOD,concept,Fast food or pizza meals past 7 days,predictive,phase1b/concept_nodes.csv
+C_DIET_FROZEN_MEALS,concept,Frozen meals or pizza past 30 days,predictive,phase1b/concept_nodes.csv
+C_DIET_MEALS_AWAY,concept,Meals away from home past 7 days,predictive,phase1b/concept_nodes.csv
+C_DIET_MILK_FREQUENCY,concept,Milk consumption frequency past 30 days,predictive,phase1b/concept_nodes.csv
+C_DIET_READY_TO_EAT,concept,Ready-to-eat foods past 30 days,predictive,phase1b/concept_nodes.csv
+C_DIET_SELF_RATED_QUALITY,concept,Self-rated overall diet quality,predictive,phase1b/concept_nodes.csv
+C_EDUCATION_LEVEL,concept,Highest education level completed,predictive,phase1b/concept_nodes.csv
+C_EXAM_SEASON,concept,Examination season,predictive,phase1b/concept_nodes.csv
+C_FAMILY_HISTORY_DIABETES,concept,Family history of diabetes,predictive,phase1b/concept_nodes.csv
+C_FAMILY_HISTORY_PREMATURE_MI,concept,Family history of premature MI or angina,predictive,phase1b/concept_nodes.csv
+C_FASTING_GLUCOSE,concept,Fasting plasma glucose,predictive,phase1b/concept_nodes.csv
+C_FASTING_INSULIN,concept,Fasting serum insulin,predictive,phase1b/concept_nodes.csv
+C_GGT,concept,Gamma-glutamyl transferase,predictive,phase1b/concept_nodes.csv
+C_GLOBULIN,concept,Serum globulin,predictive,phase1b/concept_nodes.csv
+C_HBA1C,concept,Glycated hemoglobin,predictive,phase1b/concept_nodes.csv
+C_HDL_CHOLESTEROL,concept,HDL cholesterol (direct),predictive,phase1b/concept_nodes.csv
+C_HEIGHT,concept,Standing height,predictive,phase1b/concept_nodes.csv
+C_HEMOGLOBIN,concept,Hemoglobin,predictive,phase1b/concept_nodes.csv
+C_HIP_CIRCUMFERENCE,concept,Hip circumference,predictive,phase1b/concept_nodes.csv
+C_HOUSEHOLD_INCOME,concept,Annual household income category,predictive,phase1b/concept_nodes.csv
+C_HOUSEHOLD_SIZE,concept,Household size,predictive,phase1b/concept_nodes.csv
+C_HSCRP,concept,High-sensitivity C-reactive protein,predictive,phase1b/concept_nodes.csv
+C_KIDNEY_STONES_HISTORY,concept,History of kidney stones,predictive,phase1b/concept_nodes.csv
+C_LDH,concept,Lactate dehydrogenase,predictive,phase1b/concept_nodes.csv
+C_LIVER_CONDITION_HISTORY,concept,Ever diagnosed with any liver condition,predictive,phase1b/concept_nodes.csv
+C_LYMPHOCYTE_PCT,concept,Lymphocyte percentage of WBC,predictive,phase1b/concept_nodes.csv
+C_MARITAL_STATUS,concept,Current marital status,predictive,phase1b/concept_nodes.csv
+C_MI_HISTORY,concept,Myocardial infarction history,predictive,phase1b/concept_nodes.csv
+C_NEUTROPHIL_PCT,concept,Neutrophil percentage of WBC,predictive,phase1b/concept_nodes.csv
+C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,concept,Active transport by walking or bicycle,predictive,phase1b/concept_nodes.csv
+C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,concept,Moderate recreational activity,predictive,phase1b/concept_nodes.csv
+C_PHYSICAL_ACTIVITY_MODERATE_WORK,concept,Moderate work activity,predictive,phase1b/concept_nodes.csv
+C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,concept,Vigorous recreational activity,predictive,phase1b/concept_nodes.csv
+C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,concept,Vigorous work activity,predictive,phase1b/concept_nodes.csv
+C_PLATELET_COUNT,concept,Platelet count,predictive,phase1b/concept_nodes.csv
+C_POVERTY_INCOME_RATIO,concept,Ratio of family income to poverty threshold,predictive,phase1b/concept_nodes.csv
+C_PREDIABETES_AWARENESS,concept,Prediabetes awareness history,predictive,phase1b/concept_nodes.csv
+C_PULSE_REGULARITY,concept,Pulse regularity,predictive,phase1b/concept_nodes.csv
+C_RACE_ETHNICITY,concept,Race and Hispanic origin,predictive,phase1b/concept_nodes.csv
+C_RDW,concept,Red cell distribution width,predictive,phase1b/concept_nodes.csv
+C_RESTING_PULSE_RATE,concept,Resting pulse rate,predictive,phase1b/concept_nodes.csv
+C_SEDENTARY_TIME,concept,Daily sedentary time,predictive,phase1b/concept_nodes.csv
+C_SELF_RATED_HEALTH,concept,Self-rated overall health status,predictive,phase1b/concept_nodes.csv
+C_SERUM_ALBUMIN,concept,Serum albumin,predictive,phase1b/concept_nodes.csv
+C_SERUM_CALCIUM,concept,Serum total calcium,predictive,phase1b/concept_nodes.csv
+C_SERUM_CHLORIDE,concept,Serum chloride,predictive,phase1b/concept_nodes.csv
+C_SERUM_CREATININE,concept,Serum creatinine,predictive,phase1b/concept_nodes.csv
+C_SERUM_IRON,concept,Serum iron,predictive,phase1b/concept_nodes.csv
+C_SERUM_OSMOLALITY,concept,Serum osmolality,predictive,phase1b/concept_nodes.csv
+C_SERUM_PHOSPHORUS,concept,Serum phosphorus,predictive,phase1b/concept_nodes.csv
+C_SERUM_POTASSIUM,concept,Serum potassium,predictive,phase1b/concept_nodes.csv
+C_SERUM_SODIUM,concept,Serum sodium,predictive,phase1b/concept_nodes.csv
+C_SMOKING_CURRENT_STATUS,concept,Current cigarette smoking frequency,predictive,phase1b/concept_nodes.csv
+C_SMOKING_EVER,concept,Ever smoked 100 or more cigarettes,predictive,phase1b/concept_nodes.csv
+C_SMOKING_INTENSITY_CURRENT,concept,Cigarettes per day (current smokers),predictive,phase1b/concept_nodes.csv
+C_SMOKING_INTENSITY_FORMER,concept,Cigarettes per day at quitting (former smokers),predictive,phase1b/concept_nodes.csv
+C_SMOKING_ONSET_AGE,concept,Age started smoking regularly,predictive,phase1b/concept_nodes.csv
+C_STROKE_HISTORY,concept,Stroke history,predictive,phase1b/concept_nodes.csv
+C_SYSTOLIC_BP,concept,Systolic blood pressure,predictive,phase1b/concept_nodes.csv
+C_TOBACCO_CIGAR_EVER,concept,Ever smoked a cigar,predictive,phase1b/concept_nodes.csv
+C_TOBACCO_ECIG_EVER,concept,Ever used an e-cigarette,predictive,phase1b/concept_nodes.csv
+C_TOBACCO_SMOKELESS_EVER,concept,Ever used smokeless tobacco,predictive,phase1b/concept_nodes.csv
+C_TOTAL_BILIRUBIN,concept,Total bilirubin,predictive,phase1b/concept_nodes.csv
+C_TOTAL_CHOLESTEROL,concept,Total cholesterol,predictive,phase1b/concept_nodes.csv
+C_TOTAL_PROTEIN,concept,Total protein,predictive,phase1b/concept_nodes.csv
+C_TRIGLYCERIDES,concept,Serum triglycerides,predictive,phase1b/concept_nodes.csv
+C_UPPER_ARM_LENGTH,concept,Upper arm length,predictive,phase1b/concept_nodes.csv
+C_UPPER_LEG_LENGTH,concept,Upper leg length,predictive,phase1b/concept_nodes.csv
+C_URIC_ACID,concept,Serum uric acid,predictive,phase1b/concept_nodes.csv
+C_URINE_ACR,concept,Urine albumin-to-creatinine ratio,predictive,phase1b/concept_nodes.csv
+C_WAIST_CIRCUMFERENCE,concept,Waist circumference,predictive,phase1b/concept_nodes.csv
+C_WBC_COUNT,concept,White blood cell count,predictive,phase1b/concept_nodes.csv
+C_WEAK_KIDNEYS_HISTORY,concept,Ever told had weak or failing kidneys,predictive,phase1b/concept_nodes.csv
+C_YEARS_IN_US,concept,Length of time in the United States,predictive,phase1b/concept_nodes.csv
+BP_GLUCOSE_REGULATION,process,Glucose homeostasis,predictive,phase1c/process_nodes.csv
+BP_INSULIN_SENSITIVITY,process,Insulin signaling and sensitivity,predictive,phase1c/process_nodes.csv
+BP_LIPID_METABOLISM,process,Lipid metabolism and transport,predictive,phase1c/process_nodes.csv
+BP_ADIPOSITY,process,Adipose tissue regulation,predictive,phase1c/process_nodes.csv
+BP_URIC_ACID_METABOLISM,process,Uric acid metabolism,predictive,phase1c/process_nodes.csv
+BP_HEPATIC_FUNCTION,process,Hepatic function and injury,predictive,phase1c/process_nodes.csv
+BP_BP_REGULATION,process,Blood pressure regulation,predictive,phase1c/process_nodes.csv
+BP_CARDIAC_FUNCTION,process,Cardiac pump and structure,predictive,phase1c/process_nodes.csv
+BP_VASCULAR_ENDOTHELIAL_FUNCTION,process,Vascular and endothelial function,predictive,phase1c/process_nodes.csv
+BP_BP_ELECTROLYTE_BALANCE,process,Blood-pressure electrolyte balance,predictive,phase1c/process_nodes.csv
+BP_RENAL_FILTRATION,process,Glomerular filtration,predictive,phase1c/process_nodes.csv
+BP_RENAL_TUBULAR_FUNCTION,process,Tubular and barrier function,predictive,phase1c/process_nodes.csv
+BP_ACID_BASE_BALANCE,process,Acid-base balance,predictive,phase1c/process_nodes.csv
+BP_SYSTEMIC_INFLAMMATION,process,Systemic inflammation,predictive,phase1c/process_nodes.csv
+BP_IMMUNE_RESPONSE,process,Leukocyte and immune activity,predictive,phase1c/process_nodes.csv
+BP_HEMATOPOIESIS,process,Blood cell production,predictive,phase1c/process_nodes.csv
+BP_IRON_METABOLISM,process,Iron metabolism,predictive,phase1c/process_nodes.csv
+BP_PROTEIN_SYNTHESIS,process,Hepatic protein synthesis,predictive,phase1c/process_nodes.csv
+BP_MUSCLE_METABOLISM,process,Skeletal muscle metabolism,predictive,phase1c/process_nodes.csv
+BP_MINERAL_BONE_METABOLISM,process,Mineral and bone metabolism,predictive,phase1c/process_nodes.csv
+BP_ATHEROSCLEROSIS,process,Atherosclerotic plaque burden,predictive,phase1c/process_nodes.csv
+BP_MYOCARDIAL_ISCHEMIA,process,Myocardial ischemia,predictive,phase1c/process_nodes.csv
+EXP_TOBACCO_EXPOSURE,process,Tobacco exposure,predictive,phase1c/process_nodes.csv
+EXP_ALCOHOL_EXPOSURE,process,Alcohol exposure,predictive,phase1c/process_nodes.csv
+EXP_DIETARY_PATTERN,process,Dietary pattern,predictive,phase1c/process_nodes.csv
+EXP_PHYSICAL_ACTIVITY,process,Physical activity,predictive,phase1c/process_nodes.csv
+EXP_SEDENTARY_BEHAVIOR,process,Sedentary behavior,predictive,phase1c/process_nodes.csv
+SOC_SOCIOECONOMIC_STATUS,process,Socioeconomic status,predictive,phase1c/process_nodes.csv
+SOC_SOCIAL_CONTEXT,process,Social and demographic context,predictive,phase1c/process_nodes.csv
+ENV_EXAMINATION_SEASON,process,Examination season,predictive,phase1c/process_nodes.csv
+D_DIABETES,disease,Type 2 diabetes,predictive,phase1c/disease_nodes.csv
+D_HYPERTENSION,disease,Hypertension,predictive,phase1c/disease_nodes.csv
+D_CKD,disease,Chronic kidney disease,predictive,phase1c/disease_nodes.csv
+D_DYSLIPIDEMIA,disease,Dyslipidemia,predictive,phase1c/disease_nodes.csv
+D_CVD,disease,Cardiovascular disease,predictive,phase1c/disease_nodes.csv
+D_METABOLIC_SYNDROME,disease,Metabolic syndrome,predictive,phase1c/disease_nodes.csv
+D_LIVER_DISEASE,disease,Liver disease (NAFLD risk proxy),predictive,phase1c/disease_nodes.csv

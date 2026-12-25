@@ -1,0 +1,29 @@
+{
+  "report_type": "onehealthnet_cide_discovery_catalogue",
+  "development_only": true,
+  "patient_visible": false,
+  "index_document_count": 27474,
+  "unique_passage_groups": 20046,
+  "embedding_shape": [
+    27474,
+    384
+  ],
+  "effective_retrieval": "tfidf_fallback",
+  "exact_duplicate_text_groups": 3602,
+  "duplicate_excerpt_id_groups": 284,
+  "disease_candidate_counts": {
+    "diabetes": 28,
+    "hypertension": 32,
+    "ckd": 29,
+    "dyslipidemia": 29,
+    "cvd": 26,
+    "metabolic_syndrome": 32,
+    "liver_disease": 26
+  },
+  "total_disease_candidate_links": 202,
+  "outputs": [
+    "cide_discovery_catalogue.json",
+    "cide_discovery_summary.json",
+    "cide_investigation_candidates.csv"
+  ]
+}

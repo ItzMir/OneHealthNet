@@ -1,0 +1,346 @@
+{
+  "report_type": "onehealthnet_synthetic_feature_simulation",
+  "schema_version": 1,
+  "case_id": "synthetic-diabetes-screening-45",
+  "evaluation_date": "2026-12-18",
+  "disease_filter": null,
+  "index_document_count": 9658,
+  "rule_count": 5,
+  "valid_rule_match_count": 1,
+  "matched_rule_codes": [
+    "OHN_DM_SCREENING_DGHS_2024"
+  ],
+  "preview_rule_codes": [
+    "OHN_DM_SCREENING_DGHS_2024"
+  ],
+  "suggestions": [
+    {
+      "code": "OHN_DM_SCREENING_DGHS_2024",
+      "disease_keys": [
+        "diabetes"
+      ],
+      "category": "lab_test_discussion",
+      "title_en": "Discuss diabetes screening tests with a clinician",
+      "title_bn": "ডায়াবেটিস পরীক্ষার বিষয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+      "explanation_en": "The Bangladesh National Guideline on Diabetes Mellitus describes fasting plasma glucose (FPG), a 2-sample oral glucose tolerance test (OGTT), HbA1c and random plasma glucose (RPG) with symptoms as methods for documenting glucose intolerance. It describes screening asymptomatic adults from age 30 and adults under 30 with BMI ≥23 kg/m². It also states that immediate testing is required in symptomatic cases. This draft only checks whether the application has a clinician-verified FPG or HbA1c; OGTT and RPG are not currently represented as verified result fields.",
+      "explanation_bn": "বাংলাদেশের National Guideline on Diabetes Mellitus-এ FPG, 2-sample OGTT, HbA1c এবং উপসর্গ থাকলে RPG-কে গ্লুকোজ অসহিষ্ণুতা নির্ণয়ের পরীক্ষার পদ্ধতি হিসেবে উল্লেখ করা হয়েছে। উপসর্গহীন প্রাপ্তবয়স্কদের ৩০ বছর থেকে এবং ৩০ বছরের কম বয়সীদের BMI ≥২৩ kg/m² হলে স্ক্রিনিং বিবেচনার কথা বলা হয়েছে। এই খসড়া শুধু যাচাইকৃত FPG বা HbA1c ফল আছে কি না তা পরীক্ষা করে; OGTT ও RPG-এর যাচাইকৃত ফল বর্তমানে অ্যাপে ট্র্যাক করা হয় না।",
+      "safety_notes": "DRAFT ONLY. Screening eligibility is not a diagnosis and this is not a test order. Do not use the model risk score or attribution as a stand-alone clinical indication. The age/BMI pathway is limited to what the selected DGHS excerpt explicitly supports: asymptomatic adults ≥30 and adults <30 with BMI ≥23; the source excerpt says younger adults with lower BMI and additional risk factors may be screened, but the specific adult risk-factor list has not been confirmed in this extracted passage and is deliberately not encoded. The three symptom flags are an operational subset and require clinician confirmation. Pregnancy/GDM and child pathways are not encoded. The undated PHC poster states an adult age criterion ≥40, which differs from the 2024 DGHS guideline; resolve this policy discrepancy before approval. Only verified FPG/HbA1c records suppress this discussion prompt; OGTT/RPG are not represented.",
+      "approval_status": "draft",
+      "content_version": "stage3-draft-1",
+      "source_title": "National Guideline on Diabetes Mellitus",
+      "source_code": "PDF-51B4F1E11211",
+      "guideline_source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+      "candidate_investigations": [
+        {
+          "code": "fasting_plasma_glucose",
+          "name": "Fasting plasma glucose (FPG)",
+          "kind": "laboratory_test",
+          "selection_note": "One of the glucose-testing methods described by the Bangladesh diabetes guideline; not automatically required together with the other options."
+        },
+        {
+          "code": "hba1c",
+          "name": "HbA1c",
+          "kind": "laboratory_test",
+          "selection_note": "One of the glucose-testing methods described by the Bangladesh diabetes guideline. Consider factors that can affect HbA1c validity."
+        },
+        {
+          "code": "ogtt_2_sample",
+          "name": "Two-sample oral glucose tolerance test (OGTT)",
+          "kind": "laboratory_test",
+          "selection_note": "A guideline-described alternative pathway; the app does not currently track a verified OGTT result."
+        },
+        {
+          "code": "random_plasma_glucose",
+          "name": "Random plasma glucose (RPG)",
+          "kind": "laboratory_test",
+          "selection_note": "The cited guideline describes RPG in the setting of symptoms; do not present it as a blanket asymptomatic screening choice."
+        }
+      ],
+      "condition_trace": [
+        {
+          "field": "age",
+          "operator": "gte",
+          "expected": 18,
+          "actual": 45,
+          "satisfied_individually": true
+        },
+        {
+          "field": "known_diabetes",
+          "operator": "eq",
+          "expected": false,
+          "actual": false,
+          "satisfied_individually": true
+        },
+        {
+          "field": "known_diabetes",
+          "operator": "missing",
+          "expected": "<not_applicable>",
+          "actual": false,
+          "satisfied_individually": false
+        },
+        {
+          "field": "symptom_polyuria",
+          "operator": "eq",
+          "expected": true,
+          "actual": false,
+          "satisfied_individually": false
+        },
+        {
+          "field": "symptom_polydipsia",
+          "operator": "eq",
+          "expected": true,
+          "actual": false,
+          "satisfied_individually": false
+        },
+        {
+          "field": "symptom_unintentional_weight_loss",
+          "operator": "eq",
+          "expected": true,
+          "actual": false,
+          "satisfied_individually": false
+        },
+        {
+          "field": "age",
+          "operator": "gte",
+          "expected": 30,
+          "actual": 45,
+          "satisfied_individually": true
+        },
+        {
+          "field": "age",
+          "operator": "lt",
+          "expected": 30,
+          "actual": 45,
+          "satisfied_individually": false
+        },
+        {
+          "field": "bmi",
+          "operator": "gte",
+          "expected": 23,
+          "actual": 26.5,
+          "satisfied_individually": true
+        },
+        {
+          "field": "has_verified_fasting_glucose",
+          "operator": "eq",
+          "expected": false,
+          "actual": false,
+          "satisfied_individually": true
+        },
+        {
+          "field": "has_verified_hba1c",
+          "operator": "eq",
+          "expected": false,
+          "actual": false,
+          "satisfied_individually": true
+        }
+      ],
+      "evidence": [
+        {
+          "excerpt_id": "c9993080-f7fa-4a19-ae6c-53af93bfa363",
+          "excerpt_ids": [
+            "c9993080-f7fa-4a19-ae6c-53af93bfa363"
+          ],
+          "text": "CHAPTER-2\nScreening and Diagnosis of Diabetes Mellitus\nExecutive summary\nProcedures for documenƟng glucose intolerance includes: 2-sample oral glucose tolerance\ntest (OGTT), fasƟng plasma glucose (FPG), HbA1c and random plasma glucose (RPG) with\nsymptoms.\nScreening prediabetes/ diabetes should be considered in all asymptomaƟc adults ≥30 years\nof age, adults <30 years of age who are over-weight/obese (BMI ≥23 kg/m2) and adults <30\nyears of age with BMI <23 kg/m2 but have one or more risk factors.\nScreening should be considered aŌer onset of puberty or aŌer 10 years of age in all\nasymptomaƟc children and adolescents with BMI ≥85th percenƟle and before 10 years of\nage with BMI ≥85th percenƟle and who have addiƟonal risk factors for diabetes.\nIf results are normal, tesƟng should be repeated at 1-year interval or as relevant.\nTesting for prediabetes/ diabetes should be considered in all women planning pregnancy.\nAll women should be screened at the ﬁrst antenatal visit with 3 sample 75 gm OGTT, if\nnegaƟve, re-screen during 24-28 weeks of gestaƟon.\nScreening and diagnosis of glucose intolerance in various populaƟon can be made with\ndiﬀerent clinical scenario and laboratory tests.\n2.1 Screening for prediabetes and diabetes\n2.1.1 Screening for prediabetes and diabetes in adults\nTesƟng for",
+          "checksum_sha256": "ccb01682a9d337066c5ab4412d5be3b54e12404116974677aac594d85e22a4c5",
+          "sources": [
+            {
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "issuing_organization": "Non-Communicable Disease Control Programme (NCDC), Directorate General of Health Services, Ministry of Health & Family Welfare, Government of Bangladesh",
+              "version": "First Edition (2024)",
+              "jurisdiction": "BD",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf",
+              "section_title": "3b573af1983144b4adbeda11611d750f · PDF page 39 · passage 1",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=39",
+              "page_references": [
+                "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=39",
+                "localpdf://3b573af1983144b4adbeda11611d750f.pdf#page=39"
+              ],
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging"
+            }
+          ],
+          "source_status_records": [
+            {
+              "excerpt_id": "c9993080-f7fa-4a19-ae6c-53af93bfa363",
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "jurisdiction": "BD",
+              "content_review_status": "pending_review",
+              "source_review_status": "pending_review",
+              "rights_review_status": "no_rights_record",
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=39",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf"
+            }
+          ]
+        },
+        {
+          "excerpt_id": "9185fc4c-18fa-45d5-abfd-6d5283b9222c",
+          "excerpt_ids": [
+            "9185fc4c-18fa-45d5-abfd-6d5283b9222c"
+          ],
+          "text": "If early screening is negaƟve, screening should be done at 24-28 weeks of gestaƟon with 3\nsample 75 gm OGTT.1\nWomen with GDM should be tested with 2 sample 75 gm OGTT and non-pregnant\ndiagnosƟc criteria at 4-12 weeks postpartum, preferably at 6th week considering\nvaccinaƟon schedule of children in Bangladesh.1\n2.1.4 Screening for T1DM\nPlasma glucose rather than HbA1c should be used to diagnose the acute onset of T1DM in\nindividuals with symptoms of hyperglycemia.1\nScreening for T1DM risk with a panel of autoanƟbodies (autoanƟbodies to islet cell, insulin,\nGAD, Zinc transporter) can be done in ﬁrst-degree family members of a proband with T1DM\nwhere facility is available.1\n2.1.5 Screening in special populations\nIn those with hemoglobinopathies, annual screening with standard OGTT should begin at\n10 years of age. There is limited role of HbA1c in this seƫng.4\nAŌer organ transplantaƟon, tesƟng with OGTT should be performed once the paƟent is\nstable on immunosuppressive therapy and there is no infecƟon.1\n2.2 Diagnosis of prediabetes and diabetes\nDiagnosis is based on documentaƟon of glucose intolerance in an individual. Procedures for\ndocumenƟng glucose intolerance include:\n1. Oral glucose tolerance test (OGTT) – gold standard test\n2. FasƟng plasma glucose (FPG)\n3.",
+          "checksum_sha256": "7fc312edeef6ff0f307dacef53c24828f5ad21b491289ef912537eb355ed206a",
+          "sources": [
+            {
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "issuing_organization": "Non-Communicable Disease Control Programme (NCDC), Directorate General of Health Services, Ministry of Health & Family Welfare, Government of Bangladesh",
+              "version": "First Edition (2024)",
+              "jurisdiction": "BD",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf",
+              "section_title": "3b573af1983144b4adbeda11611d750f · PDF page 41 · passage 1",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=41",
+              "page_references": [
+                "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=41",
+                "localpdf://3b573af1983144b4adbeda11611d750f.pdf#page=41"
+              ],
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging"
+            }
+          ],
+          "source_status_records": [
+            {
+              "excerpt_id": "9185fc4c-18fa-45d5-abfd-6d5283b9222c",
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "jurisdiction": "BD",
+              "content_review_status": "pending_review",
+              "source_review_status": "pending_review",
+              "rights_review_status": "no_rights_record",
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=41",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf"
+            }
+          ]
+        },
+        {
+          "excerpt_id": "10d3fc43-deb8-46c5-9036-414f589daa19",
+          "excerpt_ids": [
+            "10d3fc43-deb8-46c5-9036-414f589daa19"
+          ],
+          "text": "Immediate tesƟng is required in symptomaƟc cases.1\nTesƟng is advised in all paƟents with HIV.1\nIf results are normal, tesƟng should be repeated at 1 year interval, with consideraƟon of more\nfrequent tesƟng depending on iniƟal results, deterioraƟng risk status and appearance of\nsymptoms. People with prediabetes (HbA1c >5.7-6.4%, IGT or IFG) and women who were\ndiagnosed with GDM should be tested yearly.\n2.1.2 Screening for prediabetes and diabetes in children\nTesƟng for prediabetes/diabetes should be considered aŌer the onset of puberty or aŌer\n10 years of age, whichever occurs earlier, in all asymptomaƟc children and adolescents\nwho are over-weight (BMI ≥85th percenƟle) or obese (BMI ≥95th percenƟle).1\nTesƟng for prediabetes/diabetes should be considered before 10 years of age in\nasymptomaƟc children and adolescents who are over-weight (BMI ≥85th percenƟle) or\nobese (BMI ≥95th percenƟle) and who have addiƟonal risk factors for diabetes:1\no History of diabetes or GDM during the child’s gestaƟon\no Both parents with diabetes\no Family history of type 2 diabetes in ﬁrst- or second-degree relaƟve\no Signs of insulin resistance or condiƟons associated with insulin resistance (acanthosis\nnigricans, hypertension, dyslipidemia, polycysƟc ovary syndrome, or small-forgestaƟonal-age birth weigh",
+          "checksum_sha256": "c409fa64c1e5a28fd9453ec8026d586fe679528ded8e090f514ee09a60acc4d0",
+          "sources": [
+            {
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "issuing_organization": "Non-Communicable Disease Control Programme (NCDC), Directorate General of Health Services, Ministry of Health & Family Welfare, Government of Bangladesh",
+              "version": "First Edition (2024)",
+              "jurisdiction": "BD",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf",
+              "section_title": "3b573af1983144b4adbeda11611d750f · PDF page 40 · passage 1",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=40",
+              "page_references": [
+                "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=40",
+                "localpdf://3b573af1983144b4adbeda11611d750f.pdf#page=40"
+              ],
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging"
+            }
+          ],
+          "source_status_records": [
+            {
+              "excerpt_id": "10d3fc43-deb8-46c5-9036-414f589daa19",
+              "source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+              "source_code": "PDF-51B4F1E11211",
+              "source_title": "National Guideline on Diabetes Mellitus",
+              "jurisdiction": "BD",
+              "content_review_status": "pending_review",
+              "source_review_status": "pending_review",
+              "rights_review_status": "no_rights_record",
+              "metadata_status": "registered_database_source",
+              "origin_type": "local_database_staging",
+              "page_reference": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf#page=40",
+              "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/a7824f4e12d64dae865b1f14aca6aab8.pdf"
+            }
+          ]
+        }
+      ],
+      "source_status_summary": {
+        "source_record_count": 3,
+        "content_review_states": [
+          "pending_review"
+        ],
+        "source_review_states": [
+          "pending_review"
+        ],
+        "rights_review_states": [
+          "no_rights_record"
+        ],
+        "jurisdictions": [
+          "BD"
+        ],
+        "contains_unreviewed_or_unknown_material": true
+      },
+      "retrieval_method": "multilingual_e5_plus_tfidf_rrf",
+      "status": "development_preview_requires_clinical_review",
+      "development_only": true,
+      "patient_visible": false,
+      "not_a_test_order": true
+    }
+  ],
+  "consolidated_investigation_candidates": [
+    {
+      "code": "fasting_plasma_glucose",
+      "name": "Fasting plasma glucose (FPG)",
+      "kind": "laboratory_test",
+      "selection_note": "One of the glucose-testing methods described by the Bangladesh diabetes guideline; not automatically required together with the other options.",
+      "triggered_by_rules": [
+        "OHN_DM_SCREENING_DGHS_2024"
+      ]
+    },
+    {
+      "code": "hba1c",
+      "name": "HbA1c",
+      "kind": "laboratory_test",
+      "selection_note": "One of the glucose-testing methods described by the Bangladesh diabetes guideline. Consider factors that can affect HbA1c validity.",
+      "triggered_by_rules": [
+        "OHN_DM_SCREENING_DGHS_2024"
+      ]
+    },
+    {
+      "code": "ogtt_2_sample",
+      "name": "Two-sample oral glucose tolerance test (OGTT)",
+      "kind": "laboratory_test",
+      "selection_note": "A guideline-described alternative pathway; the app does not currently track a verified OGTT result.",
+      "triggered_by_rules": [
+        "OHN_DM_SCREENING_DGHS_2024"
+      ]
+    },
+    {
+      "code": "random_plasma_glucose",
+      "name": "Random plasma glucose (RPG)",
+      "kind": "laboratory_test",
+      "selection_note": "The cited guideline describes RPG in the setting of symptoms; do not present it as a blanket asymptomatic screening choice.",
+      "triggered_by_rules": [
+        "OHN_DM_SCREENING_DGHS_2024"
+      ]
+    }
+  ],
+  "invalid_rules": [],
+  "missing_linked_excerpt_ids": {},
+  "ambiguous_linked_excerpt_ids": {},
+  "abstained": false,
+  "source_access_mode": "local_development_candidate_access_including_pending_review",
+  "development_only": true,
+  "synthetic_only": true,
+  "patient_visible": false,
+  "not_a_test_order": true,
+  "limitations": [
+    "All matched rules are development drafts; this result is not a diagnosis, medical recommendation, or test order.",
+    "Pending/unreviewed source records may be shown only in this local synthetic development workflow; their statuses are not upgraded or approved.",
+    "Source similarity ranks evidence only within exact excerpt IDs linked by a rule; it does not discover or authorize new tests.",
+    "Unknown or unverified patient features remain missing and do not count as negative findings.",
+    "No ML prediction, SHAP attribution, LLM call, database write, patient account, or production API is used."
+  ]
+}

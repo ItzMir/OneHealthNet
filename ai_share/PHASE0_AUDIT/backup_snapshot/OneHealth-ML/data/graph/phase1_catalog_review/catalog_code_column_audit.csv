@@ -1,0 +1,5 @@
+sheet,column,matched_feature_rows,unique_matched_features
+Disease Label Variables,NHANES Variable,26,26
+Feature Dictionary,NHANES Variable,104,104
+Feature Selection Log,NHANES Variable,88,88
+Variable Mapping,NHANES Variable,104,104

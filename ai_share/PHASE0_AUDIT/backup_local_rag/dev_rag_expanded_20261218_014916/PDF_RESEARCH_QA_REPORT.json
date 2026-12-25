@@ -1,0 +1,1113 @@
+{
+  "total_index_passages": 27474,
+  "candidate_pdf_passages": 17816,
+  "candidate_source_count": 60,
+  "candidate_passages_missing_metadata": 17816,
+  "exact_normalised_duplicate_groups": 1882,
+  "passages_in_duplicate_groups": 5645,
+  "possible_reference_or_bibliography_passages": 47,
+  "sources": [
+    {
+      "source_code": "PDF-07186E0040B8",
+      "passages": 64,
+      "title": "untitled",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "metabolic-dysfunctionassociated-steatotic-liver-disease.pdf"
+    },
+    {
+      "source_code": "PDF-09DBA04406D9",
+      "passages": 29,
+      "title": "The liver in haematologic oncologic disorders",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "The-liver-in-haematologic-oncologic-disorders_2024.pdf"
+    },
+    {
+      "source_code": "PDF-0A31898AC1F1",
+      "passages": 96,
+      "title": "untitled",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "resmetirom-therapy-for-metabolic-dysfunction-associated.pdf"
+    },
+    {
+      "source_code": "PDF-0A79832806FE",
+      "passages": 18,
+      "title": "7b1ffe4c-92a2-403b-8e16-c39fcda29bb4",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf"
+    },
+    {
+      "source_code": "PDF-0B4B55A269FB",
+      "passages": 15,
+      "title": "Masthead",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Subscription-Information_kint.pdf"
+    },
+    {
+      "source_code": "PDF-0B77A9E32CA6",
+      "passages": 1872,
+      "title": "KDIGO-2024-CKD-Guideline",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "KDIGO-2024-CKD-Guideline.pdf"
+    },
+    {
+      "source_code": "PDF-0C443BF951E5",
+      "passages": 21,
+      "title": "An overweight female with a history of allergies and drug-induced liver injury",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "An-overweight-female-with-a-history-of-allergies-a.pdf"
+    },
+    {
+      "source_code": "PDF-0FB7BB6FE795",
+      "passages": 13,
+      "title": "Post-TIPS OHE: Are we really making a mountain out of a molehill?",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Post-TIPS-OHE--Are-we-really-making-a-mountain-out.pdf"
+    },
+    {
+      "source_code": "PDF-14B591386552",
+      "passages": 34,
+      "title": "JHEP at a glance (September 2024)",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "JHEP-at-a-glance-(September-2024)_jhepat.pdf"
+    },
+    {
+      "source_code": "PDF-15AAD86238BB",
+      "passages": 14,
+      "title": "Colonel Stephen A. Harrison, M.D. - The passing of a Titan",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Colonel-Stephen-A.-Harrison,-M.D.-–-The-passing-of.pdf"
+    },
+    {
+      "source_code": "PDF-1C2CCAF180C0",
+      "passages": 168,
+      "title": "EASL–EASD–EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD): Executive Summary",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "s00125-024-06196-3.pdf"
+    },
+    {
+      "source_code": "PDF-1F836448BC5F",
+      "passages": 536,
+      "title": "3bc668c4-6277-49db-9471-ba99f33bc586",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "3bc668c4-6277-49db-9471-ba99f33bc586.pdf"
+    },
+    {
+      "source_code": "PDF-20BB0BC8CB5C",
+      "passages": 5570,
+      "title": "standards-of-care-2027",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "standards-of-care-2027.pdf"
+    },
+    {
+      "source_code": "PDF-37629762B346",
+      "passages": 16,
+      "title": "Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Association-between-antiviral-treatments-and-fract.pdf"
+    },
+    {
+      "source_code": "PDF-3D5005B55255",
+      "passages": 21,
+      "title": "Improving HCC surveillance with abbreviated MRI: A call to integrate and innovate?",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Improving-HCC-surveillance-with-abbreviated-MRI--A.pdf"
+    },
+    {
+      "source_code": "PDF-3F2955CD2651",
+      "passages": 100,
+      "title": "EMC10 modulates hepatic ER stress and steatosis in an isoform-specific manner",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "EMC10-modulates-hepatic-ER-stress-and-steatosis-in.pdf"
+    },
+    {
+      "source_code": "PDF-436704B8D00C",
+      "passages": 92,
+      "title": "attachments-30",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "attachments-30.pdf"
+    },
+    {
+      "source_code": "PDF-4AD1E429AF05",
+      "passages": 443,
+      "title": "National Guideline ON hYPERTENSION 1 Part",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "e44a9bbf32bc4a7a8b5e48f8f668fd87.pdf"
+    },
+    {
+      "source_code": "PDF-50436CCA6CAF",
+      "passages": 14,
+      "title": "Expanding the dialogue: A closer look at AIH management and HCC risk",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Expanding-the-dialogue--A-closer-look-at-AIH-manag.pdf"
+    },
+    {
+      "source_code": "PDF-5140968000DD",
+      "passages": 4,
+      "title": "343ee5ba-1c44-428f-bcf2-78a672d69fa1",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "343ee5ba-1c44-428f-bcf2-78a672d69fa1.pdf"
+    },
+    {
+      "source_code": "PDF-51B4F1E11211",
+      "passages": 295,
+      "title": "3b573af1983144b4adbeda11611d750f",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "3b573af1983144b4adbeda11611d750f.pdf"
+    },
+    {
+      "source_code": "PDF-55AB6ECAF9FC",
+      "passages": 134,
+      "title": "B-cell characteristics define HCV reinfection outcome",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "B-cell-characteristics-define-HCV-reinfection-outc.pdf"
+    },
+    {
+      "source_code": "PDF-57F6376D5C9B",
+      "passages": 314,
+      "title": "bfdda099-2513-4717-b86a-da581b30439a",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "bfdda099-2513-4717-b86a-da581b30439a.pdf"
+    },
+    {
+      "source_code": "PDF-63AFD9284670",
+      "passages": 9,
+      "title": "Primary hypobetalipoproteinemia as a risk factor for liver complications",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Primary-hypobetalipoproteinemia-as-a-risk-factor-f.pdf"
+    },
+    {
+      "source_code": "PDF-674A6F0287BD",
+      "passages": 16,
+      "title": "Tailoring allocation policies and improving access to pediatric liver transplantation in Italy: Outframing and concluding",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Tailoring-allocation-policies-and-improving-access.pdf"
+    },
+    {
+      "source_code": "PDF-6A2A0AB9FF32",
+      "passages": 21,
+      "title": "Individuals with cardiometabolic risk factors are at higher risk for early-onset NAFLD",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Individuals-with-cardiometabolic-risk-factors-are-.pdf"
+    },
+    {
+      "source_code": "PDF-707F435102B6",
+      "passages": 1334,
+      "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "blumenthal-et-al-2026-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-the-management-of.pdf"
+    },
+    {
+      "source_code": "PDF-71B216B19A22",
+      "passages": 126,
+      "title": "87476b46-56c9-47f0-8cbb-ba221818083e",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "87476b46-56c9-47f0-8cbb-ba221818083e.pdf"
+    },
+    {
+      "source_code": "PDF-72B016027905",
+      "passages": 17,
+      "title": "From the Editor's Desk...",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "From-the-Editor’s-Desk..._jhepat.pdf"
+    },
+    {
+      "source_code": "PDF-7D5F36725A04",
+      "passages": 2,
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Title-Page_kint.pdf"
+    },
+    {
+      "source_code": "PDF-848115DDC439",
+      "passages": 14,
+      "title": "Hepatocellular carcinoma in patients with autoimmune hepatitis",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Hepatocellular-carcinoma-in-patients-with-autoimmu.pdf"
+    },
+    {
+      "source_code": "PDF-9248AB2C44E8",
+      "passages": 25,
+      "title": "Reply to: &#x201c;Tailoring allocation policies and improving access to pediatric liver transplantation in Italy: Outframing and concluding&#x201d;",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Reply-to--“Tailoring-allocation-policies-and-impro.pdf"
+    },
+    {
+      "source_code": "PDF-960E522F3CAF",
+      "passages": 104,
+      "title": "Genetic risk accentuates dietary effects on hepatic steatosis, inflammation and fibrosis in a population-based cohort",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Genetic-risk-accentuates-dietary-effects-on-hepati.pdf"
+    },
+    {
+      "source_code": "PDF-96B3A950C754",
+      "passages": 12,
+      "title": "Correspondence on &#x201c;Incidence and predictors of hepatocellular carcinoma in patients with autoimmune hepatitis&#x201d;",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Correspondence-on-“Incidence-and-predictors-of-hep.pdf"
+    },
+    {
+      "source_code": "PDF-97ACB6A1AC15",
+      "passages": 1,
+      "title": "Table of Contents",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Table-of-Contents_kint.pdf"
+    },
+    {
+      "source_code": "PDF-99446AAD58B6",
+      "passages": 1871,
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf"
+    },
+    {
+      "source_code": "PDF-A09CC0EA4B39",
+      "passages": 451,
+      "title": "untitled",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "9789240009226-eng.pdf"
+    },
+    {
+      "source_code": "PDF-A4B474500000",
+      "passages": 92,
+      "title": "Prospective validation of the EASL management algorithm for acute kidney injury in cirrhosis",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Prospective-validation-of-the-EASL-management-algo.pdf"
+    },
+    {
+      "source_code": "PDF-A6178BF2DED9",
+      "passages": 11,
+      "title": "Reply to: &#x201c;Post-TIPS OHE: Are we really making a mountain out of a molehill?&#x201d;",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Reply-to--“Post-TIPS-OHE--Are-we-really-making-a-m.pdf"
+    },
+    {
+      "source_code": "PDF-A9A229035FC2",
+      "passages": 13,
+      "title": "0298ae1f-74b4-4d1e-af83-860bd08ce0fd",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "0298ae1f-74b4-4d1e-af83-860bd08ce0fd.pdf"
+    },
+    {
+      "source_code": "PDF-AA844519581E",
+      "passages": 13,
+      "title": "Changes of hepatic myeloid cells in chronic viral hepatitis and after cure and their clinical significance",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Changes-of-hepatic-myeloid-cells-in-chronic-viral-.pdf"
+    },
+    {
+      "source_code": "PDF-AAA6062F8F10",
+      "passages": 25,
+      "title": "Sex-specific associations of steatotic liver disease with vascular health",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Sex-specific-associations-of-steatotic-liver-disea.pdf"
+    },
+    {
+      "source_code": "PDF-ABC9D40CD77E",
+      "passages": 12,
+      "title": "Editorial Board",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Editorial-Board_kint.pdf"
+    },
+    {
+      "source_code": "PDF-B18DB280F7DC",
+      "passages": 1872,
+      "title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "01962c61-bbb9-4895-b232-8ee113b594cd.pdf"
+    },
+    {
+      "source_code": "PDF-B3D01D24F8AC",
+      "passages": 643,
+      "title": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD)",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "EASL–EASD–EASO-Clinical-Practice-Guidelines-on-the.pdf"
+    },
+    {
+      "source_code": "PDF-B75FE980FA73",
+      "passages": 85,
+      "title": "Transplant benefit-based offering of deceased donor livers in the United Kingdom",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Transplant-benefit-based-offering-of-deceased-dono.pdf"
+    },
+    {
+      "source_code": "PDF-B98247907EE1",
+      "passages": 149,
+      "title": "LIPPINCOTT WILLIAMS AND WILKINS",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "semaglutide-therapy-for-metabolic-dysfunctionassociated.pdf"
+    },
+    {
+      "source_code": "PDF-C1B50DBA1E6F",
+      "passages": 17,
+      "title": "Reply to: &#x201c;Association between antiviral treatments and fracture in elderly patients with HBV needs further evaluation&#x201d;",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Reply-to--“Association-between-antiviral-treatment.pdf"
+    },
+    {
+      "source_code": "PDF-C4376C1B6C51",
+      "passages": 176,
+      "title": "FGF21 agonists: An emerging therapeutic for metabolic dysfunction-associated steatohepatitis and beyond",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "FGF21-agonists--An-emerging-therapeutic-for-metabo.pdf"
+    },
+    {
+      "source_code": "PDF-CC7742840EF2",
+      "passages": 12,
+      "title": "A closer look at the innovative PAGED-B score",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "A-closer-look-at-the-innovative-PAGED-B-score_2024.pdf"
+    },
+    {
+      "source_code": "PDF-CD829F795F95",
+      "passages": 15,
+      "title": "Contents_jhepat",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Contents_jhepat.pdf"
+    },
+    {
+      "source_code": "PDF-CDA793AE6941",
+      "passages": 92,
+      "title": "JNJ-73763989 and bersacapavir treatment in nucleos(t)ide analogue-suppressed patients with chronic hepatitis B: REEF-2",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "JNJ-73763989-and-bersacapavir-treatment-in-nucleos.pdf"
+    },
+    {
+      "source_code": "PDF-D244A597C52C",
+      "passages": 237,
+      "title": "Angiocrine signaling in sinusoidal homeostasis and liver diseases",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Angiocrine-signaling-in-sinusoidal-homeostasis-and.pdf"
+    },
+    {
+      "source_code": "PDF-DAA7D522EE21",
+      "passages": 20,
+      "title": "Application of digital pathology in liver transplantation",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Application-of-digital-pathology-in-liver-transpla.pdf"
+    },
+    {
+      "source_code": "PDF-DABEA01F52C6",
+      "passages": 18,
+      "title": "KDIGO-2027-CKD-Guideline-Focused-Update-Public-Review-Draft-Summary-of-Recs-and-Practice-Points",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "KDIGO-2027-CKD-Guideline-Focused-Update-Public-Review-Draft-Summary-of-Recs-and-Practice-Points.pdf"
+    },
+    {
+      "source_code": "PDF-DCFF99B7E75A",
+      "passages": 17,
+      "title": "Reply to: &#x201c;Application of digital pathology in liver transplantation&#x201d;",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Reply-to--“Application-of-digital-pathology-in-liv.pdf"
+    },
+    {
+      "source_code": "PDF-E8120E52DF0E",
+      "passages": 26,
+      "title": "Normothermic perfusion of a human tumoral liver for 17 days with concomitant extracorporeal blood purification therapy: Case description",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Normothermic-perfusion-of-a-human-tumoral-liver-fo.pdf"
+    },
+    {
+      "source_code": "PDF-E85E463DD397",
+      "passages": 18,
+      "title": "Hepatic phenotypes of EFL1-related Shwachman-Diamond syndrome in a biopsy-validated study",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Hepatic-phenotypes-of-EFL1-related-Shwachman-Diamo.pdf"
+    },
+    {
+      "source_code": "PDF-E9FCE4A9A412",
+      "passages": 7,
+      "title": "Editorial-Board_jhepat",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "Editorial-Board_jhepat.pdf"
+    },
+    {
+      "source_code": "PDF-EE3E7BCD3826",
+      "passages": 360,
+      "title": "untitled",
+      "issuer": "REVIEW_REQUIRED",
+      "version": "REVIEW_REQUIRED",
+      "jurisdiction": "REVIEW_REQUIRED",
+      "source_url": "",
+      "origin_file": "aasld-practice-guidance-on-the-clinical-assessment-and.pdf"
+    }
+  ],
+  "duplicate_examples": [
+    [
+      {
+        "source_code": "PDF-0A79832806FE",
+        "source_title": "7b1ffe4c-92a2-403b-8e16-c39fcda29bb4",
+        "page_reference": "localpdf://7b1ffe4c-92a2-403b-8e16-c39fcda29bb4.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-1F836448BC5F",
+        "source_title": "3bc668c4-6277-49db-9471-ba99f33bc586",
+        "page_reference": "localpdf://3bc668c4-6277-49db-9471-ba99f33bc586.pdf#page=64"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=1"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=1"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=1"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=2"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=2"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=3"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=3"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=4"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=4"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=5"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ],
+    [
+      {
+        "source_code": "PDF-0B77A9E32CA6",
+        "source_title": "KDIGO-2024-CKD-Guideline",
+        "page_reference": "localpdf://KDIGO-2024-CKD-Guideline.pdf#page=6"
+      },
+      {
+        "source_code": "PDF-99446AAD58B6",
+        "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "page_reference": "localpdf://KDIGO-2024-Clinical-Practice-Guideline-for-the-Eva.pdf#page=5"
+      },
+      {
+        "source_code": "PDF-B18DB280F7DC",
+        "source_title": "01962c61-bbb9-4895-b232-8ee113b594cd",
+        "page_reference": "localpdf://01962c61-bbb9-4895-b232-8ee113b594cd.pdf#page=6"
+      }
+    ]
+  ]
+}

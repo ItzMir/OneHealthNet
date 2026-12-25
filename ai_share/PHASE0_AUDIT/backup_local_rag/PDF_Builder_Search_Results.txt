@@ -1,0 +1,65 @@
+﻿
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\.patch_backups\dev_rag_ui_v1_20261218_141143\backend\app\main.py
+LineNumber : 210
+Line       :         "embedding_package_installed": importlib.util.find_spec("sentence_transformers") is not None,
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\dev_rag_discovery_builder.py
+LineNumber : 287
+Line       :         from sentence_transformers import SentenceTransformer
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\dev_rag_pdf_candidates.py
+LineNumber : 367
+Line       :         from sentence_transformers import SentenceTransformer
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\dev_rag_pipeline.py
+LineNumber : 324
+Line       :         import pdfplumber
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\dev_rag_stage1_evaluator.py
+LineNumber : 238
+Line       :             from sentence_transformers import SentenceTransformer
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\document_extraction.py
+LineNumber : 8
+Line       :      - PDF: try pdfplumber's text layer first (works for anything exported
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\embed_guideline_excerpts.py
+LineNumber : 84
+Line       :             from sentence_transformers import SentenceTransformer
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\ingest_guideline_pdf.py
+LineNumber : 15
+Line       : import pdfplumber
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\inspect_clinical_pdf_folder.py
+LineNumber : 27
+Line       :         import pdfplumber
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\main.py
+LineNumber : 212
+Line       :         "embedding_package_installed": importlib.util.find_spec("sentence_transformers") is not None,
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\prepare_clinical_pdf_manifests.py
+LineNumber : 92
+Line       :         import pdfplumber
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\prepare_clinical_pdf_manifests_v2.py
+LineNumber : 4
+Line       : available through PyMuPDF, and renders pages requiring visual review.
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\app\services\recommendation_engine.py
+LineNumber : 48
+Line       :         from sentence_transformers import SentenceTransformer
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\tests\test_dev_rag_pdf_candidates.py
+LineNumber : 178
+Line       :     monkeypatch.setitem(sys.modules, "sentence_transformers",
+
+Path       : C:\Mir\OneHealthNet\OneHealthNet System\backend\tests\test_dev_rag_pdf_candidates_v2.py
+LineNumber : 56
+Line       :     monkeypatch.setitem(sys.modules, "sentence_transformers", types.SimpleNamespace(
+
+
+
+

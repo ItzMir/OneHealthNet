@@ -1,0 +1,46 @@
+edge_id,source_id,relation,target_id,details,evidence_source,graph_layer,use_in_predictive_gnn
+PROV:0001,NHANES:LBXGH,label_criterion,DISEASE:T2DM,HbA1c >= 6.5%,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0002,NHANES:LBXGLU,label_criterion,DISEASE:T2DM,Fasting glucose >= 126 mg/dL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0003,NHANES:DIQ010,label_criterion,DISEASE:T2DM,Doctor diagnosis = yes,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0004,NHANES:RIDEXPRG,label_exclusion_condition,DISEASE:T2DM,Pregnancy = 1,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0005,DERIVED:mean_sbp,label_criterion,DISEASE:HYPERTENSION,Mean SBP >= 130 mmHg,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0006,DERIVED:mean_dbp,label_criterion,DISEASE:HYPERTENSION,Mean DBP >= 80 mmHg,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0007,NHANES:BPQ020,label_criterion_optional,DISEASE:HYPERTENSION,Doctor diagnosis = yes,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0008,DERIVED:eGFR,label_criterion,DISEASE:CKD,eGFR < 60,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0009,NHANES:KIQ025,label_criterion,DISEASE:CKD,Dialysis = yes,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0010,NHANES:KIQ022,label_criterion,DISEASE:CKD,Weak/failing kidneys = yes,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0011,NHANES:LBXTC,label_criterion,DISEASE:DYSLIPIDEMIA,Total cholesterol >= 200 mg/dL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0012,NHANES:LBDHDD,label_criterion,DISEASE:DYSLIPIDEMIA,Sex-specific low HDL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0013,NHANES:LBXTR,label_criterion,DISEASE:DYSLIPIDEMIA,Triglycerides >= 150 mg/dL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0014,NHANES:RIAGENDR,label_rule_modifier,DISEASE:DYSLIPIDEMIA,Sex-specific HDL threshold,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0015,NHANES:MCQ160B,label_criterion,DISEASE:CVD,Congestive heart failure,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0016,NHANES:MCQ160C,label_criterion,DISEASE:CVD,Coronary heart disease,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0017,NHANES:MCQ160D,label_criterion,DISEASE:CVD,Angina,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0018,NHANES:MCQ160E,label_criterion,DISEASE:CVD,Heart attack,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0019,NHANES:MCQ160F,label_criterion,DISEASE:CVD,Stroke,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0020,NHANES:BMXWAIST,label_criterion,DISEASE:METABOLIC_SYNDROME,Sex-specific waist threshold,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0021,NHANES:LBXTR,label_criterion,DISEASE:METABOLIC_SYNDROME,Triglycerides >= 150 mg/dL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0022,NHANES:LBDHDD,label_criterion,DISEASE:METABOLIC_SYNDROME,Sex-specific low HDL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0023,DERIVED:mean_sbp,label_criterion,DISEASE:METABOLIC_SYNDROME,Mean SBP >= 130 mmHg,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0024,DERIVED:mean_dbp,label_criterion,DISEASE:METABOLIC_SYNDROME,Mean DBP >= 85 mmHg,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0025,NHANES:LBXGLU,label_criterion,DISEASE:METABOLIC_SYNDROME,Fasting glucose >= 100 mg/dL,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0026,NHANES:RIAGENDR,label_rule_modifier,DISEASE:METABOLIC_SYNDROME,Sex-specific thresholds,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0027,NHANES:LBXSATSI,label_criterion,DISEASE:LIVER_RISK_PROXY,Elevated ALT,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0028,NHANES:LBXSASSI,label_criterion,DISEASE:LIVER_RISK_PROXY,Elevated AST,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0029,NHANES:LBXSGTSI,label_criterion,DISEASE:LIVER_RISK_PROXY,Elevated GGT,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0030,NHANES:BMXBMI,label_criterion,DISEASE:LIVER_RISK_PROXY,BMI >= 25 kg/m2,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0031,NHANES:RIAGENDR,label_rule_modifier,DISEASE:LIVER_RISK_PROXY,Sex-specific ALT threshold,docs/Disease_Label_Definitions.md; src/data/label_generation.py,label_provenance,False
+PROV:0032,NHANES:BPXSY1,derivation_input,DERIVED:mean_sbp,Input to mean systolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0033,NHANES:BPXSY2,derivation_input,DERIVED:mean_sbp,Input to mean systolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0034,NHANES:BPXSY3,derivation_input,DERIVED:mean_sbp,Input to mean systolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0035,NHANES:BPXSY4,derivation_input,DERIVED:mean_sbp,Input to mean systolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0036,NHANES:BPXDI1,derivation_input,DERIVED:mean_dbp,Input to mean diastolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0037,NHANES:BPXDI2,derivation_input,DERIVED:mean_dbp,Input to mean diastolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0038,NHANES:BPXDI3,derivation_input,DERIVED:mean_dbp,Input to mean diastolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0039,NHANES:BPXDI4,derivation_input,DERIVED:mean_dbp,Input to mean diastolic blood pressure,src/data/label_generation.py,label_provenance,False
+PROV:0040,NHANES:LBXSCR,derivation_input,DERIVED:eGFR,CKD-EPI 2021 race-free eGFR input,src/data/label_generation.py,label_provenance,False
+PROV:0041,NHANES:RIDAGEYR,derivation_input,DERIVED:eGFR,CKD-EPI 2021 race-free eGFR input,src/data/label_generation.py,label_provenance,False
+PROV:0042,NHANES:RIAGENDR,derivation_input,DERIVED:eGFR,CKD-EPI 2021 race-free eGFR input,src/data/label_generation.py,label_provenance,False
+PROV:0043,NHANES:LBXSNASI,formula_input,NHANES:LBXSOSSI,1.86 x sodium,docs/Research_Decision_Log.md,label_provenance,False
+PROV:0044,NHANES:LBXGLU,formula_input,NHANES:LBXSOSSI,glucose / 18,docs/Research_Decision_Log.md,label_provenance,False
+PROV:0045,NHANES:LBXSBU,formula_input,NHANES:LBXSOSSI,BUN / 2.8,docs/Research_Decision_Log.md,label_provenance,False

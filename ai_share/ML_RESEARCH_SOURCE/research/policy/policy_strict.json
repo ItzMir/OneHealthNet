@@ -1,0 +1,67 @@
+{
+ "D_DIABETES": [
+  "DID040",
+  "DIQ080",
+  "DIQ160",
+  "LBXGH",
+  "LBXGLU",
+  "LBXSBU",
+  "LBXSNASI",
+  "LBXSOSSI"
+ ],
+ "D_HYPERTENSION": [
+  "BPXDI1",
+  "BPXDI2",
+  "BPXDI3",
+  "BPXDI4",
+  "BPXPLS",
+  "BPXPULS",
+  "BPXSY1",
+  "BPXSY2",
+  "BPXSY3",
+  "BPXSY4"
+ ],
+ "D_CKD": [
+  "KIQ022",
+  "KIQ025",
+  "LBXSCR",
+  "URDACT"
+ ],
+ "D_DYSLIPIDEMIA": [
+  "LBDHDD",
+  "LBXTC",
+  "LBXTR"
+ ],
+ "D_CVD": [
+  "MCQ160B",
+  "MCQ160C",
+  "MCQ160D",
+  "MCQ160E",
+  "MCQ160F",
+  "MCQ300A",
+  "MCQ300C"
+ ],
+ "D_METABOLIC_SYNDROME": [
+  "BMXWAIST",
+  "BPXDI1",
+  "BPXDI2",
+  "BPXDI3",
+  "BPXDI4",
+  "BPXSY1",
+  "BPXSY2",
+  "BPXSY3",
+  "BPXSY4",
+  "LBDHDD",
+  "LBXGLU",
+  "LBXSBU",
+  "LBXSNASI",
+  "LBXSOSSI",
+  "LBXTR"
+ ],
+ "D_LIVER_DISEASE": [
+  "BMXBMI",
+  "LBXSASSI",
+  "LBXSATSI",
+  "LBXSGTSI"
+ ]
+}

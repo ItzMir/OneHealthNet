@@ -1,0 +1,53 @@
+{
+  "verdict": "PASS_WITH_WARNINGS",
+  "hard_checks": {
+    "feature_count_104": true,
+    "all_endpoints_exist": true,
+    "no_duplicate_edges": true,
+    "no_self_loops": true,
+    "directional_correctness": true,
+    "no_disease_outgoing_predictive": true,
+    "acyclic_predictive_layer": true,
+    "all_edges_have_evidence": true,
+    "all_features_have_concept": true,
+    "all_concepts_have_outgoing": true,
+    "all_diseases_have_incoming": true
+  },
+  "soft_checks": {
+    "single_connected_component": false,
+    "no_dead_end_processes": false
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "check": "multiple_weak_components",
+      "component_count": 2,
+      "small_components": [
+        {
+          "size": 3,
+          "nodes": [
+            "C_EXAM_SEASON",
+            "ENV_EXAMINATION_SEASON",
+            "RIDEXMON"
+          ]
+        }
+      ],
+      "note": "Isolated subgraphs are usually intentional confounder nodes (e.g., exam season). Confirm with curator whether they should remain in the graph or be dropped from Phase 2."
+    },
+    {
+      "check": "dead_end_processes",
+      "detail": [
+        "ENV_EXAMINATION_SEASON"
+      ],
+      "note": "Process nodes with no disease contribution. Expected for confounders (e.g., ENV_EXAMINATION_SEASON). Confirm intent."
+    }
+  ],
+  "outputs": {
+    "unified_nodes": "data\\graph\\phase1d\\unified_kg_nodes.csv",
+    "unified_predictive_edges": "data\\graph\\phase1d\\unified_kg_edges_predictive.csv",
+    "unified_provenance_edges": "data\\graph\\phase1d\\unified_kg_edges_provenance.csv",
+    "per_disease_concept_masks": "data\\graph\\phase1d\\per_disease_concept_masks.csv",
+    "graph_stats": "data\\graph\\phase1d\\graph_stats.json",
+    "curator_signoff_queue": "data\\graph\\phase1d\\curator_signoff_queue.csv"
+  }
+}

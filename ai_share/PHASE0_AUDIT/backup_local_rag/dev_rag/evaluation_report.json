@@ -1,0 +1,45 @@
+{
+  "report_type": "synthetic_development_rag_evaluation",
+  "synthetic_only": true,
+  "development_only": true,
+  "patient_visible": false,
+  "not_a_test_order": true,
+  "index_document_count": 9658,
+  "rule_count": 5,
+  "scenario_count": 2,
+  "cases_with_expected_outputs": 0,
+  "expected_output_pass_count": 0,
+  "expected_output_fail_count": 0,
+  "cases": [
+    {
+      "case_id": "synthetic-diabetes-adult-no-verified-hba1c",
+      "disease_key": "diabetes",
+      "risk_level": "High",
+      "matched_rule_codes": [],
+      "returned_preview_codes": [],
+      "blocked_rules": [],
+      "preview_items": [],
+      "development_only": true,
+      "patient_visible": false,
+      "not_a_test_order": true
+    },
+    {
+      "case_id": "synthetic-diabetes-insufficient-context",
+      "disease_key": "diabetes",
+      "risk_level": "Moderate",
+      "matched_rule_codes": [],
+      "returned_preview_codes": [],
+      "blocked_rules": [],
+      "preview_items": [],
+      "development_only": true,
+      "patient_visible": false,
+      "not_a_test_order": true
+    }
+  ],
+  "limitations": [
+    "This is a software integration benchmark, not evidence of clinical validity.",
+    "Draft rules are simulated but are not approved or activated.",
+    "Evidence search is restricted to excerpts explicitly linked to each rule.",
+    "No real patient data or patient-facing API is used."
+  ]
+}

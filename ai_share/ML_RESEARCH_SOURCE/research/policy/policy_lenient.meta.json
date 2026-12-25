@@ -1,0 +1,17 @@
+{
+ "variant": "lenient",
+ "schema_hash": "d1b6e723baa8d0c5",
+ "notes": {
+  "D_HYPERTENSION": "unmasked label-adjacent risk factors: ['BPXPLS', 'BPXPULS']",
+  "D_CVD": "unmasked label-adjacent risk factors: ['MCQ300A', 'MCQ300C']"
+ },
+ "counts": {
+  "D_DIABETES": 8,
+  "D_HYPERTENSION": 8,
+  "D_CKD": 4,
+  "D_DYSLIPIDEMIA": 3,
+  "D_CVD": 5,
+  "D_METABOLIC_SYNDROME": 15,
+  "D_LIVER_DISEASE": 4
+ }
+}

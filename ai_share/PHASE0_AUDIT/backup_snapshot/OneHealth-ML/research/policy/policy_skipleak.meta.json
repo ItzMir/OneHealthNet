@@ -1,0 +1,20 @@
+{
+  "variant": "skipleak",
+  "schema_hash": "d1b6e723baa8d0c5",
+  "purpose": "Positive control: expose diabetes skip-pattern questionnaire variables",
+  "unmasked_for_diabetes": [
+    "DID040",
+    "DIQ080",
+    "DIQ160"
+  ],
+  "counts": {
+    "D_DIABETES": 5,
+    "D_HYPERTENSION": 10,
+    "D_CKD": 4,
+    "D_DYSLIPIDEMIA": 3,
+    "D_CVD": 7,
+    "D_METABOLIC_SYNDROME": 15,
+    "D_LIVER_DISEASE": 4
+  },
+  "all_other_masks_identical_to_strict": true
+}

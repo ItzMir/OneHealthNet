@@ -1,0 +1,739 @@
+{
+  "verdict": "PASS",
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "diseases": 7,
+    "processes": 30,
+    "evidence_sources": 14,
+    "concept_to_process_edges": 94,
+    "process_to_disease_edges": 71,
+    "concept_to_disease_direct_edges": 17,
+    "diagnostic_criterion_edges": 26,
+    "total_edges": 208
+  },
+  "validation_checks": {
+    "all_concepts_have_outgoing_edge": true,
+    "no_orphan_processes": true,
+    "every_disease_has_ge3_primary": true,
+    "sodium_osmolality_isolated": true,
+    "bp_electrolyte_does_not_reach_diabetes_or_mets": true
+  },
+  "per_disease_reachability": {
+    "D_DIABETES": {
+      "disease_label": "Type 2 diabetes",
+      "primary_processes": [
+        "BP_GLUCOSE_REGULATION",
+        "BP_INSULIN_SENSITIVITY",
+        "BP_ADIPOSITY"
+      ],
+      "contributing_processes": [
+        "BP_SYSTEMIC_INFLAMMATION",
+        "BP_LIPID_METABOLISM",
+        "EXP_DIETARY_PATTERN",
+        "EXP_PHYSICAL_ACTIVITY",
+        "EXP_SEDENTARY_BEHAVIOR",
+        "EXP_TOBACCO_EXPOSURE",
+        "SOC_SOCIOECONOMIC_STATUS"
+      ],
+      "direct_concept_associations": [
+        "C_AGE",
+        "C_FAMILY_HISTORY_DIABETES",
+        "C_PREDIABETES_AWARENESS",
+        "C_SELF_RATED_HEALTH"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ARM_CIRCUMFERENCE",
+        "C_BMI",
+        "C_BODY_WEIGHT",
+        "C_DIABETES_DIAGNOSIS_AGE",
+        "C_DIET_FAST_FOOD",
+        "C_DIET_FROZEN_MEALS",
+        "C_DIET_MEALS_AWAY",
+        "C_DIET_MILK_FREQUENCY",
+        "C_DIET_READY_TO_EAT",
+        "C_DIET_SELF_RATED_QUALITY",
+        "C_EDUCATION_LEVEL",
+        "C_FASTING_GLUCOSE",
+        "C_FASTING_INSULIN",
+        "C_HBA1C",
+        "C_HDL_CHOLESTEROL",
+        "C_HEIGHT",
+        "C_HIP_CIRCUMFERENCE",
+        "C_HOUSEHOLD_INCOME",
+        "C_HSCRP",
+        "C_LDH",
+        "C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT",
+        "C_PHYSICAL_ACTIVITY_MODERATE_RECREATION",
+        "C_PHYSICAL_ACTIVITY_MODERATE_WORK",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_WORK",
+        "C_POVERTY_INCOME_RATIO",
+        "C_SEDENTARY_TIME",
+        "C_SMOKING_CURRENT_STATUS",
+        "C_SMOKING_EVER",
+        "C_SMOKING_INTENSITY_CURRENT",
+        "C_SMOKING_INTENSITY_FORMER",
+        "C_SMOKING_ONSET_AGE",
+        "C_TOBACCO_CIGAR_EVER",
+        "C_TOBACCO_ECIG_EVER",
+        "C_TOBACCO_SMOKELESS_EVER",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TRIGLYCERIDES",
+        "C_WAIST_CIRCUMFERENCE",
+        "C_WBC_COUNT"
+      ],
+      "total_concepts_contributing": 43
+    },
+    "D_HYPERTENSION": {
+      "disease_label": "Hypertension",
+      "primary_processes": [
+        "BP_BP_REGULATION",
+        "BP_BP_ELECTROLYTE_BALANCE",
+        "BP_VASCULAR_ENDOTHELIAL_FUNCTION"
+      ],
+      "contributing_processes": [
+        "BP_RENAL_FILTRATION",
+        "BP_ADIPOSITY",
+        "BP_SYSTEMIC_INFLAMMATION",
+        "BP_URIC_ACID_METABOLISM",
+        "EXP_ALCOHOL_EXPOSURE",
+        "EXP_DIETARY_PATTERN",
+        "SOC_SOCIOECONOMIC_STATUS"
+      ],
+      "direct_concept_associations": [
+        "C_AGE"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ALCOHOL_BINGE_FREQUENCY",
+        "C_ALCOHOL_DRINKS_PER_DAY",
+        "C_ALCOHOL_EVER",
+        "C_ALCOHOL_FREQUENCY",
+        "C_ALCOHOL_LIFETIME_HEAVY",
+        "C_ARM_CIRCUMFERENCE",
+        "C_BMI",
+        "C_BODY_WEIGHT",
+        "C_BUN",
+        "C_DIABETES_RETINOPATHY_HISTORY",
+        "C_DIALYSIS_12M",
+        "C_DIASTOLIC_BP",
+        "C_DIET_FAST_FOOD",
+        "C_DIET_FROZEN_MEALS",
+        "C_DIET_MEALS_AWAY",
+        "C_DIET_MILK_FREQUENCY",
+        "C_DIET_READY_TO_EAT",
+        "C_DIET_SELF_RATED_QUALITY",
+        "C_EDUCATION_LEVEL",
+        "C_HEIGHT",
+        "C_HIP_CIRCUMFERENCE",
+        "C_HOUSEHOLD_INCOME",
+        "C_HSCRP",
+        "C_LDH",
+        "C_POVERTY_INCOME_RATIO",
+        "C_SERUM_CHLORIDE",
+        "C_SERUM_CREATININE",
+        "C_SERUM_OSMOLALITY",
+        "C_SERUM_POTASSIUM",
+        "C_SERUM_SODIUM",
+        "C_SYSTOLIC_BP",
+        "C_URIC_ACID",
+        "C_WAIST_CIRCUMFERENCE",
+        "C_WBC_COUNT",
+        "C_WEAK_KIDNEYS_HISTORY"
+      ],
+      "total_concepts_contributing": 36
+    },
+    "D_CKD": {
+      "disease_label": "Chronic kidney disease",
+      "primary_processes": [
+        "BP_RENAL_FILTRATION",
+        "BP_RENAL_TUBULAR_FUNCTION",
+        "BP_ACID_BASE_BALANCE"
+      ],
+      "contributing_processes": [
+        "BP_MINERAL_BONE_METABOLISM",
+        "BP_BP_REGULATION",
+        "BP_GLUCOSE_REGULATION",
+        "BP_SYSTEMIC_INFLAMMATION",
+        "BP_HEMATOPOIESIS",
+        "BP_URIC_ACID_METABOLISM",
+        "BP_IRON_METABOLISM",
+        "BP_IMMUNE_RESPONSE"
+      ],
+      "direct_concept_associations": [
+        "C_AGE",
+        "C_BIOLOGICAL_SEX",
+        "C_SELF_RATED_HEALTH"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_BICARBONATE",
+        "C_BUN",
+        "C_DIABETES_DIAGNOSIS_AGE",
+        "C_DIALYSIS_12M",
+        "C_DIASTOLIC_BP",
+        "C_FASTING_GLUCOSE",
+        "C_HBA1C",
+        "C_HEMOGLOBIN",
+        "C_HSCRP",
+        "C_KIDNEY_STONES_HISTORY",
+        "C_LDH",
+        "C_LYMPHOCYTE_PCT",
+        "C_NEUTROPHIL_PCT",
+        "C_PLATELET_COUNT",
+        "C_RDW",
+        "C_SERUM_CALCIUM",
+        "C_SERUM_CREATININE",
+        "C_SERUM_IRON",
+        "C_SERUM_PHOSPHORUS",
+        "C_SYSTOLIC_BP",
+        "C_UPPER_ARM_LENGTH",
+        "C_UPPER_LEG_LENGTH",
+        "C_URIC_ACID",
+        "C_URINE_ACR",
+        "C_WBC_COUNT",
+        "C_WEAK_KIDNEYS_HISTORY"
+      ],
+      "total_concepts_contributing": 29
+    },
+    "D_DYSLIPIDEMIA": {
+      "disease_label": "Dyslipidemia",
+      "primary_processes": [
+        "BP_LIPID_METABOLISM",
+        "BP_HEPATIC_FUNCTION",
+        "BP_ADIPOSITY"
+      ],
+      "contributing_processes": [
+        "BP_INSULIN_SENSITIVITY",
+        "EXP_DIETARY_PATTERN",
+        "EXP_PHYSICAL_ACTIVITY",
+        "EXP_ALCOHOL_EXPOSURE"
+      ],
+      "direct_concept_associations": [
+        "C_AGE"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ALCOHOL_BINGE_FREQUENCY",
+        "C_ALCOHOL_DRINKS_PER_DAY",
+        "C_ALCOHOL_EVER",
+        "C_ALCOHOL_FREQUENCY",
+        "C_ALCOHOL_LIFETIME_HEAVY",
+        "C_ALP",
+        "C_ALT",
+        "C_ARM_CIRCUMFERENCE",
+        "C_AST",
+        "C_BMI",
+        "C_BODY_WEIGHT",
+        "C_DIET_FAST_FOOD",
+        "C_DIET_FROZEN_MEALS",
+        "C_DIET_MEALS_AWAY",
+        "C_DIET_MILK_FREQUENCY",
+        "C_DIET_READY_TO_EAT",
+        "C_DIET_SELF_RATED_QUALITY",
+        "C_FASTING_GLUCOSE",
+        "C_FASTING_INSULIN",
+        "C_GGT",
+        "C_HDL_CHOLESTEROL",
+        "C_HEIGHT",
+        "C_HIP_CIRCUMFERENCE",
+        "C_LIVER_CONDITION_HISTORY",
+        "C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT",
+        "C_PHYSICAL_ACTIVITY_MODERATE_RECREATION",
+        "C_PHYSICAL_ACTIVITY_MODERATE_WORK",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_WORK",
+        "C_TOTAL_BILIRUBIN",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TRIGLYCERIDES",
+        "C_WAIST_CIRCUMFERENCE"
+      ],
+      "total_concepts_contributing": 34
+    },
+    "D_CVD": {
+      "disease_label": "Cardiovascular disease",
+      "primary_processes": [
+        "BP_ATHEROSCLEROSIS",
+        "BP_MYOCARDIAL_ISCHEMIA",
+        "BP_VASCULAR_ENDOTHELIAL_FUNCTION",
+        "BP_LIPID_METABOLISM",
+        "EXP_TOBACCO_EXPOSURE"
+      ],
+      "contributing_processes": [
+        "BP_CARDIAC_FUNCTION",
+        "BP_BP_REGULATION",
+        "BP_SYSTEMIC_INFLAMMATION",
+        "BP_GLUCOSE_REGULATION",
+        "BP_HEMATOPOIESIS",
+        "BP_IRON_METABOLISM",
+        "BP_IMMUNE_RESPONSE",
+        "EXP_PHYSICAL_ACTIVITY",
+        "SOC_SOCIOECONOMIC_STATUS",
+        "SOC_SOCIAL_CONTEXT"
+      ],
+      "direct_concept_associations": [
+        "C_AGE",
+        "C_BIOLOGICAL_SEX",
+        "C_FAMILY_HISTORY_PREMATURE_MI",
+        "C_SELF_RATED_HEALTH"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ANGINA_HISTORY",
+        "C_BIRTH_COUNTRY",
+        "C_CHD_HISTORY",
+        "C_CHF_HISTORY",
+        "C_DIABETES_DIAGNOSIS_AGE",
+        "C_DIABETES_RETINOPATHY_HISTORY",
+        "C_DIASTOLIC_BP",
+        "C_EDUCATION_LEVEL",
+        "C_FASTING_GLUCOSE",
+        "C_HBA1C",
+        "C_HDL_CHOLESTEROL",
+        "C_HEMOGLOBIN",
+        "C_HOUSEHOLD_INCOME",
+        "C_HOUSEHOLD_SIZE",
+        "C_HSCRP",
+        "C_LDH",
+        "C_LYMPHOCYTE_PCT",
+        "C_MARITAL_STATUS",
+        "C_MI_HISTORY",
+        "C_NEUTROPHIL_PCT",
+        "C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT",
+        "C_PHYSICAL_ACTIVITY_MODERATE_RECREATION",
+        "C_PHYSICAL_ACTIVITY_MODERATE_WORK",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_WORK",
+        "C_PLATELET_COUNT",
+        "C_POVERTY_INCOME_RATIO",
+        "C_PULSE_REGULARITY",
+        "C_RACE_ETHNICITY",
+        "C_RDW",
+        "C_RESTING_PULSE_RATE",
+        "C_SERUM_IRON",
+        "C_SMOKING_CURRENT_STATUS",
+        "C_SMOKING_EVER",
+        "C_SMOKING_INTENSITY_CURRENT",
+        "C_SMOKING_INTENSITY_FORMER",
+        "C_SMOKING_ONSET_AGE",
+        "C_STROKE_HISTORY",
+        "C_SYSTOLIC_BP",
+        "C_TOBACCO_CIGAR_EVER",
+        "C_TOBACCO_ECIG_EVER",
+        "C_TOBACCO_SMOKELESS_EVER",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TRIGLYCERIDES",
+        "C_WBC_COUNT",
+        "C_YEARS_IN_US"
+      ],
+      "total_concepts_contributing": 50
+    },
+    "D_METABOLIC_SYNDROME": {
+      "disease_label": "Metabolic syndrome",
+      "primary_processes": [
+        "BP_GLUCOSE_REGULATION",
+        "BP_INSULIN_SENSITIVITY",
+        "BP_LIPID_METABOLISM",
+        "BP_ADIPOSITY",
+        "BP_BP_REGULATION"
+      ],
+      "contributing_processes": [
+        "EXP_DIETARY_PATTERN",
+        "EXP_PHYSICAL_ACTIVITY",
+        "EXP_SEDENTARY_BEHAVIOR",
+        "BP_MUSCLE_METABOLISM"
+      ],
+      "direct_concept_associations": [
+        "C_AGE",
+        "C_SELF_RATED_HEALTH"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ARM_CIRCUMFERENCE",
+        "C_BMI",
+        "C_BODY_WEIGHT",
+        "C_CREATINE_KINASE",
+        "C_DIABETES_DIAGNOSIS_AGE",
+        "C_DIASTOLIC_BP",
+        "C_DIET_FAST_FOOD",
+        "C_DIET_FROZEN_MEALS",
+        "C_DIET_MEALS_AWAY",
+        "C_DIET_MILK_FREQUENCY",
+        "C_DIET_READY_TO_EAT",
+        "C_DIET_SELF_RATED_QUALITY",
+        "C_FASTING_GLUCOSE",
+        "C_FASTING_INSULIN",
+        "C_HBA1C",
+        "C_HDL_CHOLESTEROL",
+        "C_HEIGHT",
+        "C_HIP_CIRCUMFERENCE",
+        "C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT",
+        "C_PHYSICAL_ACTIVITY_MODERATE_RECREATION",
+        "C_PHYSICAL_ACTIVITY_MODERATE_WORK",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION",
+        "C_PHYSICAL_ACTIVITY_VIGOROUS_WORK",
+        "C_SEDENTARY_TIME",
+        "C_SYSTOLIC_BP",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TRIGLYCERIDES",
+        "C_WAIST_CIRCUMFERENCE"
+      ],
+      "total_concepts_contributing": 30
+    },
+    "D_LIVER_DISEASE": {
+      "disease_label": "Liver disease (NAFLD risk proxy)",
+      "primary_processes": [
+        "BP_HEPATIC_FUNCTION",
+        "BP_LIPID_METABOLISM",
+        "BP_INSULIN_SENSITIVITY",
+        "EXP_ALCOHOL_EXPOSURE"
+      ],
+      "contributing_processes": [
+        "BP_ADIPOSITY",
+        "BP_GLUCOSE_REGULATION",
+        "BP_SYSTEMIC_INFLAMMATION",
+        "BP_PROTEIN_SYNTHESIS",
+        "EXP_DIETARY_PATTERN"
+      ],
+      "direct_concept_associations": [
+        "C_AGE",
+        "C_LIVER_CONDITION_HISTORY"
+      ],
+      "concepts_reaching_disease_via_process": [
+        "C_ALCOHOL_BINGE_FREQUENCY",
+        "C_ALCOHOL_DRINKS_PER_DAY",
+        "C_ALCOHOL_EVER",
+        "C_ALCOHOL_FREQUENCY",
+        "C_ALCOHOL_LIFETIME_HEAVY",
+        "C_ALP",
+        "C_ALT",
+        "C_ARM_CIRCUMFERENCE",
+        "C_AST",
+        "C_BMI",
+        "C_BODY_WEIGHT",
+        "C_DIABETES_DIAGNOSIS_AGE",
+        "C_DIET_FAST_FOOD",
+        "C_DIET_FROZEN_MEALS",
+        "C_DIET_MEALS_AWAY",
+        "C_DIET_MILK_FREQUENCY",
+        "C_DIET_READY_TO_EAT",
+        "C_DIET_SELF_RATED_QUALITY",
+        "C_FASTING_GLUCOSE",
+        "C_FASTING_INSULIN",
+        "C_GGT",
+        "C_GLOBULIN",
+        "C_HBA1C",
+        "C_HDL_CHOLESTEROL",
+        "C_HEIGHT",
+        "C_HIP_CIRCUMFERENCE",
+        "C_HSCRP",
+        "C_LDH",
+        "C_SERUM_ALBUMIN",
+        "C_TOTAL_BILIRUBIN",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TOTAL_PROTEIN",
+        "C_TRIGLYCERIDES",
+        "C_WAIST_CIRCUMFERENCE",
+        "C_WBC_COUNT"
+      ],
+      "total_concepts_contributing": 37
+    }
+  },
+  "predictive_layer_leakage_audit": {
+    "total_flagged": 26,
+    "entries": [
+      {
+        "concept": "C_HBA1C",
+        "disease": "D_DIABETES",
+        "path_exists": true,
+        "example_path": [
+          "C_HBA1C",
+          "BP_GLUCOSE_REGULATION",
+          "D_DIABETES"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_FASTING_GLUCOSE",
+        "disease": "D_DIABETES",
+        "path_exists": true,
+        "example_path": [
+          "C_FASTING_GLUCOSE",
+          "BP_GLUCOSE_REGULATION",
+          "D_DIABETES"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_SYSTOLIC_BP",
+        "disease": "D_HYPERTENSION",
+        "path_exists": true,
+        "example_path": [
+          "C_SYSTOLIC_BP",
+          "BP_BP_REGULATION",
+          "D_HYPERTENSION"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_DIASTOLIC_BP",
+        "disease": "D_HYPERTENSION",
+        "path_exists": true,
+        "example_path": [
+          "C_DIASTOLIC_BP",
+          "BP_BP_REGULATION",
+          "D_HYPERTENSION"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_SERUM_CREATININE",
+        "disease": "D_CKD",
+        "path_exists": true,
+        "example_path": [
+          "C_SERUM_CREATININE",
+          "BP_RENAL_FILTRATION",
+          "D_CKD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_URINE_ACR",
+        "disease": "D_CKD",
+        "path_exists": true,
+        "example_path": [
+          "C_URINE_ACR",
+          "BP_RENAL_TUBULAR_FUNCTION",
+          "D_CKD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_WEAK_KIDNEYS_HISTORY",
+        "disease": "D_CKD",
+        "path_exists": true,
+        "example_path": [
+          "C_WEAK_KIDNEYS_HISTORY",
+          "BP_RENAL_FILTRATION",
+          "D_CKD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_DIALYSIS_12M",
+        "disease": "D_CKD",
+        "path_exists": true,
+        "example_path": [
+          "C_DIALYSIS_12M",
+          "BP_RENAL_FILTRATION",
+          "D_CKD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_TOTAL_CHOLESTEROL",
+        "disease": "D_DYSLIPIDEMIA",
+        "path_exists": true,
+        "example_path": [
+          "C_TOTAL_CHOLESTEROL",
+          "BP_LIPID_METABOLISM",
+          "D_DYSLIPIDEMIA"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_HDL_CHOLESTEROL",
+        "disease": "D_DYSLIPIDEMIA",
+        "path_exists": true,
+        "example_path": [
+          "C_HDL_CHOLESTEROL",
+          "BP_LIPID_METABOLISM",
+          "D_DYSLIPIDEMIA"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_TRIGLYCERIDES",
+        "disease": "D_DYSLIPIDEMIA",
+        "path_exists": true,
+        "example_path": [
+          "C_TRIGLYCERIDES",
+          "BP_LIPID_METABOLISM",
+          "D_DYSLIPIDEMIA"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_CHF_HISTORY",
+        "disease": "D_CVD",
+        "path_exists": true,
+        "example_path": [
+          "C_CHF_HISTORY",
+          "BP_CARDIAC_FUNCTION",
+          "D_CVD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_CHD_HISTORY",
+        "disease": "D_CVD",
+        "path_exists": true,
+        "example_path": [
+          "C_CHD_HISTORY",
+          "BP_MYOCARDIAL_ISCHEMIA",
+          "D_CVD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_ANGINA_HISTORY",
+        "disease": "D_CVD",
+        "path_exists": true,
+        "example_path": [
+          "C_ANGINA_HISTORY",
+          "BP_MYOCARDIAL_ISCHEMIA",
+          "D_CVD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_MI_HISTORY",
+        "disease": "D_CVD",
+        "path_exists": true,
+        "example_path": [
+          "C_MI_HISTORY",
+          "BP_MYOCARDIAL_ISCHEMIA",
+          "D_CVD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_STROKE_HISTORY",
+        "disease": "D_CVD",
+        "path_exists": true,
+        "example_path": [
+          "C_STROKE_HISTORY",
+          "BP_ATHEROSCLEROSIS",
+          "D_CVD"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_WAIST_CIRCUMFERENCE",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_WAIST_CIRCUMFERENCE",
+          "BP_ADIPOSITY",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_TRIGLYCERIDES",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_TRIGLYCERIDES",
+          "BP_LIPID_METABOLISM",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_HDL_CHOLESTEROL",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_HDL_CHOLESTEROL",
+          "BP_LIPID_METABOLISM",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_SYSTOLIC_BP",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_SYSTOLIC_BP",
+          "BP_BP_REGULATION",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_DIASTOLIC_BP",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_DIASTOLIC_BP",
+          "BP_BP_REGULATION",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_FASTING_GLUCOSE",
+        "disease": "D_METABOLIC_SYNDROME",
+        "path_exists": true,
+        "example_path": [
+          "C_FASTING_GLUCOSE",
+          "BP_GLUCOSE_REGULATION",
+          "D_METABOLIC_SYNDROME"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_ALT",
+        "disease": "D_LIVER_DISEASE",
+        "path_exists": true,
+        "example_path": [
+          "C_ALT",
+          "BP_HEPATIC_FUNCTION",
+          "D_LIVER_DISEASE"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_AST",
+        "disease": "D_LIVER_DISEASE",
+        "path_exists": true,
+        "example_path": [
+          "C_AST",
+          "BP_HEPATIC_FUNCTION",
+          "D_LIVER_DISEASE"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_GGT",
+        "disease": "D_LIVER_DISEASE",
+        "path_exists": true,
+        "example_path": [
+          "C_GGT",
+          "BP_HEPATIC_FUNCTION",
+          "D_LIVER_DISEASE"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      },
+      {
+        "concept": "C_BMI",
+        "disease": "D_LIVER_DISEASE",
+        "path_exists": true,
+        "example_path": [
+          "C_BMI",
+          "BP_ADIPOSITY",
+          "D_LIVER_DISEASE"
+        ],
+        "note": "Diagnostic concept is reachable from itself to its own disease via a process. Phase 2 patient-graph masking will need to neutralise this concept node for this disease's view."
+      }
+    ],
+    "interpretation": "Each entry below is a diagnostic-criterion concept that, in the current predictive-layer graph, is reachable to its own disease through a concept -> process -> disease path. Phase 2 patient-graph construction must neutralise (mask) the feature values for these concepts within that disease's view. This is the graph-side analogue of the tabular-branch pre-attention leakage mask."
+  },
+  "outputs": {
+    "disease_nodes": "data\\graph\\phase1c\\disease_nodes.csv",
+    "process_nodes": "data\\graph\\phase1c\\process_nodes.csv",
+    "evidence_registry": "data\\graph\\phase1c\\evidence_registry.csv",
+    "concept_to_process_edges": "data\\graph\\phase1c\\concept_to_process_edges.csv",
+    "process_to_disease_edges": "data\\graph\\phase1c\\process_to_disease_edges.csv",
+    "concept_to_disease_direct_edges": "data\\graph\\phase1c\\concept_to_disease_direct_edges.csv",
+    "diagnostic_criterion_edges": "data\\graph\\phase1c\\diagnostic_criterion_edges.csv"
+  }
+}

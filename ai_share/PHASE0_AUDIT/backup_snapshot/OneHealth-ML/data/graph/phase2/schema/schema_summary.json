@@ -1,0 +1,188 @@
+{
+  "node_counts": {
+    "feature": 104,
+    "concept": 98,
+    "process": 30,
+    "disease": 7
+  },
+  "edge_files": {
+    "feature__maps_to__concept": {
+      "file": "edge_index_feature__maps_to__concept.npy",
+      "num_edges": 104
+    },
+    "concept__measures__process": {
+      "file": "edge_index_concept__measures__process.npy",
+      "num_edges": 94
+    },
+    "process__contributes_to__disease": {
+      "file": "edge_index_process__contributes_to__disease.npy",
+      "num_edges": 71
+    },
+    "concept__associated_with__disease": {
+      "file": "edge_index_concept__associated_with__disease.npy",
+      "num_edges": 15
+    },
+    "concept__risk_factor_for__disease": {
+      "file": "edge_index_concept__risk_factor_for__disease.npy",
+      "num_edges": 2
+    }
+  },
+  "total_edges": 286,
+  "disease_order": [
+    {
+      "disease_id": "D_DIABETES",
+      "label_index": 0
+    },
+    {
+      "disease_id": "D_HYPERTENSION",
+      "label_index": 1
+    },
+    {
+      "disease_id": "D_CKD",
+      "label_index": 2
+    },
+    {
+      "disease_id": "D_DYSLIPIDEMIA",
+      "label_index": 3
+    },
+    {
+      "disease_id": "D_CVD",
+      "label_index": 4
+    },
+    {
+      "disease_id": "D_METABOLIC_SYNDROME",
+      "label_index": 5
+    },
+    {
+      "disease_id": "D_LIVER_DISEASE",
+      "label_index": 6
+    }
+  ],
+  "mask_plan_features": {
+    "D_DIABETES": {
+      "n_features_masked": 2,
+      "n_concepts": 2,
+      "feature_indices": [
+        1,
+        63
+      ],
+      "concepts": [
+        "C_FASTING_GLUCOSE",
+        "C_HBA1C"
+      ]
+    },
+    "D_HYPERTENSION": {
+      "n_features_masked": 8,
+      "n_concepts": 2,
+      "feature_indices": [
+        4,
+        8,
+        11,
+        21,
+        40,
+        53,
+        87,
+        97
+      ],
+      "concepts": [
+        "C_DIASTOLIC_BP",
+        "C_SYSTOLIC_BP"
+      ]
+    },
+    "D_CKD": {
+      "n_features_masked": 4,
+      "n_concepts": 4,
+      "feature_indices": [
+        9,
+        27,
+        33,
+        52
+      ],
+      "concepts": [
+        "C_DIALYSIS_12M",
+        "C_SERUM_CREATININE",
+        "C_URINE_ACR",
+        "C_WEAK_KIDNEYS_HISTORY"
+      ]
+    },
+    "D_DYSLIPIDEMIA": {
+      "n_features_masked": 3,
+      "n_concepts": 3,
+      "feature_indices": [
+        35,
+        65,
+        72
+      ],
+      "concepts": [
+        "C_HDL_CHOLESTEROL",
+        "C_TOTAL_CHOLESTEROL",
+        "C_TRIGLYCERIDES"
+      ]
+    },
+    "D_CVD": {
+      "n_features_masked": 5,
+      "n_concepts": 5,
+      "feature_indices": [
+        14,
+        19,
+        71,
+        94,
+        103
+      ],
+      "concepts": [
+        "C_ANGINA_HISTORY",
+        "C_CHD_HISTORY",
+        "C_CHF_HISTORY",
+        "C_MI_HISTORY",
+        "C_STROKE_HISTORY"
+      ]
+    },
+    "D_METABOLIC_SYNDROME": {
+      "n_features_masked": 12,
+      "n_concepts": 6,
+      "feature_indices": [
+        1,
+        4,
+        8,
+        11,
+        15,
+        21,
+        40,
+        53,
+        65,
+        72,
+        87,
+        97
+      ],
+      "concepts": [
+        "C_DIASTOLIC_BP",
+        "C_FASTING_GLUCOSE",
+        "C_HDL_CHOLESTEROL",
+        "C_SYSTOLIC_BP",
+        "C_TRIGLYCERIDES",
+        "C_WAIST_CIRCUMFERENCE"
+      ]
+    },
+    "D_LIVER_DISEASE": {
+      "n_features_masked": 4,
+      "n_concepts": 4,
+      "feature_indices": [
+        51,
+        64,
+        82,
+        101
+      ],
+      "concepts": [
+        "C_ALT",
+        "C_AST",
+        "C_BMI",
+        "C_GGT"
+      ]
+    }
+  },
+  "notes": [
+    "labels.npy columns follow disease_order.json: D_DIABETES, D_HYPERTENSION, D_CKD, D_DYSLIPIDEMIA, D_CVD, D_METABOLIC_SYNDROME, D_LIVER_DISEASE",
+    "features.npy columns follow preprocessing_stats.json['features'].",
+    "Sodium/osmolality/BUN are NOT in any feature-level mask for diabetes or MetS; their isolation from those diseases is enforced topologically by BP_BP_ELECTROLYTE_BALANCE feeding only D_HYPERTENSION."
+  ]
+}

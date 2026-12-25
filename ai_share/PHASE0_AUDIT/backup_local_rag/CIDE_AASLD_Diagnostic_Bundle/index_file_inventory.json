@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Name":  "corpus.jsonl",
+        "Length":  66266775
+    },
+    {
+        "Name":  "embeddings.npy",
+        "Length":  42200192
+    },
+    {
+        "Name":  "index_metadata.json",
+        "Length":  1982
+    },
+    {
+        "Name":  "PDF_CANDIDATE_BUILD_REPORT.json",
+        "Length":  2306
+    },
+    {
+        "Name":  "PDF_RESEARCH_QA_REPORT.json",
+        "Length":  43903
+    },
+    {
+        "Name":  "rules.json",
+        "Length":  19287
+    },
+    {
+        "Name":  "scenarios.json",
+        "Length":  1581
+    }
+]

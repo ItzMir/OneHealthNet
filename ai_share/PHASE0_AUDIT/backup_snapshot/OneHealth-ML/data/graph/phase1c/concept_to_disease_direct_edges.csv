@@ -1,0 +1,18 @@
+source_id,relation,target_id,evidence_ids,notes,review_status,graph_layer
+C_AGE,associated_with,D_DIABETES,ADA2024;Framingham,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_HYPERTENSION,ACCAHA2017,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_CKD,KDIGO2024,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_DYSLIPIDEMIA,NCEP2001,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_CVD,Framingham;WHO_CVD,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_METABOLIC_SYNDROME,Grundy2005,Age is a dominant risk factor,draft,predictive
+C_AGE,associated_with,D_LIVER_DISEASE,AASLD2018,Age is a dominant risk factor,draft,predictive
+C_BIOLOGICAL_SEX,associated_with,D_CVD,Framingham;WHO_CVD,Sex-specific CVD risk profile,draft,predictive
+C_BIOLOGICAL_SEX,associated_with,D_CKD,KDIGO2024,Sex-specific CKD progression,draft,predictive
+C_FAMILY_HISTORY_PREMATURE_MI,risk_factor_for,D_CVD,Framingham;ACCAHA2017,Family history of premature MI; risk-factor edge (not a diagnostic criterion),draft,predictive
+C_FAMILY_HISTORY_DIABETES,risk_factor_for,D_DIABETES,ADA2024,Family history of diabetes; risk-factor edge (not a diagnostic criterion),draft,predictive
+C_SELF_RATED_HEALTH,associated_with,D_DIABETES,WHO_CVD;CDC_NHANES,Self-rated health association,draft,predictive
+C_SELF_RATED_HEALTH,associated_with,D_CVD,WHO_CVD;CDC_NHANES,Self-rated health association,draft,predictive
+C_SELF_RATED_HEALTH,associated_with,D_CKD,KDIGO2024;CDC_NHANES,Self-rated health association,draft,predictive
+C_SELF_RATED_HEALTH,associated_with,D_METABOLIC_SYNDROME,Grundy2005;CDC_NHANES,Self-rated health association,draft,predictive
+C_PREDIABETES_AWARENESS,associated_with,D_DIABETES,ADA2024,Prediabetes awareness predicts incident diabetes,draft,predictive
+C_LIVER_CONDITION_HISTORY,associated_with,D_LIVER_DISEASE,AASLD2018,Self-report of liver condition; needs_review due to catalog/deployed inconsistency,draft,predictive

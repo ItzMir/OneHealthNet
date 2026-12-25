@@ -1,0 +1,8 @@
+disease_id,disease_label,disease_category
+D_DIABETES,Type 2 diabetes,metabolic
+D_HYPERTENSION,Hypertension,cardiovascular
+D_CKD,Chronic kidney disease,renal
+D_DYSLIPIDEMIA,Dyslipidemia,metabolic
+D_CVD,Cardiovascular disease,cardiovascular
+D_METABOLIC_SYNDROME,Metabolic syndrome,metabolic
+D_LIVER_DISEASE,Liver disease (NAFLD risk proxy),hepatic

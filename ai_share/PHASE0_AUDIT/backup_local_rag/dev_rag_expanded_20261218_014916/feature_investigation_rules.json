@@ -1,0 +1,644 @@
+{
+  "schema_version": 1,
+  "title": "OneHealthNet feature-aware investigation discussion rules",
+  "purpose": "Development-only academic prototype. Match assessment values to a small set of evidence-linked investigation topics; do not create test orders or clinical eligibility.",
+  "rules": [
+    {
+      "id": "HTN_CBC",
+      "disease_key": "hypertension",
+      "candidate_code": "LAB_CBC",
+      "display_name": "Complete blood count",
+      "kind": "laboratory_panel",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [
+        "wbc",
+        "hemoglobin",
+        "platelet"
+      ],
+      "field_labels": {
+        "wbc": "White blood cell count",
+        "hemoglobin": "Hemoglobin",
+        "platelet": "Platelet count"
+      },
+      "mode": "missing_inputs",
+      "priority": 1,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "HTN_ELECTROLYTES",
+      "disease_key": "hypertension",
+      "candidate_code": "LAB_SERUM_ELECTROLYTES",
+      "display_name": "Serum electrolytes (sodium, potassium and calcium)",
+      "kind": "laboratory_panel",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [
+        "sodium",
+        "potassium",
+        "calcium"
+      ],
+      "field_labels": {
+        "sodium": "Sodium",
+        "potassium": "Potassium",
+        "calcium": "Calcium"
+      },
+      "mode": "missing_inputs",
+      "priority": 2,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "HTN_URINALYSIS",
+      "disease_key": "hypertension",
+      "candidate_code": "LAB_URINALYSIS",
+      "display_name": "Urinalysis",
+      "kind": "laboratory_test",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [],
+      "mode": "not_in_assessment",
+      "priority": 3,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "HTN_UACR",
+      "disease_key": "hypertension",
+      "candidate_code": "LAB_UACR",
+      "display_name": "Urine albumin-to-creatinine ratio (UACR)",
+      "kind": "laboratory_test",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [
+        "urine_albumin_creatinine_ratio"
+      ],
+      "field_labels": {
+        "urine_albumin_creatinine_ratio": "Urine ACR"
+      },
+      "mode": "missing_inputs",
+      "priority": 4,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "HTN_ECG",
+      "disease_key": "hypertension",
+      "candidate_code": "PROC_ECG",
+      "display_name": "12-lead electrocardiogram (ECG)",
+      "kind": "procedure_or_instrumental_investigation",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [],
+      "mode": "not_in_assessment",
+      "priority": 5,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "HTN_EGFR",
+      "disease_key": "hypertension",
+      "candidate_code": "CALC_EGFR",
+      "display_name": "Estimated glomerular filtration rate (eGFR)",
+      "kind": "calculated_measure",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "systolic_bp",
+                "op": "gte",
+                "value": 140
+              },
+              {
+                "field": "diastolic_bp",
+                "op": "gte",
+                "value": 90
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "The saved history records hypertension or this assessment contains a blood-pressure reading at/above 140/90 mmHg. A single reading does not confirm hypertension; if elevated readings are confirmed, this investigation is included in the 2025 AHA/ACC routine evaluation set.",
+      "input_fields": [
+        "creatinine"
+      ],
+      "field_labels": {
+        "creatinine": "Serum creatinine"
+      },
+      "mode": "derived_from_inputs",
+      "priority": 6,
+      "guideline_title": "2025 AHA/ACC High Blood Pressure Guideline",
+      "guideline_url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356",
+      "explain_fields": [
+        "known_hypertension",
+        "systolic_bp",
+        "diastolic_bp"
+      ]
+    },
+    {
+      "id": "CKD_UACR",
+      "disease_key": "ckd",
+      "candidate_code": "LAB_UACR",
+      "display_name": "Urine albumin-to-creatinine ratio (UACR)",
+      "kind": "laboratory_test",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_ckd",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "field": "known_cvd",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "reason": "The assessment records hypertension or cardiovascular disease, which makes kidney-risk assessment relevant. KDIGO recommends assessing both urine albumin and GFR in people at risk for CKD.",
+      "input_fields": [
+        "urine_albumin_creatinine_ratio"
+      ],
+      "field_labels": {
+        "urine_albumin_creatinine_ratio": "Urine ACR"
+      },
+      "mode": "missing_inputs",
+      "priority": 1,
+      "guideline_title": "KDIGO 2024 CKD Guideline",
+      "guideline_url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "explain_fields": [
+        "known_hypertension",
+        "known_cvd",
+        "known_ckd"
+      ]
+    },
+    {
+      "id": "CKD_EGFR",
+      "disease_key": "ckd",
+      "candidate_code": "CALC_EGFR",
+      "display_name": "Estimated glomerular filtration rate (eGFR)",
+      "kind": "calculated_measure",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_ckd",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "field": "known_cvd",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "reason": "KDIGO recommends GFR assessment in people at risk for CKD. The serum creatinine value is already present and can be used to calculate eGFR.",
+      "input_fields": [
+        "creatinine"
+      ],
+      "field_labels": {
+        "creatinine": "Serum creatinine"
+      },
+      "mode": "derived_from_inputs",
+      "priority": 2,
+      "guideline_title": "KDIGO 2024 CKD Guideline",
+      "guideline_url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "explain_fields": [
+        "known_hypertension",
+        "known_cvd",
+        "known_ckd"
+      ]
+    },
+    {
+      "id": "DIABETES_OGTT",
+      "disease_key": "diabetes",
+      "candidate_code": "LAB_OGTT",
+      "display_name": "75-g oral glucose tolerance test (OGTT)",
+      "kind": "laboratory_test",
+      "trigger": {
+        "any": [
+          {
+            "field": "fasting_glucose",
+            "op": "between",
+            "value": [
+              100,
+              125
+            ]
+          },
+          {
+            "field": "hba1c",
+            "op": "between",
+            "value": [
+              5.7,
+              6.4
+            ]
+          }
+        ]
+      },
+      "reason": "The entered fasting glucose or HbA1c is in the ADA 2026 prediabetes range. OGTT is another accepted glucose-tolerance assessment and may be discussed if further clarification is needed; the existing results already provide screening information.",
+      "input_fields": [],
+      "mode": "optional_clarification",
+      "priority": 1,
+      "guideline_title": "ADA Standards of Care in Diabetes\u20142026",
+      "guideline_url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+      "explain_fields": [
+        "fasting_glucose",
+        "hba1c"
+      ]
+    },
+    {
+      "id": "DYSLIPIDEMIA_LPA",
+      "disease_key": "dyslipidemia",
+      "candidate_code": "LAB_LPA",
+      "display_name": "Lipoprotein(a) [Lp(a)]",
+      "kind": "laboratory_test",
+      "trigger": {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      "reason": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in adulthood. This assessment does not include an Lp(a) result or prior-test history.",
+      "input_fields": [
+        "lp_a"
+      ],
+      "field_labels": {
+        "lp_a": "Lp(a) result"
+      },
+      "mode": "one_time_test_history_unknown",
+      "priority": 1,
+      "guideline_title": "2026 ACC/AHA Dyslipidemia Guideline",
+      "guideline_url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016",
+      "explain_fields": [
+        "age"
+      ]
+    },
+    {
+      "id": "CVD_LPA",
+      "disease_key": "cvd",
+      "candidate_code": "LAB_LPA",
+      "display_name": "Lipoprotein(a) [Lp(a)]",
+      "kind": "laboratory_test",
+      "trigger": {
+        "field": "known_cvd",
+        "op": "eq",
+        "value": true
+      },
+      "reason": "The 2026 ACC/AHA dyslipidemia guideline recommends Lp(a) measurement at least once in adulthood; it is relevant to ASCVD risk assessment. No Lp(a) result is included in this assessment.",
+      "input_fields": [
+        "lp_a"
+      ],
+      "field_labels": {
+        "lp_a": "Lp(a) result"
+      },
+      "mode": "one_time_test_history_unknown",
+      "priority": 1,
+      "guideline_title": "2026 ACC/AHA Dyslipidemia Guideline",
+      "guideline_url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016",
+      "explain_fields": [
+        "known_cvd"
+      ]
+    },
+    {
+      "id": "METABOLIC_OGTT",
+      "disease_key": "metabolic_syndrome",
+      "candidate_code": "LAB_OGTT",
+      "display_name": "75-g oral glucose tolerance test (OGTT)",
+      "kind": "laboratory_test",
+      "trigger": {
+        "count_at_least": {
+          "minimum": 3,
+          "conditions": [
+            {
+              "field": "triglycerides",
+              "op": "gte",
+              "value": 150
+            },
+            {
+              "any": [
+                {
+                  "all": [
+                    {
+                      "field": "sex",
+                      "op": "eq",
+                      "value": 1
+                    },
+                    {
+                      "field": "hdl",
+                      "op": "lt",
+                      "value": 40
+                    }
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "field": "sex",
+                      "op": "eq",
+                      "value": 2
+                    },
+                    {
+                      "field": "hdl",
+                      "op": "lt",
+                      "value": 50
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "field": "systolic_bp",
+                  "op": "gte",
+                  "value": 130
+                },
+                {
+                  "field": "diastolic_bp",
+                  "op": "gte",
+                  "value": 85
+                }
+              ]
+            },
+            {
+              "field": "fasting_glucose",
+              "op": "gte",
+              "value": 100
+            },
+            {
+              "any": [
+                {
+                  "all": [
+                    {
+                      "field": "sex",
+                      "op": "eq",
+                      "value": 1
+                    },
+                    {
+                      "field": "waist_circumference",
+                      "op": "gt",
+                      "value": 101.6
+                    }
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "field": "sex",
+                      "op": "eq",
+                      "value": 2
+                    },
+                    {
+                      "field": "waist_circumference",
+                      "op": "gt",
+                      "value": 88.9
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "reason": "Three or more measured components meet the AHA metabolic-syndrome screening criteria. An OGTT is an additional accepted glycemic assessment, but is optional and should only be considered if further clarification is useful.",
+      "input_fields": [],
+      "mode": "optional_clarification",
+      "priority": 1,
+      "guideline_title": "American Heart Association: Metabolic Syndrome Criteria; ADA Standards 2026",
+      "guideline_url": "https://www.heart.org/en/health-topics/metabolic-syndrome/symptoms-and-diagnosis",
+      "secondary_guideline_title": "ADA Standards of Care in Diabetes\u20142026",
+      "secondary_guideline_url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926",
+      "explain_fields": [
+        "triglycerides",
+        "systolic_bp",
+        "diastolic_bp",
+        "fasting_glucose"
+      ]
+    },
+    {
+      "id": "LIVER_FIB4_INPUTS",
+      "disease_key": "liver_disease",
+      "candidate_code": "CALC_FIB4",
+      "display_name": "ALT, AST and platelet count (inputs for FIB-4)",
+      "kind": "laboratory_panel",
+      "trigger": {
+        "any": [
+          {
+            "field": "known_liver_disease",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "count_at_least": {
+              "minimum": 2,
+              "conditions": [
+                {
+                  "field": "bmi",
+                  "op": "gte",
+                  "value": 25
+                },
+                {
+                  "field": "triglycerides",
+                  "op": "gte",
+                  "value": 150
+                },
+                {
+                  "any": [
+                    {
+                      "field": "systolic_bp",
+                      "op": "gte",
+                      "value": 130
+                    },
+                    {
+                      "field": "diastolic_bp",
+                      "op": "gte",
+                      "value": 85
+                    }
+                  ]
+                },
+                {
+                  "field": "fasting_glucose",
+                  "op": "gte",
+                  "value": 100
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "The assessment contains multiple metabolic risk features. If a clinician suspects MASLD, FIB-4 is a first-step fibrosis risk assessment using age, AST, ALT and platelet count; these three laboratory inputs are missing here.",
+      "input_fields": [
+        "alt",
+        "ast",
+        "platelet"
+      ],
+      "field_labels": {
+        "alt": "ALT",
+        "ast": "AST",
+        "platelet": "Platelet count"
+      },
+      "mode": "missing_inputs",
+      "priority": 1,
+      "guideline_title": "AASLD: Noninvasive Assessment of Patients with MASLD",
+      "guideline_url": "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/spare-me-the-jab-noninvasive-assessment-patients-masld",
+      "explain_fields": [
+        "bmi",
+        "triglycerides",
+        "systolic_bp",
+        "diastolic_bp",
+        "fasting_glucose"
+      ]
+    }
+  ]
+}

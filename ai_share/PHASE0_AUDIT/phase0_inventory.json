@@ -1,0 +1,455 @@
+{
+  "database": {
+    "path": "C:\\Mir\\OneHealthNet\\OneHealthNet System\\backend\\onehealthnet_dev.db",
+    "exists": true,
+    "table_count": 39,
+    "row_counts": {
+      "alembic_version": 1,
+      "assessment_answers": 230,
+      "assessments": 7,
+      "audit_logs": 27,
+      "auth_sessions": 42,
+      "care_encounters": 0,
+      "clinician_reviews": 0,
+      "consent_records": 7,
+      "disease_definitions": 7,
+      "document_extraction_fields": 0,
+      "email_verification_tokens": 6,
+      "follow_ups": 0,
+      "guideline_excerpt_references": 6382,
+      "guideline_excerpts": 6172,
+      "guideline_source_rights": 3,
+      "guideline_sources": 11,
+      "measurement_definitions": 0,
+      "notifications": 0,
+      "organization_memberships": 0,
+      "organizations": 0,
+      "password_reset_tokens": 0,
+      "patient_allergies": 0,
+      "patient_care_team": 0,
+      "patient_diagnoses": 0,
+      "patient_documents": 0,
+      "patient_measurements": 100,
+      "patient_medications": 0,
+      "patient_profiles": 3,
+      "predictions": 49,
+      "recommendation_definitions": 5,
+      "recommendation_items": 0,
+      "recommendation_sets": 7,
+      "referrals": 0,
+      "roles": 5,
+      "symptom_definitions": 0,
+      "user_profiles": 4,
+      "user_roles": 4,
+      "user_settings": 4,
+      "users": 4
+    },
+    "alembic_version": [
+      "c8a1f4e72d90"
+    ],
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "users_total": 4,
+    "users_unverified": 1,
+    "excerpt_review_status": {
+      "pending_review": 6172
+    },
+    "measurement_verification": {
+      "unverified": 100
+    }
+  },
+  "model_files": {
+    "base": "C:\\Mir\\OneHealthNet\\OneHealthNet System\\backend\\artifacts\\onehealthnet",
+    "files": {
+      "deployment_manifest.json": {
+        "bytes": 394,
+        "sha256_16": "0e904442b6016aa0"
+      },
+      "leakage_map.json": {
+        "bytes": 1398,
+        "sha256_16": "863b4f24d9d84c40"
+      },
+      "models\\kg_feature_order.json": {
+        "bytes": 1098,
+        "sha256_16": "18c8aed5ef2d5c07"
+      },
+      "models\\onehealth_net_v3_leakfix.pt": {
+        "bytes": 1150099,
+        "sha256_16": "7dbb51509c26cad6"
+      },
+      "models\\onehealth_v3_seed123.pt": {
+        "bytes": 1149807,
+        "sha256_16": "d1b7e3590aca93e3"
+      },
+      "models\\onehealth_v3_seed456.pt": {
+        "bytes": 1149807,
+        "sha256_16": "bda226e82c2cc4a0"
+      },
+      "models\\onehealth_v3_seed789.pt": {
+        "bytes": 1149807,
+        "sha256_16": "1c591e771d0013b2"
+      },
+      "scalers\\feature_medians.json": {
+        "bytes": 2000,
+        "sha256_16": "b450ae4476437b11"
+      },
+      "scalers\\seed123_imputer.pkl": {
+        "bytes": 919,
+        "sha256_16": "27e64629dfa47627"
+      },
+      "scalers\\seed123_scaler.pkl": {
+        "bytes": 3079,
+        "sha256_16": "0389d4548549cd3e"
+      },
+      "scalers\\seed42_imputer.pkl": {
+        "bytes": 919,
+        "sha256_16": "78fc1c6b020f243e"
+      },
+      "scalers\\seed42_scaler.pkl": {
+        "bytes": 3079,
+        "sha256_16": "be03101c7d098a4c"
+      },
+      "scalers\\seed456_imputer.pkl": {
+        "bytes": 919,
+        "sha256_16": "0886f1830ed501dc"
+      },
+      "scalers\\seed456_scaler.pkl": {
+        "bytes": 3079,
+        "sha256_16": "e36d699295d20414"
+      },
+      "scalers\\seed789_imputer.pkl": {
+        "bytes": 919,
+        "sha256_16": "a38f96867a2dc3ba"
+      },
+      "scalers\\seed789_scaler.pkl": {
+        "bytes": 3079,
+        "sha256_16": "762dbe98b5e81f40"
+      }
+    },
+    "deployment_manifest": {
+      "deployment": "OneHealth-Net v3 multi-seed mean ensemble",
+      "seeds": [
+        42,
+        123,
+        456,
+        789
+      ],
+      "feature_count": 104,
+      "model_files": {
+        "42": "onehealth_net_v3_leakfix.pt",
+        "123": "onehealth_v3_seed123.pt",
+        "456": "onehealth_v3_seed456.pt",
+        "789": "onehealth_v3_seed789.pt"
+      },
+      "source_project": "OneHealth-ML - Copy",
+      "ui_source": "onehealth-ml(1)"
+    }
+  },
+  "model_tables_not_referenced_by_app_code": {
+    "model_class_count": 38,
+    "unused": [
+      {
+        "class": "Organization",
+        "table": "organizations",
+        "used_in": []
+      },
+      {
+        "class": "OrganizationMembership",
+        "table": "organization_memberships",
+        "used_in": []
+      },
+      {
+        "class": "PatientCareTeam",
+        "table": "patient_care_team",
+        "used_in": []
+      },
+      {
+        "class": "PatientDocument",
+        "table": "patient_documents",
+        "used_in": []
+      },
+      {
+        "class": "DocumentExtractionField",
+        "table": "document_extraction_fields",
+        "used_in": []
+      },
+      {
+        "class": "ClinicianReview",
+        "table": "clinician_reviews",
+        "used_in": []
+      },
+      {
+        "class": "MeasurementDefinition",
+        "table": "measurement_definitions",
+        "used_in": []
+      },
+      {
+        "class": "SymptomDefinition",
+        "table": "symptom_definitions",
+        "used_in": []
+      },
+      {
+        "class": "PatientDiagnosis",
+        "table": "patient_diagnoses",
+        "used_in": []
+      },
+      {
+        "class": "PatientMedication",
+        "table": "patient_medications",
+        "used_in": []
+      },
+      {
+        "class": "PatientAllergy",
+        "table": "patient_allergies",
+        "used_in": []
+      },
+      {
+        "class": "CareEncounter",
+        "table": "care_encounters",
+        "used_in": []
+      },
+      {
+        "class": "Referral",
+        "table": "referrals",
+        "used_in": []
+      },
+      {
+        "class": "FollowUp",
+        "table": "follow_ups",
+        "used_in": []
+      },
+      {
+        "class": "Notification",
+        "table": "notifications",
+        "used_in": []
+      }
+    ],
+    "unused_count": 15
+  },
+  "rag_folders": [
+    {
+      "folder": "C:\\Mir\\OneHealthNet-Local\\CIDE_AASLD_Diagnostic_Bundle",
+      "index_metadata_scalars": {
+        "schema_version": 1,
+        "development_only": true,
+        "patient_visible": false,
+        "document_count": 27474,
+        "rule_count": 5,
+        "embedding_enabled": true,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_dimension": 384,
+        "embedding_error_or_note": null,
+        "rights_and_review_policy": "Isolated local development research index. New PDF passages are candidates only; source review, rights review, clinical excerpt review and rule approval remain pending. No database writes, production API access or patient-visible output.",
+        "corpus_sha256": "5523c1b7ed0e1790c1135d50a0caa0d23fb6fb476e2d0354d4909430052a5956",
+        "research_candidate_index": true,
+        "base_index_document_count": 9658,
+        "pdf_candidate_document_count": 17816,
+        "pdf_candidate_manifest_count": 60,
+        "pdf_candidate_source_status": "pending_review_and_pending_verification"
+      },
+      "index_metadata_counts": {
+        "document_counts_by_origin": {
+          "local_pdf": 3486,
+          "local_database_staging": 6172,
+          "local_pdf_candidate": 17816
+        },
+        "document_counts_by_review_status": {
+          "pending_review": 27474
+        },
+        "rule_counts_by_status": {
+          "draft": 5
+        },
+        "database_summary": {
+          "database_read": true,
+          "source_count": 11,
+          "excerpt_count": 6172,
+          "rule_count": 5,
+          "rights_records": 3,
+          "database_tables_written": false
+        },
+        "manifest_summary": {
+          "manifest_files_seen": 7,
+          "manifest_files_used": 7,
+          "manifest_excerpts_loaded": 3298,
+          "manifest_files_skipped": 0
+        }
+      }
+    },
+    {
+      "folder": "C:\\Mir\\OneHealthNet-Local\\dev_rag",
+      "index_metadata_scalars": {
+        "schema_version": 1,
+        "development_only": true,
+        "patient_visible": false,
+        "document_count": 9658,
+        "rule_count": 5,
+        "embedding_enabled": true,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_dimension": 384,
+        "embedding_error_or_note": null,
+        "rights_and_review_policy": "This isolated development index intentionally includes pending content for internal evaluation. It does not alter source rights, clinical review, excerpt review or rule approval. It is not connected to patient-facing APIs.",
+        "corpus_sha256": "adafb992c48e13b47a409a9218d8a647ca7638459e1aad2a3c91981501522a28"
+      },
+      "index_metadata_counts": {
+        "document_counts_by_origin": {
+          "local_pdf": 3486,
+          "local_database_staging": 6172
+        },
+        "document_counts_by_review_status": {
+          "pending_review": 9658
+        },
+        "rule_counts_by_status": {
+          "draft": 5
+        },
+        "database_summary": {
+          "database_read": true,
+          "source_count": 11,
+          "excerpt_count": 6172,
+          "rule_count": 5,
+          "rights_records": 3,
+          "database_tables_written": false
+        },
+        "manifest_summary": {
+          "manifest_files_seen": 7,
+          "manifest_files_used": 7,
+          "manifest_excerpts_loaded": 3298,
+          "manifest_files_skipped": 0
+        }
+      },
+      "corpus.jsonl_lines": 9658,
+      "rules_count": 5,
+      "evaluation_scalars": {
+        "report_type": "synthetic_development_rag_evaluation",
+        "synthetic_only": true,
+        "development_only": true,
+        "patient_visible": false,
+        "not_a_test_order": true,
+        "index_document_count": 9658,
+        "rule_count": 5,
+        "scenario_count": 2,
+        "cases_with_expected_outputs": 0,
+        "expected_output_pass_count": 0,
+        "expected_output_fail_count": 0
+      },
+      "embeddings_shape": [
+        9658,
+        384
+      ]
+    },
+    {
+      "folder": "C:\\Mir\\OneHealthNet-Local\\dev_rag_expanded_20261218_014916",
+      "index_metadata_scalars": {
+        "schema_version": 1,
+        "development_only": true,
+        "patient_visible": false,
+        "document_count": 27474,
+        "rule_count": 5,
+        "embedding_enabled": true,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_dimension": 384,
+        "embedding_error_or_note": null,
+        "rights_and_review_policy": "Isolated local development research index. New PDF passages are candidates only; source review, rights review, clinical excerpt review and rule approval remain pending. No database writes, production API access or patient-visible output.",
+        "corpus_sha256": "5523c1b7ed0e1790c1135d50a0caa0d23fb6fb476e2d0354d4909430052a5956",
+        "research_candidate_index": true,
+        "base_index_document_count": 9658,
+        "pdf_candidate_document_count": 17816,
+        "pdf_candidate_manifest_count": 60,
+        "pdf_candidate_source_status": "pending_review_and_pending_verification"
+      },
+      "index_metadata_counts": {
+        "document_counts_by_origin": {
+          "local_pdf": 3486,
+          "local_database_staging": 6172,
+          "local_pdf_candidate": 17816
+        },
+        "document_counts_by_review_status": {
+          "pending_review": 27474
+        },
+        "rule_counts_by_status": {
+          "draft": 5
+        },
+        "database_summary": {
+          "database_read": true,
+          "source_count": 11,
+          "excerpt_count": 6172,
+          "rule_count": 5,
+          "rights_records": 3,
+          "database_tables_written": false
+        },
+        "manifest_summary": {
+          "manifest_files_seen": 7,
+          "manifest_files_used": 7,
+          "manifest_excerpts_loaded": 3298,
+          "manifest_files_skipped": 0
+        }
+      },
+      "corpus.jsonl_lines": 27474,
+      "rules_count": 5,
+      "embeddings_shape": [
+        27474,
+        384
+      ]
+    },
+    {
+      "folder": "C:\\Mir\\OneHealthNet\\OneHealthNet System\\backend\\clinical_knowledge\\dev_rag",
+      "index_metadata_scalars": {
+        "schema_version": 1,
+        "development_only": true,
+        "patient_visible": false,
+        "document_count": 9658,
+        "rule_count": 5,
+        "embedding_enabled": true,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_dimension": 384,
+        "embedding_error_or_note": null,
+        "rights_and_review_policy": "This isolated development index intentionally includes pending content for internal evaluation. It does not alter source rights, clinical review, excerpt review or rule approval. It is not connected to patient-facing APIs.",
+        "corpus_sha256": "adafb992c48e13b47a409a9218d8a647ca7638459e1aad2a3c91981501522a28"
+      },
+      "index_metadata_counts": {
+        "document_counts_by_origin": {
+          "local_pdf": 3486,
+          "local_database_staging": 6172
+        },
+        "document_counts_by_review_status": {
+          "pending_review": 9658
+        },
+        "rule_counts_by_status": {
+          "draft": 5
+        },
+        "database_summary": {
+          "database_read": true,
+          "source_count": 11,
+          "excerpt_count": 6172,
+          "rule_count": 5,
+          "rights_records": 3,
+          "database_tables_written": false
+        },
+        "manifest_summary": {
+          "manifest_files_seen": 7,
+          "manifest_files_used": 7,
+          "manifest_excerpts_loaded": 3298,
+          "manifest_files_skipped": 0
+        }
+      },
+      "corpus.jsonl_lines": 9658,
+      "rules_count": 5,
+      "evaluation_scalars": {
+        "report_type": "synthetic_development_rag_evaluation",
+        "synthetic_only": true,
+        "development_only": true,
+        "patient_visible": false,
+        "not_a_test_order": true,
+        "index_document_count": 9658,
+        "rule_count": 5,
+        "scenario_count": 2,
+        "cases_with_expected_outputs": 0,
+        "expected_output_pass_count": 0,
+        "expected_output_fail_count": 0
+      },
+      "embeddings_shape": [
+        9658,
+        384
+      ]
+    }
+  ]
+}

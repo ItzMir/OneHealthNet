@@ -1,0 +1,47 @@
+{
+  "model": "OneHealthNet v3 transferred to a 5-feature Bangladesh input model",
+  "seed_checkpoints": {
+    "42": "onehealth_net_v3_leakfix.pt",
+    "123": "onehealth_v3_seed123.pt",
+    "456": "onehealth_v3_seed456.pt",
+    "789": "onehealth_v3_seed789.pt"
+  },
+  "features_in_exact_deployed_order": [
+    "BMXBMI",
+    "BMXHT",
+    "BMXWT",
+    "RIAGENDR",
+    "RIDAGEYR"
+  ],
+  "feature_indices_in_original_104_order": [
+    7,
+    9,
+    12,
+    91,
+    92
+  ],
+  "target_outputs_adapted": [
+    "diabetes",
+    "hypertension"
+  ],
+  "training_sources": [
+    "NHANES 2013-2018 adult subset",
+    "BDHS 2022 adult selected BP/glucose subsample"
+  ],
+  "source_mix": "50% NHANES / 50% BDHS by weighted sampling",
+  "BDHS_split": "Grouped by sampling stratum + PSU; 20% test and 16% validation, both held out by group",
+  "nhanes_diabetes_common_target": "Fasting glucose >=126 mg/dL OR DIQ010=1; pregnancy excluded; HbA1c excluded to match BDHS measurements",
+  "bdhs_diabetes_common_target": "Fasting-confirmed glucose >=7 mmol/L OR prior high-glucose/diabetes diagnosis",
+  "nhanes_hypertension_target": "Existing label_hypertension from project master dataset",
+  "bdhs_hypertension_common_target": "Average available second/third BP (fallback first) >=130/80 OR prior hypertension diagnosis",
+  "preprocessing": "Selected columns of original seed-specific 104-feature NHANES median imputers and StandardScalers; no newly fitted BDHS scaler",
+  "fine_tuning": "Disease queries + diabetes/hypertension heads; shared encoder/tokenizer frozen unless --unfreeze-shared is supplied",
+  "limitations": [
+    "Only five directly comparable predictor features are presently used: age, sex, weight, height, BMI.",
+    "This is a five-input transfer experiment, not a complete 104-input deployment model.",
+    "Only diabetes and hypertension outputs are adapted and evaluated. The remaining five disease outputs are not validated for this reduced input.",
+    "A small set of inputs may not support clinically useful discrimination; compare baseline and fine-tuned results and do not assume improvement.",
+    "No survey weights are applied to predictive fitting. Household hv005 is not treated as a verified biomarker-subsample weight.",
+    "Do not use these outputs for clinical decisions or commercial deployment without provider permissions and independent Bangladesh clinical validation."
+  ]
+}

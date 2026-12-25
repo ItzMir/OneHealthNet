@@ -1,0 +1,2 @@
+﻿shap 0.54.1 has requirement numpy>=2, but you have numpy 1.26.4.
+

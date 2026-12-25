@@ -1,0 +1,17 @@
+{
+  "synthetic_only": true,
+  "case_id": "synthetic-hypertension-cvd-kidney-screen-overlap",
+  "evaluation_date": "2026-12-18",
+  "patient_context": {
+    "age": 58,
+    "bmi": 27.3,
+    "known_diabetes": false,
+    "known_hypertension": true,
+    "known_cvd": true,
+    "symptom_chest_pain": false,
+    "symptom_shortness_of_breath": false,
+    "symptom_leg_swelling": false
+  },
+  "verified_measurements_complete": true,
+  "verified_measurements": {}
+}

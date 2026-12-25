@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "description": "Example synthetic cases. Adjust patient_context to the explicit conditions in the current draft rules; do not add personal identifiers or real patient data.",
+  "cases": [
+    {
+      "case_id": "synthetic-diabetes-adult-no-verified-hba1c",
+      "description": "Adult synthetic profile with no verified HbA1c record.",
+      "disease_key": "diabetes",
+      "risk_level": "High",
+      "patient_context": {
+        "age": 45,
+        "has_verified_hba1c": false
+      }
+    },
+    {
+      "case_id": "synthetic-diabetes-insufficient-context",
+      "description": "Synthetic profile with insufficient clinical context; rules should abstain unless their explicit conditions can be satisfied.",
+      "disease_key": "diabetes",
+      "risk_level": "Moderate",
+      "patient_context": {}
+    }
+  ]
+}

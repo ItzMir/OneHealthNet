@@ -1,0 +1,10 @@
+﻿APP_ENV=development
+LLM_ENABLED=true
+LLM_PROVIDER=ollama
+LLM_BASE_URL=http://127.0.0.1:11434
+LLM_MODEL=qwen3.5:9b
+LLM_TIMEOUT_SECONDS=180
+LLM_NUM_PREDICT=768
+LLM_THINK=false
+RAG_ENABLE_EMBEDDINGS=<not set; application default may apply>
+EXPLAINABILITY_METHOD=<not set; application default may apply>

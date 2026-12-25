@@ -1,0 +1,30 @@
+{
+  "patch_name": "CIDE PDF Layout and Context Patch",
+  "version": "1.0.0",
+  "created_date": "2026-12-18",
+  "scope": [
+    "CIDE_Actual_Builder_Source/prepare_clinical_pdf_manifests_v2.py",
+    "CIDE_Actual_Builder_Source/dev_rag_pdf_candidates.py",
+    "CIDE_PDF_Builder_Source/dev_rag_discovery_builder.py"
+  ],
+  "added_files": [
+    "CIDE_Actual_Builder_Source/cide_pdf_layout.py",
+    "CIDE_Actual_Builder_Source/test_cide_pdf_layout.py"
+  ],
+  "safety": {
+    "database_writes": false,
+    "clinical_rule_activation": false,
+    "active_rule_modifications": false,
+    "model_or_preprocessing_modifications": false,
+    "existing_index_overwritten": false,
+    "source_passages_deleted": false,
+    "patient_visible": false
+  },
+  "tests": {
+    "unit_tests": 7,
+    "unit_test_result": "passed",
+    "installer_fixture_test": "passed",
+    "python_compile": "passed",
+    "powershell_execution_on_windows": "not_run_in_build_environment"
+  }
+}

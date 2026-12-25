@@ -1,0 +1,348 @@
+[
+  {
+    "rule_id": "9308535e-3061-4286-b8ea-6a77da93d206",
+    "code": "OHN_DM_SCREENING_DGHS_2024",
+    "category": "lab_test_discussion",
+    "title_en": "Discuss diabetes screening tests with a clinician",
+    "title_bn": "ডায়াবেটিস পরীক্ষার বিষয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+    "explanation_en": "The Bangladesh National Guideline on Diabetes Mellitus describes fasting plasma glucose (FPG), a 2-sample oral glucose tolerance test (OGTT), HbA1c and random plasma glucose (RPG) with symptoms as methods for documenting glucose intolerance. It describes screening asymptomatic adults from age 30 and adults under 30 with BMI ≥23 kg/m². It also states that immediate testing is required in symptomatic cases. This draft only checks whether the application has a clinician-verified FPG or HbA1c; OGTT and RPG are not currently represented as verified result fields.",
+    "explanation_bn": "বাংলাদেশের National Guideline on Diabetes Mellitus-এ FPG, 2-sample OGTT, HbA1c এবং উপসর্গ থাকলে RPG-কে গ্লুকোজ অসহিষ্ণুতা নির্ণয়ের পরীক্ষার পদ্ধতি হিসেবে উল্লেখ করা হয়েছে। উপসর্গহীন প্রাপ্তবয়স্কদের ৩০ বছর থেকে এবং ৩০ বছরের কম বয়সীদের BMI ≥২৩ kg/m² হলে স্ক্রিনিং বিবেচনার কথা বলা হয়েছে। এই খসড়া শুধু যাচাইকৃত FPG বা HbA1c ফল আছে কি না তা পরীক্ষা করে; OGTT ও RPG-এর যাচাইকৃত ফল বর্তমানে অ্যাপে ট্র্যাক করা হয় না।",
+    "safety_notes": "DRAFT ONLY. Screening eligibility is not a diagnosis and this is not a test order. Do not use the model risk score or attribution as a stand-alone clinical indication. The age/BMI pathway is limited to what the selected DGHS excerpt explicitly supports: asymptomatic adults ≥30 and adults <30 with BMI ≥23; the source excerpt says younger adults with lower BMI and additional risk factors may be screened, but the specific adult risk-factor list has not been confirmed in this extracted passage and is deliberately not encoded. The three symptom flags are an operational subset and require clinician confirmation. Pregnancy/GDM and child pathways are not encoded. The undated PHC poster states an adult age criterion ≥40, which differs from the 2024 DGHS guideline; resolve this policy discrepancy before approval. Only verified FPG/HbA1c records suppress this discussion prompt; OGTT/RPG are not represented.",
+    "approval_status": "draft",
+    "content_version": "stage3-draft-1",
+    "guideline_source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+    "source_code": "PDF-51B4F1E11211",
+    "source_title": "National Guideline on Diabetes Mellitus",
+    "evidence_excerpt_ids": [
+      "c9993080-f7fa-4a19-ae6c-53af93bfa363",
+      "10d3fc43-deb8-46c5-9036-414f589daa19",
+      "9185fc4c-18fa-45d5-abfd-6d5283b9222c"
+    ],
+    "rule_conditions": {
+      "disease_keys": [
+        "diabetes"
+      ],
+      "patient_conditions": {
+        "all": [
+          {
+            "field": "age",
+            "op": "gte",
+            "value": 18
+          },
+          {
+            "any": [
+              {
+                "field": "known_diabetes",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "known_diabetes",
+                "op": "missing"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "field": "symptom_polyuria",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "field": "symptom_polydipsia",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "field": "symptom_unintentional_weight_loss",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 30
+              },
+              {
+                "all": [
+                  {
+                    "field": "age",
+                    "op": "lt",
+                    "value": 30
+                  },
+                  {
+                    "field": "bmi",
+                    "op": "gte",
+                    "value": 23
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "field": "has_verified_fasting_glucose",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_hba1c",
+                "op": "eq",
+                "value": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "rule_id": "88dabbce-dc8a-4a59-8bdb-a125c72f959f",
+    "code": "OHN_DM_KIDNEY_SCREEN_DGHS_2024",
+    "category": "lab_test_discussion",
+    "title_en": "Discuss kidney complication screening with a clinician",
+    "title_bn": "কিডনি-সংক্রান্ত জটিলতা পরীক্ষার বিষয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+    "explanation_en": "The Bangladesh National Guideline on Diabetes Mellitus says serum creatinine, estimated GFR and urine albumin excretion should be used in screening for diabetic nephropathy. It identifies the spot urine albumin-to-creatinine ratio (ACR) as the preferred method for evaluating albuminuria. The clinician should decide which tests are due and how to interpret or confirm results.",
+    "explanation_bn": "বাংলাদেশের National Guideline on Diabetes Mellitus-এ ডায়াবেটিসজনিত কিডনি জটিলতা পর্যবেক্ষণে serum creatinine, eGFR এবং urine albumin excretion ব্যবহারের কথা বলা হয়েছে। Albuminuria মূল্যায়নে spot urine ACR-কে পছন্দের পদ্ধতি হিসেবে উল্লেখ করা হয়েছে।",
+    "safety_notes": "DRAFT ONLY. Requires an explicitly recorded known/diagnosed diabetes history; a predicted diabetes risk is not equivalent to a diagnosis. Only clinician-verified measurements satisfy the existing-test check. Patient-entered or unverified laboratory values must not suppress the discussion prompt. The rule detects whether verified creatinine and urine ACR/UACR are present; it does not impose a repeat interval because the cited DGHS excerpt says periodically but does not state an interval in the selected passage. This is not a diagnosis or test order. A clinician must confirm local timing, test availability and whether eGFR should be calculated from creatinine before approval.",
+    "approval_status": "draft",
+    "content_version": "stage3-draft-1",
+    "guideline_source_id": "f801ec31-3d44-45d6-8739-abd9d9bcedfe",
+    "source_code": "PDF-51B4F1E11211",
+    "source_title": "National Guideline on Diabetes Mellitus",
+    "evidence_excerpt_ids": [
+      "24b15efd-e37c-4b24-80a8-43caa07e315c",
+      "588e77b9-2d20-469f-828b-b8f6ff380d5e",
+      "58649398-d78e-4043-9fd5-9432b9a4cfc3"
+    ],
+    "rule_conditions": {
+      "disease_keys": [
+        "diabetes"
+      ],
+      "patient_conditions": {
+        "all": [
+          {
+            "field": "known_diabetes",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "has_verified_creatinine",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_urine_albumin_creatinine_ratio",
+                "op": "eq",
+                "value": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "rule_id": "c94c10b9-0892-4aa0-b3d0-065269727e98",
+    "code": "OHN_CKD_SCREEN_HTN_CVD_KDIGO_2024",
+    "category": "lab_test_discussion",
+    "title_en": "Discuss kidney screening tests with a clinician",
+    "title_bn": "কিডনি স্ক্রিনিং পরীক্ষার বিষয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+    "explanation_en": "KDIGO 2024 states that people at risk for CKD should be tested using both urine albumin measurement and assessment of GFR. It also states that an incidental elevated urine ACR, haematuria or low eGFR should be followed by repeat testing to confirm CKD. The guideline identifies hypertension, diabetes and cardiovascular disease among high-risk groups. This draft rule applies to people with explicitly recorded hypertension or CVD who are explicitly recorded as not having diabetes, avoiding duplicate display with the separate diabetes kidney-screen rule.",
+    "explanation_bn": "KDIGO 2024 অনুযায়ী CKD-এর ঝুঁকিতে থাকা ব্যক্তিদের urine albumin measurement এবং GFR assessment—দুই ধরনের পরীক্ষা বিবেচনা করা উচিত। অস্বাভাবিক ACR, haematuria বা কম eGFR পাওয়া গেলে CKD নিশ্চিত করতে পুনরায় পরীক্ষা করার কথা বলা হয়েছে।",
+    "safety_notes": "DRAFT ONLY. Requires explicit structured history. An absent/unknown diabetes history does not count as a negative diagnosis, so this rule fails closed unless diabetes is explicitly recorded as false. Only clinician-verified creatinine and urine ACR/UACR count as prior results. The rule discusses missing GFR/albuminuria assessment; it does not diagnose CKD. Repeat testing and CKD chronicity must be clinically confirmed. Bangladesh clinicians must validate implementation against local resources and current national guidance before approval.",
+    "approval_status": "draft",
+    "content_version": "stage3-draft-1",
+    "guideline_source_id": "4b361369-4425-413c-836a-4d4280e2a535",
+    "source_code": "PDF-B18DB280F7DC",
+    "source_title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "evidence_excerpt_ids": [
+      "8e6bbc27-1f5c-4f37-ab0b-937b874dc8ab",
+      "98d02a2e-afdb-4dff-bbeb-7196964990df"
+    ],
+    "rule_conditions": {
+      "disease_keys": [
+        "ckd"
+      ],
+      "patient_conditions": {
+        "all": [
+          {
+            "field": "known_diabetes",
+            "op": "eq",
+            "value": false
+          },
+          {
+            "any": [
+              {
+                "field": "known_hypertension",
+                "op": "eq",
+                "value": true
+              },
+              {
+                "field": "known_cvd",
+                "op": "eq",
+                "value": true
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "field": "has_verified_creatinine",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_urine_albumin_creatinine_ratio",
+                "op": "eq",
+                "value": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "rule_id": "9247c2d5-4c65-48ff-806b-934ca0f536fb",
+    "code": "OHN_HTN_BASELINE_INVESTIGATIONS_NATIONAL_2023",
+    "category": "lab_test_discussion",
+    "title_en": "Discuss baseline hypertension investigations with a clinician",
+    "title_bn": "উচ্চ রক্তচাপের প্রাথমিক পরীক্ষাগুলো নিয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+    "explanation_en": "The Bangladesh National Guideline on Hypertension (Second Edition, 2023) describes a limited baseline investigation set for people with hypertension, including blood sodium, potassium, serum creatinine and eGFR; fasting glucose and lipid profile if available; urine dipstick analysis; and a 12-lead ECG. It separately describes urine albumin-to-creatinine ratio and creatinine/eGFR for assessing possible renal target-organ damage. The clinician should select tests according to the patient's presentation, availability and current care pathway.",
+    "explanation_bn": "বাংলাদেশের National Guideline on Hypertension (দ্বিতীয় সংস্করণ, ২০২৩)-এ উচ্চ রক্তচাপের রোগীদের জন্য sodium, potassium, serum creatinine/eGFR, সুবিধা থাকলে fasting glucose ও lipid profile, urine dipstick এবং 12-lead ECG-এর কথা বলা হয়েছে।",
+    "safety_notes": "DRAFT ONLY. Requires an explicitly recorded diagnosis/history of hypertension; a single elevated blood-pressure reading or a hypertension model score is not sufficient. The source says treatment should not be delayed in low-resource settings solely because tests are unavailable; this recommendation must never delay urgent clinical care. The rule only checks the represented fields (sodium, potassium, creatinine, fasting glucose and total cholesterol). The source also lists urine dipstick and 12-lead ECG, but the current app does not track verified completion of these items. A clinician must approve the final wording and any test bundle before activation.",
+    "approval_status": "draft",
+    "content_version": "stage3-draft-1",
+    "guideline_source_id": "d727d41a-8dc4-4f07-94e3-84d262d13e75",
+    "source_code": "PDF-4AD1E429AF05",
+    "source_title": "National Guideline on Hypertension, Bangladesh",
+    "evidence_excerpt_ids": [
+      "8aba3886-376e-4515-b1bd-e7e9e419ff0f",
+      "40dfb1ad-ae63-4a07-8e2b-f51d6b84058c"
+    ],
+    "rule_conditions": {
+      "disease_keys": [
+        "hypertension"
+      ],
+      "patient_conditions": {
+        "all": [
+          {
+            "field": "known_hypertension",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "has_verified_sodium",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_potassium",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_creatinine",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_fasting_glucose",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_total_cholesterol",
+                "op": "eq",
+                "value": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "rule_id": "652c75d0-5de4-4fe6-b458-e15838b8af25",
+    "code": "OHN_DM_ANNUAL_LIPID_PROTOCOL_DRAFT",
+    "category": "lab_test_discussion",
+    "title_en": "Discuss lipid monitoring with a clinician",
+    "title_bn": "রক্তের চর্বি পরীক্ষার বিষয়ে চিকিৎসকের সঙ্গে আলোচনা করুন",
+    "explanation_en": "The Bangladesh primary-care type 2 diabetes protocol says a fasting lipid panel should be measured at baseline and then repeated annually as part of chronic-complication screening. This draft checks clinician-verified total cholesterol, HDL, triglycerides and LDL fields for presence or dates at least 365 days old. The source says fasting lipid panel; the current application cannot prove fasting status from these fields.",
+    "explanation_bn": "বাংলাদেশের প্রাথমিক স্বাস্থ্যসেবা পর্যায়ের টাইপ ২ ডায়াবেটিস প্রোটোকলে baseline-এ fasting lipid panel এবং এরপর বছরে একবার পুনরায় করার কথা বলা হয়েছে।",
+    "safety_notes": "DRAFT ONLY. This is a source-specific annual-monitoring statement from an undated primary-care poster, not a universal interval. Reconcile with the full 2024 DGHS diabetes guideline and current local policy before approval. The application checks the four represented lipid fields and cannot prove that the sample was fasting or that the complete laboratory panel was performed under the appropriate conditions. Measurements without a date do not establish an annual interval. Not a test order; clinician review required.",
+    "approval_status": "draft",
+    "content_version": "stage3-draft-1",
+    "guideline_source_id": "35c8331e-7611-436e-850b-e50beba377af",
+    "source_code": "PDF-A9A229035FC2",
+    "source_title": "Bangladesh Type 2 Diabetes Management Protocol at Primary Health Care Level",
+    "evidence_excerpt_ids": [
+      "5f239496-5ab6-4fd5-ab12-ffa981fc48d6"
+    ],
+    "rule_conditions": {
+      "disease_keys": [
+        "diabetes"
+      ],
+      "patient_conditions": {
+        "all": [
+          {
+            "field": "known_diabetes",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "field": "has_verified_total_cholesterol",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_hdl",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_triglycerides",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "has_verified_ldl",
+                "op": "eq",
+                "value": false
+              },
+              {
+                "field": "days_since_latest_verified_total_cholesterol",
+                "op": "gte",
+                "value": 365
+              },
+              {
+                "field": "days_since_latest_verified_hdl",
+                "op": "gte",
+                "value": 365
+              },
+              {
+                "field": "days_since_latest_verified_triglycerides",
+                "op": "gte",
+                "value": 365
+              },
+              {
+                "field": "days_since_latest_verified_ldl",
+                "op": "gte",
+                "value": 365
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

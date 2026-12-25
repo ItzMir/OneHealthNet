@@ -1,0 +1,65 @@
+{
+  "label_diabetes": [
+    "LBXGH",
+    "LBXGLU",
+    "HOMA_IR",
+    "DIQ010"
+  ],
+  "label_hypertension": [
+    "BPXSY1",
+    "BPXSY2",
+    "BPXSY3",
+    "BPXSY4",
+    "BPXDI1",
+    "BPXDI2",
+    "BPXDI3",
+    "BPXDI4",
+    "BPXPLS",
+    "BPXPULS",
+    "mean_sbp",
+    "mean_dbp",
+    "BPQ020"
+  ],
+  "label_ckd": [
+    "LBXSCR",
+    "eGFR",
+    "KIQ022",
+    "KIQ025",
+    "URDACT"
+  ],
+  "label_dyslipidemia": [
+    "LBXTC",
+    "LBDHDD",
+    "LBXTR"
+  ],
+  "label_cvd": [
+    "MCQ160B",
+    "MCQ160C",
+    "MCQ160D",
+    "MCQ160E",
+    "MCQ160F"
+  ],
+  "label_metabolic_syndrome": [
+    "BMXWAIST",
+    "LBXTR",
+    "LBDHDD",
+    "BPXSY1",
+    "BPXSY2",
+    "BPXSY3",
+    "BPXSY4",
+    "BPXDI1",
+    "BPXDI2",
+    "BPXDI3",
+    "BPXDI4",
+    "mean_sbp",
+    "mean_dbp",
+    "LBXGLU",
+    "WHR"
+  ],
+  "label_liver_disease": [
+    "LBXSATSI",
+    "LBXSASSI",
+    "LBXSGTSI",
+    "BMXBMI"
+  ]
+}

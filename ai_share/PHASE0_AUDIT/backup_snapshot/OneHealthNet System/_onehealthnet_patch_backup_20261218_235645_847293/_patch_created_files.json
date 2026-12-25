@@ -1,0 +1,22 @@
+[
+  {
+    "path": "backend\\tests\\test_preparation_guide.py",
+    "sha256": "12ae433aae214e028f48b18dd1e905091acb367f6faeb664079dcd9e71d35af3"
+  },
+  {
+    "path": "backend\\tests\\test_document_extraction_enhanced.py",
+    "sha256": "8461f0f71deb9fa1649a76e6ab1a92ec09899a8d16b193fd95e705407f4499e4"
+  },
+  {
+    "path": "frontend\\scripts\\generate-sitemap.mjs",
+    "sha256": "7602acc159bfaaf5fcb89d55642d377da19452fed3d44e95ad4a120f2793496f"
+  },
+  {
+    "path": "frontend\\public\\robots.txt",
+    "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+  },
+  {
+    "path": "backend\\app\\services\\preparation_guide.py",
+    "sha256": "a42c827fd021b5f5427916406c0f227f1d1a0f981192a07ead4a8734ca9bb31b"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "synthetic_only": true,
+  "development_only": true,
+  "description": "Synthetic software checks for the existing draft diabetes screening rule. These cases validate rule execution and evidence-link integrity, not clinical accuracy.",
+  "cases": [
+    {
+      "case_id": "synthetic-diabetes-adult-no-verified-glucose-tests",
+      "description": "Synthetic adult with no known diabetes diagnosis and no verified fasting glucose or HbA1c record.",
+      "disease_key": "diabetes",
+      "patient_context": {
+        "age": 45,
+        "known_diabetes": false,
+        "has_verified_fasting_glucose": false,
+        "has_verified_hba1c": false
+      },
+      "expected": {
+        "expected_rule_codes": [
+          "OHN_DM_SCREENING_DGHS_2024"
+        ],
+        "forbidden_rule_codes": [
+          "OHN_DM_KIDNEY_SCREEN_DGHS_2024",
+          "OHN_DM_ANNUAL_LIPID_PROTOCOL_DRAFT"
+        ],
+        "expect_abstain": false,
+        "minimum_evidence_items_by_rule": {
+          "OHN_DM_SCREENING_DGHS_2024": 1
+        }
+      }
+    },
+    {
+      "case_id": "synthetic-diabetes-insufficient-context",
+      "description": "Synthetic case with no age, symptoms, diagnosis history or verified-test status. The rules should fail closed.",
+      "disease_key": "diabetes",
+      "patient_context": {},
+      "expected": {
+        "expected_rule_codes": [],
+        "forbidden_rule_codes": [
+          "OHN_DM_SCREENING_DGHS_2024",
+          "OHN_DM_KIDNEY_SCREEN_DGHS_2024",
+          "OHN_DM_ANNUAL_LIPID_PROTOCOL_DRAFT"
+        ],
+        "expect_abstain": true
+      }
+    }
+  ]
+}

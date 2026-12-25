@@ -1,0 +1,83 @@
+{
+ "model": "rgcn",
+ "graph": "real",
+ "policy": "strict",
+ "fold": "6",
+ "seed": 1,
+ "eval_set": "test_cycle_6",
+ "metrics": {
+  "D_DIABETES": {
+   "auroc": 0.4981682401014512,
+   "auprc": 0.2535652822321255,
+   "n": 198,
+   "prevalence": 0.2373737394809723
+  },
+  "D_HYPERTENSION": {
+   "auroc": 0.720360305958132,
+   "auprc": 0.7423900800478125,
+   "n": 200,
+   "prevalence": 0.5400000214576721
+  },
+  "D_CKD": {
+   "auroc": 0.7638248847926268,
+   "auprc": 0.2013962674102977,
+   "n": 200,
+   "prevalence": 0.07000000029802322
+  },
+  "D_DYSLIPIDEMIA": {
+   "auroc": 0.5580929487179487,
+   "auprc": 0.6442417936352477,
+   "n": 190,
+   "prevalence": 0.5894736647605896
+  },
+  "D_CVD": {
+   "auroc": 0.7492559523809524,
+   "auprc": 0.3552414876314609,
+   "n": 200,
+   "prevalence": 0.1599999964237213
+  },
+  "D_METABOLIC_SYNDROME": {
+   "auroc": 0.6445054945054945,
+   "auprc": 0.5300470263261373,
+   "n": 177,
+   "prevalence": 0.3672316372394562
+  },
+  "D_LIVER_DISEASE": {
+   "auroc": 0.5061808718282369,
+   "auprc": 0.15671804042380014,
+   "n": 188,
+   "prevalence": 0.15425531566143036
+  },
+  "_mean_auroc": 0.6343412426121204,
+  "_mean_auprc": 0.41194285395812597
+ },
+ "n_params": 1005063,
+ "schema_hash": "d1b6e723baa8d0c5",
+ "unavailable_features": [
+  10
+ ],
+ "config": {
+  "epochs": 1,
+  "warmup": 1,
+  "patience": 10,
+  "batch_size": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.02,
+  "ema_decay": 0.995,
+  "seed": 1
+ },
+ "best_epoch": 0,
+ "best_val_mean_auroc": 0.6535829450093649,
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.0243,
+   "val_raw": 0.6536,
+   "val_ema": 0.5416,
+   "sec": 6.2
+  }
+ ],
+ "seconds": 6.6,
+ "smoke": true
+}

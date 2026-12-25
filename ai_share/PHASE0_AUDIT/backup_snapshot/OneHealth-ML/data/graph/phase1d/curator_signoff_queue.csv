@@ -1,0 +1,134 @@
+priority,category,item_type,item_id,reason,suggestion,source_file
+HIGH,leakage_map_vs_graph_mismatch,edge,C_FAMILY_HISTORY_PREMATURE_MI --risk_factor_for--> D_CVD,"Feature(s) masked for this disease in the deployed tabular leakage_map.json, but the graph encodes the corresponding concept as a risk_factor_for the same disease. The tabular mask may be over-conservative, or the graph edge should be downgraded. Requires clinician decision.","Decide: keep graph edge, remove tabular mask, or downgrade edge",phase1c/concept_to_disease_direct_edges.csv
+HIGH,mapping_needs_review,feature,BMXARML,Feature flagged needs_review in Phase 1B,Clinician confirms clinical concept and predictive role,phase1b/mapping_review_queue.csv
+HIGH,mapping_needs_review,feature,BMXLEG,Feature flagged needs_review in Phase 1B,Clinician confirms clinical concept and predictive role,phase1b/mapping_review_queue.csv
+HIGH,mapping_needs_review,feature,MCQ160L,Feature flagged needs_review in Phase 1B,Clinician confirms clinical concept and predictive role,phase1b/mapping_review_queue.csv
+HIGH,mapping_needs_review,feature,RIDEXMON,Feature flagged needs_review in Phase 1B,Clinician confirms clinical concept and predictive role,phase1b/mapping_review_queue.csv
+HIGH,mapping_needs_review,feature,RIDRETH3,Feature flagged needs_review in Phase 1B,Clinician confirms clinical concept and predictive role,phase1b/mapping_review_queue.csv
+MEDIUM,dead_end_process,process,ENV_EXAMINATION_SEASON,Process has no outgoing disease contribution,Confirm this is intentional (confounder) or remove from graph,phase1c/process_nodes.csv
+MEDIUM,disease_at_minimum_primary_threshold,disease,D_CKD,Only 3 primary process(es) contribute,Clinician confirms no missing primary mechanisms,phase1c/process_to_disease_edges.csv
+MEDIUM,disease_at_minimum_primary_threshold,disease,D_DIABETES,Only 3 primary process(es) contribute,Clinician confirms no missing primary mechanisms,phase1c/process_to_disease_edges.csv
+MEDIUM,disease_at_minimum_primary_threshold,disease,D_DYSLIPIDEMIA,Only 3 primary process(es) contribute,Clinician confirms no missing primary mechanisms,phase1c/process_to_disease_edges.csv
+MEDIUM,disease_at_minimum_primary_threshold,disease,D_HYPERTENSION,Only 3 primary process(es) contribute,Clinician confirms no missing primary mechanisms,phase1c/process_to_disease_edges.csv
+MEDIUM,non_guideline_evidence,edge,BP_HEMATOPOIESIS --contributes_to--> D_CVD,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/process_to_disease.csv
+MEDIUM,non_guideline_evidence,edge,BP_IMMUNE_RESPONSE --contributes_to--> D_CVD,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/process_to_disease.csv
+MEDIUM,non_guideline_evidence,edge,BP_IRON_METABOLISM --contributes_to--> D_CVD,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/process_to_disease.csv
+MEDIUM,non_guideline_evidence,edge,BP_URIC_ACID_METABOLISM --contributes_to--> D_CKD,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/process_to_disease.csv
+MEDIUM,non_guideline_evidence,edge,BP_URIC_ACID_METABOLISM --contributes_to--> D_HYPERTENSION,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/process_to_disease.csv
+MEDIUM,non_guideline_evidence,edge,C_ALP --measures--> BP_HEPATIC_FUNCTION,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_ARM_CIRCUMFERENCE --measures--> BP_ADIPOSITY,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_BIRTH_COUNTRY --measures--> SOC_SOCIAL_CONTEXT,Evidence: CDC_NHANES (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_CREATINE_KINASE --measures--> BP_MUSCLE_METABOLISM,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_EXAM_SEASON --measures--> ENV_EXAMINATION_SEASON,Evidence: CDC_NHANES (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_GLOBULIN --measures--> BP_PROTEIN_SYNTHESIS,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_HIP_CIRCUMFERENCE --measures--> BP_ADIPOSITY,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_KIDNEY_STONES_HISTORY --measures--> BP_RENAL_TUBULAR_FUNCTION,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_LDH --measures--> BP_SYSTEMIC_INFLAMMATION,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_LYMPHOCYTE_PCT --measures--> BP_IMMUNE_RESPONSE,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_NEUTROPHIL_PCT --measures--> BP_IMMUNE_RESPONSE,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_PLATELET_COUNT --measures--> BP_HEMATOPOIESIS,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_RACE_ETHNICITY --measures--> SOC_SOCIAL_CONTEXT,Evidence: CDC_NHANES (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_RDW --measures--> BP_HEMATOPOIESIS,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_SERUM_CHLORIDE --measures--> BP_BP_ELECTROLYTE_BALANCE,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_SERUM_IRON --measures--> BP_IRON_METABOLISM,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_TOTAL_BILIRUBIN --measures--> BP_HEPATIC_FUNCTION,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_TOTAL_PROTEIN --measures--> BP_PROTEIN_SYNTHESIS,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_UPPER_ARM_LENGTH --measures--> BP_MINERAL_BONE_METABOLISM,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_UPPER_LEG_LENGTH --measures--> BP_MINERAL_BONE_METABOLISM,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_URIC_ACID --measures--> BP_URIC_ACID_METABOLISM,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_WBC_COUNT --measures--> BP_IMMUNE_RESPONSE,Evidence: Harrison (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,non_guideline_evidence,edge,C_YEARS_IN_US --measures--> SOC_SOCIAL_CONTEXT,Evidence: CDC_NHANES (no guideline/consensus/cohort source),Confirm textbook evidence is acceptable for this edge,phase1c/concept_to_process.csv
+MEDIUM,self_report_as_diagnostic,edge,C_ANGINA_HISTORY --diagnostic_criterion_for--> D_CVD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_CHD_HISTORY --diagnostic_criterion_for--> D_CVD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_CHF_HISTORY --diagnostic_criterion_for--> D_CVD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_DIALYSIS_12M --diagnostic_criterion_for--> D_CKD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_MI_HISTORY --diagnostic_criterion_for--> D_CVD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_STROKE_HISTORY --diagnostic_criterion_for--> D_CVD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+MEDIUM,self_report_as_diagnostic,edge,C_WEAK_KIDNEYS_HISTORY --diagnostic_criterion_for--> D_CKD,Self-reported condition used as diagnostic criterion,Confirm this is acceptable (it is the deployed label definition),phase1c/diagnostic_criterion_edges.csv
+LOW,batch_confirm_draft_edges,batch,286 predictive edges,All predictive edges are review_status=draft,Batch approve OR spot-check; promotion to clinician_reviewed is required before publication claims,phase1d/unified_kg_edges_predictive.csv
+LOW,missing_standard_codes,feature,ALQ111,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,ALQ121,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,ALQ130,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,ALQ142,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,ALQ151,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BMXARMC,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BMXHIP,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BMXHT,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BMXWAIST,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BMXWT,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BPXPLS,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,BPXPULS,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBD895,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBD900,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBD905,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBD910,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBQ197,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DBQ700,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DID040,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DIQ080,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DIQ160,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DMDBORN4,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DMDEDUC2,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DMDHHSIZ,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DMDMARTL,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,DMDYRSUS,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,HSD010,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,INDFMPIR,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,INDHHIN2,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,KIQ022,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,KIQ025,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,KIQ026,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBDHDD,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXGLU,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXHGB,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXHSCRP,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXIN,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXLYPCT,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXNEPCT,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXPLTSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXRDW,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSAL,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSAPSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSASSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSATSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSBU,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSC3SI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSCA,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSCK,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSCLSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSGB,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSGTSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSIR,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSKSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSLDSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSNASI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSOSSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSPH,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSTB,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSTP,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXSUA,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXTC,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXTR,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,LBXWBCSI,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ160B,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ160C,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ160D,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ160E,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ160F,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ300A,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,MCQ300C,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAD680,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAQ605,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAQ620,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAQ635,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAQ650,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,PAQ665,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMD030,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMD057,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMD650,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMQ020,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMQ040,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMQ890,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMQ900,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,SMQ910,loinc_missing; snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv
+LOW,missing_standard_codes,feature,URDACT,snomed_missing,Assign LOINC / SNOMED codes in Phase 1E curation,phase1b/mapping_review_queue.csv

@@ -1,0 +1,11 @@
+{
+  "synthetic_only": true,
+  "case_id": "synthetic-insufficient-context-abstain",
+  "evaluation_date": "2026-12-18",
+  "patient_context": {
+    "age": 25,
+    "bmi": 21.0
+  },
+  "verified_measurements_complete": false,
+  "verified_measurements": {}
+}

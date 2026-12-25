@@ -1,0 +1,37 @@
+{
+  "input_csv": "data\\graph\\phase1b\\feature_to_concept_mapping_v1.csv",
+  "rows_in_csv": 104,
+  "unique_concepts": 98,
+  "features_grouped_under_shared_concepts": 8,
+  "errors": [],
+  "warnings": [],
+  "evidence_status_counts": {
+    "literature_supported": 59,
+    "guideline_aligned": 40,
+    "needs_review": 5
+  },
+  "concept_type_counts": {
+    "laboratory_measurement": 35,
+    "behavioral_construct": 25,
+    "medical_history_construct": 12,
+    "vital_sign": 10,
+    "anthropometric_measurement": 8,
+    "demographic_attribute": 6,
+    "socioeconomic_indicator": 4,
+    "family_history_construct": 2,
+    "environmental_indicator": 1,
+    "self_rated_health_construct": 1
+  },
+  "measurement_domain_counts": {
+    "questionnaire": 51,
+    "laboratory": 35,
+    "examination": 18
+  },
+  "outputs": {
+    "concept_nodes": "data\\graph\\phase1b\\concept_nodes.csv",
+    "feature_to_concept_edges": "data\\graph\\phase1b\\feature_to_concept_edges.csv",
+    "review_queue": "data\\graph\\phase1b\\mapping_review_queue.csv",
+    "report": "data\\graph\\phase1b\\mapping_validation_report.json"
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,105 @@
+source_id,relation,target_id,feature_id,measurement_aspect,evidence_status,notes
+RIDAGEYR,maps_to,C_AGE,DEM-002,primary,guideline_aligned,Non-modifiable demographic risk factor
+RIAGENDR,maps_to,C_BIOLOGICAL_SEX,DEM-003,primary,guideline_aligned,Categorical 1=Male 2=Female
+RIDRETH3,maps_to,C_RACE_ETHNICITY,DEM-004,primary,needs_review,Optional for fairness-restricted models
+INDFMPIR,maps_to,C_POVERTY_INCOME_RATIO,DEM-005,primary,literature_supported,Socioeconomic indicator
+DMDEDUC2,maps_to,C_EDUCATION_LEVEL,DEM-006,primary,literature_supported,Health literacy proxy
+DMDMARTL,maps_to,C_MARITAL_STATUS,DEM-007,primary,literature_supported,Social context indicator
+DMDBORN4,maps_to,C_BIRTH_COUNTRY,DEM-008,primary,literature_supported,Environmental/cultural context
+DMDYRSUS,maps_to,C_YEARS_IN_US,DEM-009,primary,literature_supported,Acculturation indicator
+INDHHIN2,maps_to,C_HOUSEHOLD_INCOME,DEM-010,primary,literature_supported,Complementary to INDFMPIR
+DMDHHSIZ,maps_to,C_HOUSEHOLD_SIZE,DEM-011,primary,literature_supported,Living context indicator
+RIDEXMON,maps_to,C_EXAM_SEASON,DEM-017,primary,needs_review,Marked optional/experimental in catalog
+BMXARMC,maps_to,C_ARM_CIRCUMFERENCE,BMX-007,primary,literature_supported,Nutritional status indicator
+BMXARML,maps_to,C_UPPER_ARM_LENGTH,BMX-008,primary,needs_review,Auxiliary body-proportions measure
+BMXBMI,maps_to,C_BMI,BMX-004,primary,guideline_aligned,Strong metabolic risk factor; liver label component
+BMXHIP,maps_to,C_HIP_CIRCUMFERENCE,BMX-006,primary,literature_supported,Central adiposity component
+BMXHT,maps_to,C_HEIGHT,BMX-003,primary,guideline_aligned,Body size
+BMXLEG,maps_to,C_UPPER_LEG_LENGTH,BMX-009,primary,needs_review,Auxiliary body-proportions measure
+BMXWAIST,maps_to,C_WAIST_CIRCUMFERENCE,BMX-005,primary,guideline_aligned,Central adiposity; MetS label component
+BMXWT,maps_to,C_BODY_WEIGHT,BMX-002,primary,guideline_aligned,Body size
+BPXDI1,maps_to,C_DIASTOLIC_BP,BPX-003,reading_1,guideline_aligned,HTN label source; MetS component
+BPXDI2,maps_to,C_DIASTOLIC_BP,BPX-005,reading_2,guideline_aligned,HTN label source; MetS component
+BPXDI3,maps_to,C_DIASTOLIC_BP,BPX-007,reading_3,guideline_aligned,HTN label source; MetS component
+BPXDI4,maps_to,C_DIASTOLIC_BP,BPX-009,reading_4,guideline_aligned,HTN label source; MetS component
+BPXPLS,maps_to,C_RESTING_PULSE_RATE,BPX-010,primary,literature_supported,Universal vital sign; conservatively masked for HTN
+BPXPULS,maps_to,C_PULSE_REGULARITY,BPX-011,primary,literature_supported,Arrhythmia indicator
+BPXSY1,maps_to,C_SYSTOLIC_BP,BPX-002,reading_1,guideline_aligned,HTN label source; MetS component
+BPXSY2,maps_to,C_SYSTOLIC_BP,BPX-004,reading_2,guideline_aligned,HTN label source; MetS component
+BPXSY3,maps_to,C_SYSTOLIC_BP,BPX-006,reading_3,guideline_aligned,HTN label source; MetS component
+BPXSY4,maps_to,C_SYSTOLIC_BP,BPX-008,reading_4,guideline_aligned,HTN label source; MetS component
+LBDHDD,maps_to,C_HDL_CHOLESTEROL,HDL-002,primary,guideline_aligned,Dyslipidemia label source; MetS component
+LBXGH,maps_to,C_HBA1C,GHB-002,primary,guideline_aligned,Diabetes label source
+LBXGLU,maps_to,C_FASTING_GLUCOSE,GLU-002,primary,guideline_aligned,Diabetes label source; MetS component
+LBXHGB,maps_to,C_HEMOGLOBIN,CBC-003,primary,literature_supported,Anemia predictor
+LBXHSCRP,maps_to,C_HSCRP,HSCRP-002,primary,literature_supported,Systemic inflammation marker
+LBXIN,maps_to,C_FASTING_INSULIN,INS-002,primary,guideline_aligned,Direct insulin resistance biomarker
+LBXLYPCT,maps_to,C_LYMPHOCYTE_PCT,CBC-006,primary,literature_supported,NLR component
+LBXNEPCT,maps_to,C_NEUTROPHIL_PCT,CBC-007,primary,literature_supported,NLR component
+LBXPLTSI,maps_to,C_PLATELET_COUNT,CBC-005,primary,literature_supported,Inflammation/thrombosis marker
+LBXRDW,maps_to,C_RDW,CBC-004,primary,literature_supported,Mortality predictor
+LBXSAL,maps_to,C_SERUM_ALBUMIN,BIO-004,primary,guideline_aligned,Nutritional and liver synthetic function
+LBXSAPSI,maps_to,C_ALP,BIO-011,primary,literature_supported,Liver/bone marker
+LBXSASSI,maps_to,C_AST,BIO-013,primary,guideline_aligned,Liver label component
+LBXSATSI,maps_to,C_ALT,BIO-012,primary,guideline_aligned,Liver label component
+LBXSBU,maps_to,C_BUN,BIO-003,primary,guideline_aligned,Osmolality component; post-audit leakage for diabetes and MetS
+LBXSC3SI,maps_to,C_BICARBONATE,BIO-016,primary,literature_supported,Metabolic acidosis indicator
+LBXSCA,maps_to,C_SERUM_CALCIUM,BIO-006,primary,literature_supported,Calcium-phosphate metabolism
+LBXSCK,maps_to,C_CREATINE_KINASE,BIO-020,primary,literature_supported,Muscle injury marker
+LBXSCLSI,maps_to,C_SERUM_CHLORIDE,BIO-009,primary,literature_supported,Electrolyte balance
+LBXSCR,maps_to,C_SERUM_CREATININE,BIO-002,primary,guideline_aligned,eGFR component; CKD label source
+LBXSGB,maps_to,C_GLOBULIN,BIO-019,primary,literature_supported,Immune/inflammatory marker
+LBXSGTSI,maps_to,C_GGT,BIO-014,primary,guideline_aligned,Liver label component
+LBXSIR,maps_to,C_SERUM_IRON,BIO-018,primary,literature_supported,Anemia marker
+LBXSKSI,maps_to,C_SERUM_POTASSIUM,BIO-008,primary,guideline_aligned,CKD complication marker
+LBXSLDSI,maps_to,C_LDH,BIO-021,primary,literature_supported,Tissue injury marker
+LBXSNASI,maps_to,C_SERUM_SODIUM,BIO-007,primary,guideline_aligned,Osmolality component; post-audit leakage for diabetes and MetS
+LBXSOSSI,maps_to,C_SERUM_OSMOLALITY,BIO-022,primary,guideline_aligned,Derived; osmolality=1.86*Na+glucose/18+BUN/2.8+9; post-audit leakage
+LBXSPH,maps_to,C_SERUM_PHOSPHORUS,BIO-015,primary,literature_supported,CKD progression marker
+LBXSTB,maps_to,C_TOTAL_BILIRUBIN,BIO-010,primary,literature_supported,Liver function
+LBXSTP,maps_to,C_TOTAL_PROTEIN,BIO-005,primary,literature_supported,Nutritional status
+LBXSUA,maps_to,C_URIC_ACID,BIO-017,primary,literature_supported,Metabolic marker
+LBXTC,maps_to,C_TOTAL_CHOLESTEROL,TCHOL-002,primary,guideline_aligned,Dyslipidemia label source
+LBXTR,maps_to,C_TRIGLYCERIDES,TRIG-002,primary,guideline_aligned,Dyslipidemia label source; MetS component
+LBXWBCSI,maps_to,C_WBC_COUNT,CBC-002,primary,literature_supported,Inflammation marker
+URDACT,maps_to,C_URINE_ACR,ALB_CR-002,primary,guideline_aligned,CKD label source
+ALQ111,maps_to,C_ALCOHOL_EVER,ALQ-002,primary,literature_supported,Alcohol exposure indicator
+ALQ121,maps_to,C_ALCOHOL_FREQUENCY,ALQ-003,primary,literature_supported,Alcohol exposure
+ALQ130,maps_to,C_ALCOHOL_DRINKS_PER_DAY,ALQ-004,primary,literature_supported,Alcohol intensity
+ALQ142,maps_to,C_ALCOHOL_BINGE_FREQUENCY,ALQ-005,primary,literature_supported,Binge pattern
+ALQ151,maps_to,C_ALCOHOL_LIFETIME_HEAVY,ALQ-006,primary,literature_supported,Cumulative alcohol exposure
+DBD895,maps_to,C_DIET_MEALS_AWAY,DBQ-004,primary,literature_supported,Dietary exposure
+DBD900,maps_to,C_DIET_FAST_FOOD,DBQ-005,primary,literature_supported,Dietary exposure
+DBD905,maps_to,C_DIET_READY_TO_EAT,DBQ-006,primary,literature_supported,Convenience food reliance
+DBD910,maps_to,C_DIET_FROZEN_MEALS,DBQ-007,primary,literature_supported,Ultra-processed food marker
+DBQ197,maps_to,C_DIET_MILK_FREQUENCY,DBQ-003,primary,literature_supported,Dairy intake proxy
+DBQ700,maps_to,C_DIET_SELF_RATED_QUALITY,DBQ-002,primary,literature_supported,Global diet rating
+DID040,maps_to,C_DIABETES_DIAGNOSIS_AGE,DIQ-004,primary,literature_supported,Used to derive diabetes duration; post-audit leakage for diabetes
+DIQ080,maps_to,C_DIABETES_RETINOPATHY_HISTORY,DIQ-005,primary,literature_supported,Microvascular complication; leakage for diabetes
+DIQ160,maps_to,C_PREDIABETES_AWARENESS,DIQ-003,primary,literature_supported,Prediabetes awareness; leakage for diabetes
+HSD010,maps_to,C_SELF_RATED_HEALTH,HSQ-002,primary,literature_supported,Universal health perception
+KIQ022,maps_to,C_WEAK_KIDNEYS_HISTORY,KIQ-002,primary,guideline_aligned,CKD label source
+KIQ025,maps_to,C_DIALYSIS_12M,KIQ-003,primary,guideline_aligned,CKD label source
+KIQ026,maps_to,C_KIDNEY_STONES_HISTORY,KIQ-004,primary,literature_supported,Metabolic marker
+MCQ160B,maps_to,C_CHF_HISTORY,MCQ-002,primary,guideline_aligned,CVD label source
+MCQ160C,maps_to,C_CHD_HISTORY,MCQ-003,primary,guideline_aligned,CVD label source
+MCQ160D,maps_to,C_ANGINA_HISTORY,MCQ-004,primary,guideline_aligned,CVD label source
+MCQ160E,maps_to,C_MI_HISTORY,MCQ-005,primary,guideline_aligned,CVD label source
+MCQ160F,maps_to,C_STROKE_HISTORY,MCQ-006,primary,guideline_aligned,CVD label source
+MCQ160L,maps_to,C_LIVER_CONDITION_HISTORY,MCQ-007,primary,needs_review,"Master_Feature_Catalog labels MCQ160L as supplementary liver label, but label_generation.py uses only ALT/AST/GGT+BMI. Defer to Phase 1C clinician review whether it should be a liver label source."
+MCQ300A,maps_to,C_FAMILY_HISTORY_PREMATURE_MI,MCQ-009,primary,literature_supported,Established CVD risk factor; conservative masking per leakage map
+MCQ300C,maps_to,C_FAMILY_HISTORY_DIABETES,MCQ-008,primary,guideline_aligned,Established diabetes risk factor; conservative masking per leakage map
+PAD680,maps_to,C_SEDENTARY_TIME,PAQ-007,primary,literature_supported,Independent cardiometabolic risk
+PAQ605,maps_to,C_PHYSICAL_ACTIVITY_VIGOROUS_WORK,PAQ-002,primary,literature_supported,Activity exposure
+PAQ620,maps_to,C_PHYSICAL_ACTIVITY_MODERATE_WORK,PAQ-003,primary,literature_supported,Activity exposure
+PAQ635,maps_to,C_PHYSICAL_ACTIVITY_ACTIVE_TRANSPORT,PAQ-004,primary,literature_supported,Activity exposure
+PAQ650,maps_to,C_PHYSICAL_ACTIVITY_VIGOROUS_RECREATION,PAQ-005,primary,literature_supported,Activity exposure
+PAQ665,maps_to,C_PHYSICAL_ACTIVITY_MODERATE_RECREATION,PAQ-006,primary,literature_supported,Activity exposure
+SMD030,maps_to,C_SMOKING_ONSET_AGE,SMQ-003,primary,literature_supported,Cumulative tobacco exposure
+SMD057,maps_to,C_SMOKING_INTENSITY_FORMER,SMQ-006,primary,literature_supported,Historical smoking intensity
+SMD650,maps_to,C_SMOKING_INTENSITY_CURRENT,SMQ-005,primary,literature_supported,Current smoking intensity
+SMQ020,maps_to,C_SMOKING_EVER,SMQ-002,primary,guideline_aligned,Standard ever-smoker definition
+SMQ040,maps_to,C_SMOKING_CURRENT_STATUS,SMQ-004,primary,guideline_aligned,Current smoking status
+SMQ890,maps_to,C_TOBACCO_CIGAR_EVER,SMQ-007,primary,literature_supported,Alternative tobacco exposure
+SMQ900,maps_to,C_TOBACCO_ECIG_EVER,SMQ-008,primary,literature_supported,Emerging tobacco exposure
+SMQ910,maps_to,C_TOBACCO_SMOKELESS_EVER,SMQ-009,primary,literature_supported,Alternative tobacco exposure

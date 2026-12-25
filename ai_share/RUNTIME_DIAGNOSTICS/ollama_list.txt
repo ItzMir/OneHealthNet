@@ -1,0 +1,3 @@
+﻿NAME          ID              SIZE      MODIFIED    
+qwen3.5:9b    56671c2ab938    6.6 GB    11 days ago    
+
